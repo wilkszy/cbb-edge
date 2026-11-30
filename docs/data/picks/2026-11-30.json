@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Nov 30, 2026 11:49 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Montana St.",
+   "line": null,
+   "price": -205,
+   "book": "median",
+   "prob": 0.673,
+   "be": 0.672,
+   "why": "Model 67% vs. market 65%",
+   "game": "fe77401df2610da2136c5e1a837dc2ab",
+   "matchup": "Montana St. @ South Dakota",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Rider",
+   "line": 44.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.659,
+   "be": 0.524,
+   "why": "KenPom +33.6 vs. line +44.5",
+   "game": "48f42ed200daf1ebace7f90ee82b55a0",
+   "matchup": "Rider @ Connecticut",
+   "tip": "6:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Montana",
+   "line": 22.5,
+   "price": -115,
+   "book": "DK",
+   "prob": 0.6,
+   "be": 0.535,
+   "why": "KenPom +16.2 vs. line +22.5",
+   "game": "2b9cd2893cf06949a060f703e3140449",
+   "matchup": "Montana @ Arizona St.",
+   "tip": "9:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Florida A&M",
+   "line": 25.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.599,
+   "be": 0.535,
+   "why": "KenPom +19.3 vs. line +25.5",
+   "game": "df75043872cd9d20f56e20cacfd59e74",
+   "matchup": "Florida A&M @ Kennesaw St.",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Wichita St.",
+   "line": -19.5,
+   "price": -118,
+   "book": "BR",
+   "prob": 0.565,
+   "be": 0.541,
+   "why": "KenPom -23.5 vs. line -19.5",
+   "game": "788e2ba6b5ef53f7a297b920428aaca6",
+   "matchup": "Southeast Missouri @ Wichita St.",
+   "tip": "7:30 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}

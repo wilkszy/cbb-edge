@@ -1,7 +1,7 @@
 {
-  "slate_date": "2026-11-29",
-  "generated": "Nov 29, 2026 9:45 PM ET",
-  "kenpom_through": "Tuesday, November 24",
+  "slate_date": "2026-11-30",
+  "generated": "Nov 30, 2026 11:49 AM ET",
+  "kenpom_through": "Sunday, November 29",
   "hca": 3.2,
   "margin_sd": 13.0,
   "luck_flag": 0.15,
@@ -9,77 +9,795 @@
   "ml_min_edge": 0.03,
   "games": [
     {
-      "id": "b7e390fab133d61c3b77dc3d080068c1",
-      "tip": "8:00 PM",
-      "tip_iso": "2026-11-30T01:00:00+00:00",
-      "home": "Grand Canyon",
-      "away": "Incarnate Word",
-      "home_raw": "Grand Canyon Antelopes",
-      "away_raw": "Incarnate Word Cardinals",
-      "home_rank": 44,
-      "away_rank": 336,
-      "home_conf": "MWC",
-      "away_conf": "Slnd",
+      "id": "48f42ed200daf1ebace7f90ee82b55a0",
+      "tip": "6:30 PM",
+      "tip_iso": "2026-11-30T23:30:00+00:00",
+      "home": "Connecticut",
+      "away": "Rider",
+      "home_raw": "UConn Huskies",
+      "away_raw": "Rider Broncs",
+      "home_rank": 12,
+      "away_rank": 360,
+      "home_conf": "BE",
+      "away_conf": "MC",
       "neutral": false,
-      "book_spread": -24.5,
+      "book_spread": -44.5,
       "books": {
-        "MGM": -23.5,
-        "FD": -27.5,
-        "DK": -26.5,
-        "BR": -24.5,
-        "ESPN": -23.5
+        "FD": -44.5,
+        "DK": -44.5,
+        "ESPN": -44.5,
+        "BR": -43.5,
+        "MGM": -44.5
       },
-      "proj_spread": -28.7,
-      "proj_score": "Incarnate Word 63, Grand Canyon 92",
-      "poss": 73.2,
-      "diff": 4.2,
-      "pick": "Grand Canyon",
+      "proj_spread": -33.6,
+      "proj_score": "Rider 53, Connecticut 87",
+      "poss": 63.8,
+      "diff": -10.9,
+      "pick": "Rider",
       "best_line": {
-        "point": -23.5,
-        "price": -118,
-        "book": "MGM"
+        "point": 44.5,
+        "price": -110,
+        "book": "FD"
       },
-      "kp_home_wp": 0.986,
-      "mkt_home_wp": 0.971,
-      "model_home_wp": 0.979,
+      "kp_home_wp": 0.995,
+      "mkt_home_wp": null,
+      "model_home_wp": 0.995,
       "ml_min_edge": 0.03,
       "neutral_src": null,
-      "home_luck": 0.059,
-      "away_luck": -0.025,
-      "proj_total": 155.2,
-      "proj_home_pts": 91.9,
-      "proj_away_pts": 63.3,
-      "imp_home": 91.5,
-      "imp_away": 67.0,
-      "book_total": 158.5,
+      "home_luck": -0.058,
+      "away_luck": -0.006,
+      "proj_total": 140.2,
+      "proj_home_pts": 86.9,
+      "proj_away_pts": 53.3,
+      "imp_home": 92.0,
+      "imp_away": 47.5,
+      "book_total": 139.5,
       "totals_books": {
-        "MGM": 158.5,
-        "FD": 157.5,
-        "DK": 157.5,
-        "BR": 158.5,
-        "ESPN": 158.5
+        "FD": 138.5,
+        "DK": 139.5,
+        "ESPN": 139.5,
+        "BR": 138.5,
+        "MGM": 139.5
       },
-      "tot_diff": -3.3,
+      "tot_diff": 0.7,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 138.5,
+        "price": -115,
+        "book": "FD"
+      },
+      "ml_home": null,
+      "ml_away": null,
+      "ml_edge": null,
+      "top_plays": [
+        {
+          "type": "Spread",
+          "side": "Rider",
+          "line": 44.5,
+          "price": -110,
+          "book": "FD",
+          "prob": 0.659,
+          "be": 0.524,
+          "why": "KenPom +33.6 vs. line +44.5",
+          "game": "48f42ed200daf1ebace7f90ee82b55a0",
+          "matchup": "Rider @ Connecticut",
+          "tip": "6:30 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ]
+    },
+    {
+      "id": "2b9cd2893cf06949a060f703e3140449",
+      "tip": "9:00 PM",
+      "tip_iso": "2026-12-01T02:00:00+00:00",
+      "home": "Arizona St.",
+      "away": "Montana",
+      "home_raw": "Arizona St Sun Devils",
+      "away_raw": "Montana Grizzlies",
+      "home_rank": 85,
+      "away_rank": 263,
+      "home_conf": "B12",
+      "away_conf": "BSky",
+      "neutral": false,
+      "book_spread": -22.5,
+      "books": {
+        "FD": -21.5,
+        "DK": -22.5,
+        "ESPN": -21.5,
+        "BR": -22.5,
+        "MGM": -22.5
+      },
+      "proj_spread": -16.2,
+      "proj_score": "Montana 63, Arizona St. 79",
+      "poss": 65.4,
+      "diff": -6.3,
+      "pick": "Montana",
+      "best_line": {
+        "point": 22.5,
+        "price": -115,
+        "book": "DK"
+      },
+      "kp_home_wp": 0.894,
+      "mkt_home_wp": 0.957,
+      "model_home_wp": 0.925,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.085,
+      "away_luck": -0.006,
+      "proj_total": 141.4,
+      "proj_home_pts": 78.8,
+      "proj_away_pts": 62.6,
+      "imp_home": 82.0,
+      "imp_away": 59.5,
+      "book_total": 141.5,
+      "totals_books": {
+        "FD": 141.5,
+        "DK": 141.5,
+        "ESPN": 141.5,
+        "BR": 141.5,
+        "MGM": 141.5
+      },
+      "tot_diff": -0.1,
       "ou_pick": "Under",
       "ou_best": {
-        "point": 158.5,
-        "price": -110,
-        "book": "MGM"
+        "point": 141.5,
+        "price": -114,
+        "book": "FD"
       },
-      "ml_home": -10000,
-      "ml_away": 3300,
-      "ml_edge": 0.008
+      "ml_home": -9000.0,
+      "ml_away": 2000.0,
+      "ml_edge": 0.031,
+      "top_plays": [
+        {
+          "type": "Spread",
+          "side": "Montana",
+          "line": 22.5,
+          "price": -115,
+          "book": "DK",
+          "prob": 0.6,
+          "be": 0.535,
+          "why": "KenPom +16.2 vs. line +22.5",
+          "game": "2b9cd2893cf06949a060f703e3140449",
+          "matchup": "Montana @ Arizona St.",
+          "tip": "9:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ]
+    },
+    {
+      "id": "df75043872cd9d20f56e20cacfd59e74",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-01T00:00:00+00:00",
+      "home": "Kennesaw St.",
+      "away": "Florida A&M",
+      "home_raw": "Kennesaw St Owls",
+      "away_raw": "Florida A&M Rattlers",
+      "home_rank": 161,
+      "away_rank": 362,
+      "home_conf": "CUSA",
+      "away_conf": "SWAC",
+      "neutral": false,
+      "book_spread": -25.0,
+      "books": {
+        "ESPN": -25.5,
+        "DK": -25.5,
+        "BR": -24.5,
+        "FD": -24.5
+      },
+      "proj_spread": -19.3,
+      "proj_score": "Florida A&M 68, Kennesaw St. 87",
+      "poss": 76.8,
+      "diff": -5.7,
+      "pick": "Florida A&M",
+      "best_line": {
+        "point": 25.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.932,
+      "mkt_home_wp": 0.967,
+      "model_home_wp": 0.949,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.044,
+      "away_luck": -0.0,
+      "proj_total": 155.2,
+      "proj_home_pts": 87.3,
+      "proj_away_pts": 67.9,
+      "imp_home": 90.2,
+      "imp_away": 65.2,
+      "book_total": 155.5,
+      "totals_books": {
+        "ESPN": 156.5,
+        "DK": 155.5,
+        "BR": 155.5,
+        "FD": 155.5,
+        "MGM": 155.5
+      },
+      "tot_diff": -0.3,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 156.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": -20000,
+      "ml_away": 2800,
+      "ml_edge": 0.018,
+      "top_plays": [
+        {
+          "type": "Spread",
+          "side": "Florida A&M",
+          "line": 25.5,
+          "price": -115,
+          "book": "ESPN",
+          "prob": 0.599,
+          "be": 0.535,
+          "why": "KenPom +19.3 vs. line +25.5",
+          "game": "df75043872cd9d20f56e20cacfd59e74",
+          "matchup": "Florida A&M @ Kennesaw St.",
+          "tip": "7:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ]
+    },
+    {
+      "id": "788e2ba6b5ef53f7a297b920428aaca6",
+      "tip": "7:30 PM",
+      "tip_iso": "2026-12-01T00:30:00+00:00",
+      "home": "Wichita St.",
+      "away": "Southeast Missouri",
+      "home_raw": "Wichita St Shockers",
+      "away_raw": "SE Missouri St Redhawks",
+      "home_rank": 55,
+      "away_rank": 310,
+      "home_conf": "Amer",
+      "away_conf": "OVC",
+      "neutral": false,
+      "book_spread": -20.5,
+      "books": {
+        "FD": -20.5,
+        "DK": -20.5,
+        "ESPN": -20.5,
+        "BR": -19.5,
+        "MGM": -20.5
+      },
+      "proj_spread": -23.5,
+      "proj_score": "Southeast Missouri 66, Wichita St. 89",
+      "poss": 71.1,
+      "diff": 3.0,
+      "pick": "Wichita St.",
+      "best_line": {
+        "point": -19.5,
+        "price": -118,
+        "book": "BR"
+      },
+      "kp_home_wp": 0.964,
+      "mkt_home_wp": 0.941,
+      "model_home_wp": 0.953,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.033,
+      "away_luck": -0.042,
+      "proj_total": 154.5,
+      "proj_home_pts": 89.0,
+      "proj_away_pts": 65.5,
+      "imp_home": 86.0,
+      "imp_away": 65.5,
+      "book_total": 151.5,
+      "totals_books": {
+        "FD": 151.5,
+        "DK": 151.5,
+        "ESPN": 151.5,
+        "BR": 150.5,
+        "MGM": 151.5
+      },
+      "tot_diff": 3.0,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 150.5,
+        "price": -117,
+        "book": "BR"
+      },
+      "ml_home": -5000,
+      "ml_away": 1400,
+      "ml_edge": 0.012,
+      "top_plays": [
+        {
+          "type": "Spread",
+          "side": "Wichita St.",
+          "line": -19.5,
+          "price": -118,
+          "book": "BR",
+          "prob": 0.565,
+          "be": 0.541,
+          "why": "KenPom -23.5 vs. line -19.5",
+          "game": "788e2ba6b5ef53f7a297b920428aaca6",
+          "matchup": "Southeast Missouri @ Wichita St.",
+          "tip": "7:30 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ]
+    },
+    {
+      "id": "fe77401df2610da2136c5e1a837dc2ab",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-01T01:00:00+00:00",
+      "home": "South Dakota",
+      "away": "Montana St.",
+      "home_raw": "South Dakota Coyotes",
+      "away_raw": "Montana St Bobcats",
+      "home_rank": 271,
+      "away_rank": 111,
+      "home_conf": "Sum",
+      "away_conf": "BSky",
+      "neutral": false,
+      "book_spread": 4.5,
+      "books": {
+        "FD": 4.5,
+        "DK": 4.5,
+        "ESPN": 4.5,
+        "BR": 4.5,
+        "MGM": 4.5
+      },
+      "proj_spread": 6.8,
+      "proj_score": "Montana St. 79, South Dakota 72",
+      "poss": 68.2,
+      "diff": -2.3,
+      "pick": "Montana St.",
+      "best_line": {
+        "point": -4.5,
+        "price": -115,
+        "book": "FD"
+      },
+      "kp_home_wp": 0.3,
+      "mkt_home_wp": 0.353,
+      "model_home_wp": 0.327,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.159,
+      "away_luck": -0.134,
+      "proj_total": 150.8,
+      "proj_home_pts": 72.0,
+      "proj_away_pts": 78.8,
+      "imp_home": 71.0,
+      "imp_away": 75.5,
+      "book_total": 146.5,
+      "totals_books": {
+        "FD": 146.5,
+        "DK": 147.5,
+        "ESPN": 146.5,
+        "BR": 146.5,
+        "MGM": 147.5
+      },
+      "tot_diff": 4.3,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 146.5,
+        "price": -115,
+        "book": "FD"
+      },
+      "ml_home": 170,
+      "ml_away": -205,
+      "ml_edge": 0.027,
+      "top_plays": [
+        {
+          "type": "Moneyline",
+          "side": "Montana St.",
+          "line": null,
+          "price": -205,
+          "book": "median",
+          "prob": 0.673,
+          "be": 0.672,
+          "why": "Model 67% vs. market 65%",
+          "game": "fe77401df2610da2136c5e1a837dc2ab",
+          "matchup": "Montana St. @ South Dakota",
+          "tip": "8:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ]
+    },
+    {
+      "id": "256b28f7784c208baa4c72a2106bd28b",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-01T01:00:00+00:00",
+      "home": "Murray St.",
+      "away": "Washington St.",
+      "home_raw": "Murray St Racers",
+      "away_raw": "Washington St Cougars",
+      "home_rank": 72,
+      "away_rank": 108,
+      "home_conf": "MVC",
+      "away_conf": "P12",
+      "neutral": false,
+      "book_spread": -10.5,
+      "books": {
+        "FD": -10.5,
+        "DK": -10.5,
+        "ESPN": -10.5,
+        "BR": -10.5,
+        "MGM": -10.5
+      },
+      "proj_spread": -8.6,
+      "proj_score": "Washington St. 74, Murray St. 82",
+      "poss": 72.3,
+      "diff": -1.9,
+      "pick": "Washington St.",
+      "best_line": {
+        "point": 10.5,
+        "price": -118,
+        "book": "FD"
+      },
+      "kp_home_wp": 0.746,
+      "mkt_home_wp": 0.815,
+      "model_home_wp": 0.781,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.047,
+      "away_luck": -0.058,
+      "proj_total": 156.0,
+      "proj_home_pts": 82.3,
+      "proj_away_pts": 73.7,
+      "imp_home": 85.0,
+      "imp_away": 74.5,
+      "book_total": 159.5,
+      "totals_books": {
+        "FD": 159.5,
+        "DK": 158.5,
+        "ESPN": 159.5,
+        "BR": 158.5,
+        "MGM": 159.5
+      },
+      "tot_diff": -3.5,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 159.5,
+        "price": -114,
+        "book": "FD"
+      },
+      "ml_home": -600,
+      "ml_away": 410,
+      "ml_edge": 0.034
+    },
+    {
+      "id": "d8b63220581133b0c2e5100de69a08dd",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-01T01:00:00+00:00",
+      "home": "Missouri St.",
+      "away": "Lindenwood",
+      "home_raw": "Missouri St Bears",
+      "away_raw": "Lindenwood Lions",
+      "home_rank": 237,
+      "away_rank": 321,
+      "home_conf": "CUSA",
+      "away_conf": "OVC",
+      "neutral": false,
+      "book_spread": -7.5,
+      "books": {
+        "FD": -7.5,
+        "DK": -7.5,
+        "ESPN": -7.5,
+        "BR": -7.5,
+        "MGM": -7.5
+      },
+      "proj_spread": -8.4,
+      "proj_score": "Lindenwood 65, Missouri St. 73",
+      "poss": 67.9,
+      "diff": 0.9,
+      "pick": "Missouri St.",
+      "best_line": {
+        "point": -7.5,
+        "price": -115,
+        "book": "FD"
+      },
+      "kp_home_wp": 0.741,
+      "mkt_home_wp": 0.745,
+      "model_home_wp": 0.743,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.089,
+      "away_luck": -0.133,
+      "proj_total": 138.0,
+      "proj_home_pts": 73.2,
+      "proj_away_pts": 64.8,
+      "imp_home": 74.0,
+      "imp_away": 66.5,
+      "book_total": 140.5,
+      "totals_books": {
+        "FD": 140.5,
+        "DK": 140.5,
+        "ESPN": 140.5,
+        "BR": 140.5,
+        "MGM": 140.5
+      },
+      "tot_diff": -2.5,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 140.5,
+        "price": -110,
+        "book": "FD"
+      },
+      "ml_home": -355,
+      "ml_away": 280,
+      "ml_edge": -0.002
+    },
+    {
+      "id": "9aba0e174f8844bf2de031a45bf452cf",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-01T01:00:00+00:00",
+      "home": "Houston Christian",
+      "away": "Western Illinois",
+      "home_raw": "Houston Christian Huskies",
+      "away_raw": "Western Illinois Leathernecks",
+      "home_rank": 189,
+      "away_rank": 346,
+      "home_conf": "Slnd",
+      "away_conf": "OVC",
+      "neutral": false,
+      "book_spread": -13.5,
+      "books": {
+        "ESPN": -13.5,
+        "DK": -13.5,
+        "BR": -13.5,
+        "FD": -13.5,
+        "MGM": -13.5
+      },
+      "proj_spread": -13.0,
+      "proj_score": "Western Illinois 62, Houston Christian 75",
+      "poss": 67.0,
+      "diff": -0.5,
+      "pick": "Western Illinois",
+      "best_line": {
+        "point": 13.5,
+        "price": -105,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.842,
+      "mkt_home_wp": 0.881,
+      "model_home_wp": 0.861,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.001,
+      "away_luck": -0.193,
+      "proj_total": 136.2,
+      "proj_home_pts": 74.6,
+      "proj_away_pts": 61.6,
+      "imp_home": 75.0,
+      "imp_away": 61.5,
+      "book_total": 136.5,
+      "totals_books": {
+        "ESPN": 137.5,
+        "DK": 136.5,
+        "BR": 135.5,
+        "FD": 136.5,
+        "MGM": 136.5
+      },
+      "tot_diff": -0.3,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 137.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": -1100,
+      "ml_away": 700,
+      "ml_edge": 0.02
+    },
+    {
+      "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-01T00:00:00+00:00",
+      "home": "Fairleigh Dickinson",
+      "away": "Binghamton",
+      "home_raw": "Fairleigh Dickinson Knights",
+      "away_raw": "Binghamton Bearcats",
+      "home_rank": 306,
+      "away_rank": 311,
+      "home_conf": "NEC",
+      "away_conf": "AE",
+      "neutral": false,
+      "book_spread": -3.5,
+      "books": {
+        "ESPN": -3.5,
+        "DK": -3.5,
+        "BR": -3.5,
+        "FD": -3.5,
+        "MGM": -3.5
+      },
+      "proj_spread": -3.2,
+      "proj_score": "Binghamton 65, Fairleigh Dickinson 68",
+      "poss": 62.9,
+      "diff": -0.3,
+      "pick": "Binghamton",
+      "best_line": {
+        "point": 3.5,
+        "price": -110,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.598,
+      "mkt_home_wp": 0.597,
+      "model_home_wp": 0.597,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.211,
+      "away_luck": 0.108,
+      "proj_total": 133.0,
+      "proj_home_pts": 68.1,
+      "proj_away_pts": 64.9,
+      "imp_home": 70.0,
+      "imp_away": 66.5,
+      "book_total": 136.5,
+      "totals_books": {
+        "ESPN": 136.5,
+        "DK": 136.5,
+        "BR": 136.5,
+        "FD": 136.5,
+        "MGM": 136.5
+      },
+      "tot_diff": -3.5,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 136.5,
+        "price": -110,
+        "book": "ESPN"
+      },
+      "ml_home": -162,
+      "ml_away": 136,
+      "ml_edge": -0.001
+    },
+    {
+      "id": "449e6258a29d67b2e63f36cf07a15cd9",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-01T01:00:00+00:00",
+      "home": "Evansville",
+      "away": "Chicago St.",
+      "home_raw": "Evansville Purple Aces",
+      "away_raw": "Chicago St Cougars",
+      "home_rank": 240,
+      "away_rank": 320,
+      "home_conf": "MVC",
+      "away_conf": "NEC",
+      "neutral": false,
+      "book_spread": -7.5,
+      "books": {
+        "ESPN": -7.5,
+        "DK": -7.5,
+        "BR": -7.5,
+        "FD": -7.5,
+        "MGM": -7.5
+      },
+      "proj_spread": -7.8,
+      "proj_score": "Chicago St. 63, Evansville 71",
+      "poss": 63.5,
+      "diff": 0.3,
+      "pick": "Evansville",
+      "best_line": {
+        "point": -7.5,
+        "price": -110,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.726,
+      "mkt_home_wp": 0.743,
+      "model_home_wp": 0.734,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.016,
+      "away_luck": 0.059,
+      "proj_total": 133.9,
+      "proj_home_pts": 70.9,
+      "proj_away_pts": 63.0,
+      "imp_home": 70.5,
+      "imp_away": 63.0,
+      "book_total": 133.5,
+      "totals_books": {
+        "ESPN": 133.5,
+        "DK": 133.5,
+        "BR": 132.5,
+        "FD": 133.5,
+        "MGM": 133.5
+      },
+      "tot_diff": 0.4,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 132.5,
+        "price": -113,
+        "book": "BR"
+      },
+      "ml_home": -350,
+      "ml_away": 275,
+      "ml_edge": -0.008
     }
   ],
-  "top5": [],
+  "top5": [
+    {
+      "type": "Moneyline",
+      "side": "Montana St.",
+      "line": null,
+      "price": -205,
+      "book": "median",
+      "prob": 0.673,
+      "be": 0.672,
+      "why": "Model 67% vs. market 65%",
+      "game": "fe77401df2610da2136c5e1a837dc2ab",
+      "matchup": "Montana St. @ South Dakota",
+      "tip": "8:00 PM",
+      "neutral": false,
+      "same_game": false
+    },
+    {
+      "type": "Spread",
+      "side": "Rider",
+      "line": 44.5,
+      "price": -110,
+      "book": "FD",
+      "prob": 0.659,
+      "be": 0.524,
+      "why": "KenPom +33.6 vs. line +44.5",
+      "game": "48f42ed200daf1ebace7f90ee82b55a0",
+      "matchup": "Rider @ Connecticut",
+      "tip": "6:30 PM",
+      "neutral": false,
+      "same_game": false
+    },
+    {
+      "type": "Spread",
+      "side": "Montana",
+      "line": 22.5,
+      "price": -115,
+      "book": "DK",
+      "prob": 0.6,
+      "be": 0.535,
+      "why": "KenPom +16.2 vs. line +22.5",
+      "game": "2b9cd2893cf06949a060f703e3140449",
+      "matchup": "Montana @ Arizona St.",
+      "tip": "9:00 PM",
+      "neutral": false,
+      "same_game": false
+    },
+    {
+      "type": "Spread",
+      "side": "Florida A&M",
+      "line": 25.5,
+      "price": -115,
+      "book": "ESPN",
+      "prob": 0.599,
+      "be": 0.535,
+      "why": "KenPom +19.3 vs. line +25.5",
+      "game": "df75043872cd9d20f56e20cacfd59e74",
+      "matchup": "Florida A&M @ Kennesaw St.",
+      "tip": "7:00 PM",
+      "neutral": false,
+      "same_game": false
+    },
+    {
+      "type": "Spread",
+      "side": "Wichita St.",
+      "line": -19.5,
+      "price": -118,
+      "book": "BR",
+      "prob": 0.565,
+      "be": 0.541,
+      "why": "KenPom -23.5 vs. line -19.5",
+      "game": "788e2ba6b5ef53f7a297b920428aaca6",
+      "matchup": "Southeast Missouri @ Wichita St.",
+      "tip": "7:30 PM",
+      "neutral": false,
+      "same_game": false
+    }
+  ],
   "top5_dropped": [],
   "green_plays": [],
   "unmatched": [],
-  "avg_o": 107.8,
-  "avg_t": 69.1,
+  "avg_o": 108.2,
+  "avg_t": 68.5,
   "track": {
     "started": "2026-11-13",
-    "pending": 0,
+    "pending": 10,
     "no_result": 3,
     "overall": {
       "n": 713,
@@ -28714,2558 +29432,2558 @@
   "team_info": {
     "Houston": {
       "rank": 1,
-      "luck": 0.085,
-      "record": "6-0",
+      "luck": 0.046,
+      "record": "8-0",
       "conf": "B12",
-      "adj_em": 35.3
+      "adj_em": 36.37
     },
     "Illinois": {
       "rank": 2,
       "luck": -0.044,
-      "record": "6-1",
+      "record": "7-1",
       "conf": "B10",
-      "adj_em": 33.71
+      "adj_em": 34.92
     },
     "Florida": {
       "rank": 3,
       "luck": 0.052,
       "record": "7-1",
       "conf": "SEC",
-      "adj_em": 30.31
+      "adj_em": 31.16
     },
     "Kansas": {
       "rank": 4,
-      "luck": 0.001,
-      "record": "6-1",
+      "luck": 0.003,
+      "record": "7-1",
       "conf": "B12",
-      "adj_em": 30.05
+      "adj_em": 30.7
     },
     "Vanderbilt": {
       "rank": 5,
-      "luck": 0.06,
-      "record": "7-0",
+      "luck": 0.051,
+      "record": "8-0",
       "conf": "SEC",
-      "adj_em": 29.33
+      "adj_em": 30.09
     },
     "Arizona": {
       "rank": 6,
-      "luck": 0.018,
-      "record": "6-1",
+      "luck": 0.022,
+      "record": "7-1",
       "conf": "B12",
-      "adj_em": 28.88
+      "adj_em": 29.67
     },
-    "Connecticut": {
+    "Duke": {
       "rank": 7,
-      "luck": -0.03,
-      "record": "4-1",
-      "conf": "BE",
-      "adj_em": 28.09
+      "luck": -0.04,
+      "record": "5-2",
+      "conf": "ACC",
+      "adj_em": 29.59
     },
     "Virginia": {
       "rank": 8,
-      "luck": 0.024,
-      "record": "7-0",
+      "luck": 0.05,
+      "record": "9-0",
       "conf": "ACC",
-      "adj_em": 27.66
+      "adj_em": 28.2
     },
-    "Duke": {
+    "Louisville": {
       "rank": 9,
-      "luck": -0.073,
-      "record": "4-2",
+      "luck": 0.104,
+      "record": "7-1",
       "conf": "ACC",
-      "adj_em": 27.53
-    },
-    "Texas": {
-      "rank": 10,
-      "luck": 0.035,
-      "record": "6-0",
-      "conf": "SEC",
-      "adj_em": 27.22
-    },
-    "Gonzaga": {
-      "rank": 11,
-      "luck": -0.047,
-      "record": "4-1",
-      "conf": "P12",
-      "adj_em": 26.85
-    },
-    "Michigan St.": {
-      "rank": 12,
-      "luck": 0.024,
-      "record": "5-1",
-      "conf": "B10",
-      "adj_em": 26.13
-    },
-    "Iowa St.": {
-      "rank": 13,
-      "luck": -0.096,
-      "record": "4-1",
-      "conf": "B12",
-      "adj_em": 26.02
+      "adj_em": 26.93
     },
     "Nebraska": {
-      "rank": 14,
-      "luck": 0.059,
-      "record": "6-0",
-      "conf": "B10",
-      "adj_em": 26.01
-    },
-    "Texas A&M": {
-      "rank": 15,
-      "luck": 0.017,
-      "record": "6-0",
-      "conf": "SEC",
-      "adj_em": 25.56
-    },
-    "Mississippi": {
-      "rank": 16,
-      "luck": 0.007,
-      "record": "6-0",
-      "conf": "SEC",
-      "adj_em": 25.24
-    },
-    "St. John's": {
-      "rank": 17,
-      "luck": 0.031,
-      "record": "6-0",
-      "conf": "BE",
-      "adj_em": 25.17
-    },
-    "UCLA": {
-      "rank": 18,
-      "luck": 0.073,
-      "record": "6-0",
-      "conf": "B10",
-      "adj_em": 25.06
-    },
-    "Texas Tech": {
-      "rank": 19,
-      "luck": -0.018,
-      "record": "5-1",
-      "conf": "B12",
-      "adj_em": 24.52
-    },
-    "Minnesota": {
-      "rank": 20,
-      "luck": 0.047,
+      "rank": 10,
+      "luck": 0.04,
       "record": "7-0",
       "conf": "B10",
-      "adj_em": 24.31
+      "adj_em": 26.62
     },
-    "Alabama": {
-      "rank": 21,
-      "luck": 0.003,
-      "record": "5-1",
+    "Texas": {
+      "rank": 11,
+      "luck": 0.094,
+      "record": "8-0",
       "conf": "SEC",
-      "adj_em": 23.88
+      "adj_em": 26.39
     },
-    "USC": {
-      "rank": 22,
-      "luck": 0.084,
-      "record": "6-0",
-      "conf": "B10",
-      "adj_em": 23.84
-    },
-    "Tennessee": {
-      "rank": 23,
-      "luck": 0.037,
-      "record": "6-0",
-      "conf": "SEC",
-      "adj_em": 23.43
-    },
-    "Baylor": {
-      "rank": 24,
-      "luck": -0.042,
-      "record": "5-1",
-      "conf": "B12",
-      "adj_em": 23.11
-    },
-    "Iowa": {
-      "rank": 25,
-      "luck": -0.172,
+    "Connecticut": {
+      "rank": 12,
+      "luck": -0.058,
       "record": "4-2",
-      "conf": "B10",
-      "adj_em": 22.4
+      "conf": "BE",
+      "adj_em": 26.07
     },
-    "LSU": {
-      "rank": 26,
-      "luck": 0.052,
-      "record": "6-0",
-      "conf": "SEC",
-      "adj_em": 21.98
+    "St. John's": {
+      "rank": 13,
+      "luck": -0.007,
+      "record": "7-1",
+      "conf": "BE",
+      "adj_em": 25.92
     },
-    "Missouri": {
-      "rank": 27,
-      "luck": -0.005,
+    "Michigan St.": {
+      "rank": 14,
+      "luck": 0.065,
       "record": "6-1",
-      "conf": "SEC",
-      "adj_em": 21.81
+      "conf": "B10",
+      "adj_em": 25.7
     },
     "Miami FL": {
-      "rank": 28,
-      "luck": -0.113,
-      "record": "5-2",
+      "rank": 15,
+      "luck": -0.056,
+      "record": "7-2",
       "conf": "ACC",
-      "adj_em": 21.35
+      "adj_em": 25.52
     },
-    "Oklahoma St.": {
-      "rank": 29,
-      "luck": -0.067,
-      "record": "4-2",
+    "Gonzaga": {
+      "rank": 16,
+      "luck": -0.062,
+      "record": "5-2",
+      "conf": "P12",
+      "adj_em": 25.4
+    },
+    "Texas Tech": {
+      "rank": 17,
+      "luck": 0.067,
+      "record": "7-1",
       "conf": "B12",
-      "adj_em": 21.32
+      "adj_em": 24.29
     },
-    "BYU": {
-      "rank": 30,
-      "luck": 0.032,
+    "Mississippi": {
+      "rank": 18,
+      "luck": -0.038,
       "record": "6-1",
+      "conf": "SEC",
+      "adj_em": 24.22
+    },
+    "Texas A&M": {
+      "rank": 19,
+      "luck": -0.004,
+      "record": "7-1",
+      "conf": "SEC",
+      "adj_em": 23.99
+    },
+    "Utah St.": {
+      "rank": 20,
+      "luck": -0.06,
+      "record": "7-1",
+      "conf": "P12",
+      "adj_em": 23.56
+    },
+    "Iowa": {
+      "rank": 21,
+      "luck": -0.158,
+      "record": "5-2",
+      "conf": "B10",
+      "adj_em": 23.36
+    },
+    "Iowa St.": {
+      "rank": 22,
+      "luck": -0.158,
+      "record": "4-3",
       "conf": "B12",
-      "adj_em": 21.05
+      "adj_em": 23.13
+    },
+    "UCLA": {
+      "rank": 23,
+      "luck": 0.052,
+      "record": "7-1",
+      "conf": "B10",
+      "adj_em": 23.08
+    },
+    "USC": {
+      "rank": 24,
+      "luck": 0.046,
+      "record": "7-1",
+      "conf": "B10",
+      "adj_em": 22.98
+    },
+    "Tennessee": {
+      "rank": 25,
+      "luck": 0.099,
+      "record": "7-1",
+      "conf": "SEC",
+      "adj_em": 22.48
+    },
+    "Alabama": {
+      "rank": 26,
+      "luck": -0.033,
+      "record": "6-2",
+      "conf": "SEC",
+      "adj_em": 22.16
+    },
+    "West Virginia": {
+      "rank": 27,
+      "luck": -0.038,
+      "record": "5-2",
+      "conf": "B12",
+      "adj_em": 22.12
+    },
+    "Indiana": {
+      "rank": 28,
+      "luck": 0.052,
+      "record": "8-0",
+      "conf": "B10",
+      "adj_em": 21.82
+    },
+    "Missouri": {
+      "rank": 29,
+      "luck": -0.012,
+      "record": "7-1",
+      "conf": "SEC",
+      "adj_em": 21.71
+    },
+    "Minnesota": {
+      "rank": 30,
+      "luck": 0.033,
+      "record": "7-1",
+      "conf": "B10",
+      "adj_em": 21.24
     },
     "Cincinnati": {
       "rank": 31,
-      "luck": -0.086,
-      "record": "5-1",
+      "luck": -0.02,
+      "record": "7-1",
       "conf": "B12",
-      "adj_em": 21.05
+      "adj_em": 21.21
     },
     "Auburn": {
       "rank": 32,
       "luck": -0.163,
       "record": "4-3",
       "conf": "SEC",
-      "adj_em": 20.65
+      "adj_em": 21.06
     },
-    "Utah St.": {
+    "LSU": {
       "rank": 33,
-      "luck": 0.0,
-      "record": "5-0",
-      "conf": "P12",
-      "adj_em": 20.63
-    },
-    "Indiana": {
-      "rank": 34,
-      "luck": 0.054,
-      "record": "7-0",
-      "conf": "B10",
-      "adj_em": 20.52
-    },
-    "Creighton": {
-      "rank": 35,
-      "luck": -0.012,
-      "record": "5-1",
-      "conf": "BE",
-      "adj_em": 20.44
-    },
-    "Louisville": {
-      "rank": 36,
-      "luck": 0.093,
-      "record": "4-1",
-      "conf": "ACC",
-      "adj_em": 20.37
-    },
-    "West Virginia": {
-      "rank": 37,
-      "luck": -0.066,
-      "record": "4-2",
-      "conf": "B12",
-      "adj_em": 20.12
-    },
-    "Arkansas": {
-      "rank": 38,
-      "luck": -0.074,
-      "record": "4-2",
+      "luck": 0.109,
+      "record": "8-0",
       "conf": "SEC",
-      "adj_em": 19.97
-    },
-    "DePaul": {
-      "rank": 39,
-      "luck": 0.089,
-      "record": "6-0",
-      "conf": "BE",
-      "adj_em": 19.93
+      "adj_em": 20.96
     },
     "Pittsburgh": {
-      "rank": 40,
-      "luck": 0.034,
-      "record": "7-0",
+      "rank": 34,
+      "luck": 0.045,
+      "record": "8-0",
       "conf": "ACC",
-      "adj_em": 19.58
+      "adj_em": 20.92
+    },
+    "BYU": {
+      "rank": 35,
+      "luck": 0.066,
+      "record": "7-1",
+      "conf": "B12",
+      "adj_em": 20.91
+    },
+    "Oklahoma St.": {
+      "rank": 36,
+      "luck": -0.035,
+      "record": "6-2",
+      "conf": "B12",
+      "adj_em": 20.46
+    },
+    "Arkansas": {
+      "rank": 37,
+      "luck": -0.14,
+      "record": "4-3",
+      "conf": "SEC",
+      "adj_em": 20.36
+    },
+    "Saint Mary's": {
+      "rank": 38,
+      "luck": -0.086,
+      "record": "7-2",
+      "conf": "WCC",
+      "adj_em": 20.35
+    },
+    "Creighton": {
+      "rank": 39,
+      "luck": 0.097,
+      "record": "7-2",
+      "conf": "BE",
+      "adj_em": 20.12
     },
     "Marquette": {
-      "rank": 41,
-      "luck": -0.122,
-      "record": "4-2",
+      "rank": 40,
+      "luck": -0.224,
+      "record": "4-4",
       "conf": "BE",
-      "adj_em": 19.57
+      "adj_em": 19.65
     },
-    "Purdue": {
+    "TCU": {
+      "rank": 41,
+      "luck": -0.037,
+      "record": "6-2",
+      "conf": "B12",
+      "adj_em": 19.29
+    },
+    "Baylor": {
       "rank": 42,
-      "luck": -0.153,
-      "record": "4-3",
-      "conf": "B10",
-      "adj_em": 19.31
+      "luck": -0.097,
+      "record": "5-3",
+      "conf": "B12",
+      "adj_em": 19.11
     },
     "Ohio St.": {
       "rank": 43,
-      "luck": -0.097,
-      "record": "4-3",
+      "luck": -0.078,
+      "record": "5-3",
       "conf": "B10",
-      "adj_em": 19.25
+      "adj_em": 18.98
     },
-    "Grand Canyon": {
+    "DePaul": {
       "rank": 44,
-      "luck": 0.059,
-      "record": "5-0",
-      "conf": "MWC",
-      "adj_em": 18.65
+      "luck": 0.026,
+      "record": "6-1",
+      "conf": "BE",
+      "adj_em": 18.87
     },
     "Michigan": {
       "rank": 45,
-      "luck": -0.075,
-      "record": "3-3",
+      "luck": -0.058,
+      "record": "4-4",
       "conf": "B10",
-      "adj_em": 18.65
+      "adj_em": 17.71
     },
-    "North Carolina": {
+    "Grand Canyon": {
       "rank": 46,
-      "luck": -0.007,
-      "record": "5-1",
-      "conf": "ACC",
-      "adj_em": 17.56
-    },
-    "Saint Mary's": {
-      "rank": 47,
-      "luck": -0.032,
-      "record": "6-1",
-      "conf": "WCC",
-      "adj_em": 17.22
-    },
-    "Virginia Tech": {
-      "rank": 48,
-      "luck": 0.106,
-      "record": "6-1",
-      "conf": "ACC",
-      "adj_em": 17.17
-    },
-    "TCU": {
-      "rank": 49,
-      "luck": 0.011,
-      "record": "5-1",
-      "conf": "B12",
-      "adj_em": 17.06
-    },
-    "Georgia": {
-      "rank": 50,
-      "luck": 0.137,
-      "record": "6-0",
-      "conf": "SEC",
-      "adj_em": 16.92
-    },
-    "Florida St.": {
-      "rank": 51,
-      "luck": -0.057,
-      "record": "6-1",
-      "conf": "ACC",
-      "adj_em": 16.75
-    },
-    "Notre Dame": {
-      "rank": 52,
-      "luck": 0.047,
-      "record": "7-1",
-      "conf": "ACC",
-      "adj_em": 16.74
-    },
-    "Villanova": {
-      "rank": 53,
-      "luck": -0.025,
-      "record": "5-2",
-      "conf": "BE",
-      "adj_em": 16.43
-    },
-    "High Point": {
-      "rank": 54,
-      "luck": 0.019,
+      "luck": 0.064,
       "record": "7-0",
-      "conf": "BSth",
-      "adj_em": 16.2
+      "conf": "MWC",
+      "adj_em": 17.68
     },
-    "Providence": {
-      "rank": 55,
-      "luck": 0.014,
-      "record": "5-2",
-      "conf": "BE",
-      "adj_em": 16.14
-    },
-    "Xavier": {
-      "rank": 56,
-      "luck": 0.053,
-      "record": "5-1",
-      "conf": "BE",
-      "adj_em": 15.92
+    "Purdue": {
+      "rank": 47,
+      "luck": -0.186,
+      "record": "4-4",
+      "conf": "B10",
+      "adj_em": 17.45
     },
     "N.C. State": {
-      "rank": 57,
-      "luck": -0.045,
-      "record": "5-1",
+      "rank": 48,
+      "luck": -0.053,
+      "record": "7-1",
       "conf": "ACC",
-      "adj_em": 15.89
+      "adj_em": 16.7
+    },
+    "Florida St.": {
+      "rank": 49,
+      "luck": -0.055,
+      "record": "7-1",
+      "conf": "ACC",
+      "adj_em": 16.62
+    },
+    "Notre Dame": {
+      "rank": 50,
+      "luck": 0.034,
+      "record": "8-1",
+      "conf": "ACC",
+      "adj_em": 16.59
+    },
+    "Virginia Tech": {
+      "rank": 51,
+      "luck": 0.114,
+      "record": "7-1",
+      "conf": "ACC",
+      "adj_em": 16.42
+    },
+    "Xavier": {
+      "rank": 52,
+      "luck": 0.04,
+      "record": "6-2",
+      "conf": "BE",
+      "adj_em": 16.41
+    },
+    "Providence": {
+      "rank": 53,
+      "luck": -0.05,
+      "record": "5-3",
+      "conf": "BE",
+      "adj_em": 16.4
+    },
+    "Villanova": {
+      "rank": 54,
+      "luck": -0.039,
+      "record": "5-3",
+      "conf": "BE",
+      "adj_em": 16.03
+    },
+    "Wichita St.": {
+      "rank": 55,
+      "luck": 0.033,
+      "record": "7-1",
+      "conf": "Amer",
+      "adj_em": 15.95
+    },
+    "North Carolina": {
+      "rank": 56,
+      "luck": -0.02,
+      "record": "5-2",
+      "conf": "ACC",
+      "adj_em": 15.79
     },
     "Memphis": {
-      "rank": 58,
-      "luck": 0.205,
-      "record": "4-1",
+      "rank": 57,
+      "luck": 0.148,
+      "record": "6-2",
       "conf": "Amer",
-      "adj_em": 15.48
-    },
-    "Seton Hall": {
-      "rank": 59,
-      "luck": 0.079,
-      "record": "6-1",
-      "conf": "BE",
-      "adj_em": 15.46
+      "adj_em": 15.57
     },
     "Rutgers": {
-      "rank": 60,
+      "rank": 58,
       "luck": -0.096,
       "record": "5-2",
       "conf": "B10",
-      "adj_em": 15.27
+      "adj_em": 15.5
     },
-    "Saint Louis": {
-      "rank": 61,
-      "luck": -0.138,
-      "record": "3-3",
-      "conf": "A10",
+    "Georgia": {
+      "rank": 59,
+      "luck": 0.012,
+      "record": "6-2",
+      "conf": "SEC",
       "adj_em": 15.22
     },
-    "Wichita St.": {
-      "rank": 62,
-      "luck": -0.014,
-      "record": "6-1",
-      "conf": "Amer",
-      "adj_em": 14.99
+    "Oregon": {
+      "rank": 60,
+      "luck": -0.135,
+      "record": "4-3",
+      "conf": "B10",
+      "adj_em": 14.93
     },
     "VCU": {
-      "rank": 63,
-      "luck": -0.037,
-      "record": "4-2",
+      "rank": 61,
+      "luck": 0.017,
+      "record": "5-2",
       "conf": "A10",
-      "adj_em": 14.98
-    },
-    "SMU": {
-      "rank": 64,
-      "luck": 0.066,
-      "record": "6-0",
-      "conf": "ACC",
-      "adj_em": 14.8
-    },
-    "Mississippi St.": {
-      "rank": 65,
-      "luck": 0.068,
-      "record": "5-1",
-      "conf": "SEC",
-      "adj_em": 14.7
-    },
-    "Maryland": {
-      "rank": 66,
-      "luck": -0.193,
-      "record": "3-3",
-      "conf": "B10",
-      "adj_em": 14.68
-    },
-    "Kentucky": {
-      "rank": 67,
-      "luck": 0.053,
-      "record": "4-2",
-      "conf": "SEC",
-      "adj_em": 14.62
+      "adj_em": 14.91
     },
     "San Diego St.": {
-      "rank": 68,
-      "luck": 0.048,
-      "record": "5-1",
+      "rank": 62,
+      "luck": 0.009,
+      "record": "6-2",
       "conf": "P12",
-      "adj_em": 14.12
+      "adj_em": 14.75
+    },
+    "Kentucky": {
+      "rank": 63,
+      "luck": -0.029,
+      "record": "4-3",
+      "conf": "SEC",
+      "adj_em": 14.56
+    },
+    "High Point": {
+      "rank": 64,
+      "luck": 0.031,
+      "record": "8-0",
+      "conf": "BSth",
+      "adj_em": 14.41
+    },
+    "Saint Louis": {
+      "rank": 65,
+      "luck": -0.118,
+      "record": "4-4",
+      "conf": "A10",
+      "adj_em": 14.09
+    },
+    "Seton Hall": {
+      "rank": 66,
+      "luck": 0.109,
+      "record": "7-1",
+      "conf": "BE",
+      "adj_em": 14.07
+    },
+    "UC Santa Barbara": {
+      "rank": 67,
+      "luck": 0.017,
+      "record": "7-0",
+      "conf": "BW",
+      "adj_em": 13.97
     },
     "Texas St.": {
-      "rank": 69,
-      "luck": 0.019,
-      "record": "7-0",
+      "rank": 68,
+      "luck": 0.014,
+      "record": "10-0",
       "conf": "P12",
-      "adj_em": 13.69
+      "adj_em": 13.92
+    },
+    "Wisconsin": {
+      "rank": 69,
+      "luck": 0.009,
+      "record": "5-2",
+      "conf": "B10",
+      "adj_em": 13.82
+    },
+    "Boise St.": {
+      "rank": 70,
+      "luck": 0.041,
+      "record": "7-2",
+      "conf": "P12",
+      "adj_em": 13.24
+    },
+    "California": {
+      "rank": 71,
+      "luck": 0.019,
+      "record": "6-2",
+      "conf": "ACC",
+      "adj_em": 13.08
     },
     "Murray St.": {
-      "rank": 70,
+      "rank": 72,
       "luck": -0.047,
       "record": "6-1",
       "conf": "MVC",
-      "adj_em": 13.18
-    },
-    "Georgetown": {
-      "rank": 71,
-      "luck": 0.046,
-      "record": "6-0",
-      "conf": "BE",
-      "adj_em": 12.8
+      "adj_em": 13.06
     },
     "Nevada": {
-      "rank": 72,
-      "luck": -0.004,
-      "record": "5-2",
-      "conf": "MWC",
-      "adj_em": 12.75
-    },
-    "Oregon St.": {
       "rank": 73,
-      "luck": 0.066,
-      "record": "8-0",
-      "conf": "P12",
-      "adj_em": 12.64
-    },
-    "Oregon": {
-      "rank": 74,
-      "luck": -0.108,
-      "record": "3-2",
-      "conf": "B10",
-      "adj_em": 12.61
-    },
-    "UC Santa Barbara": {
-      "rank": 75,
-      "luck": 0.012,
-      "record": "6-0",
-      "conf": "BW",
-      "adj_em": 12.48
-    },
-    "Wisconsin": {
-      "rank": 76,
-      "luck": 0.024,
-      "record": "4-2",
-      "conf": "B10",
-      "adj_em": 12.46
-    },
-    "Arizona St.": {
-      "rank": 77,
-      "luck": 0.047,
-      "record": "5-0",
-      "conf": "B12",
-      "adj_em": 12.45
-    },
-    "UCF": {
-      "rank": 78,
-      "luck": -0.015,
-      "record": "4-2",
-      "conf": "B12",
-      "adj_em": 11.78
+      "luck": -0.004,
+      "record": "6-2",
+      "conf": "MWC",
+      "adj_em": 13.05
     },
     "New Mexico": {
-      "rank": 79,
-      "luck": -0.085,
-      "record": "3-2",
+      "rank": 74,
+      "luck": -0.012,
+      "record": "5-2",
       "conf": "MWC",
-      "adj_em": 11.55
+      "adj_em": 12.93
     },
-    "Boise St.": {
-      "rank": 80,
-      "luck": 0.005,
-      "record": "4-2",
-      "conf": "P12",
-      "adj_em": 11.13
-    },
-    "Oklahoma": {
-      "rank": 81,
-      "luck": -0.053,
-      "record": "4-2",
+    "Mississippi St.": {
+      "rank": 75,
+      "luck": -0.062,
+      "record": "5-3",
       "conf": "SEC",
-      "adj_em": 10.75
-    },
-    "Wake Forest": {
-      "rank": 82,
-      "luck": 0.092,
-      "record": "5-1",
-      "conf": "ACC",
-      "adj_em": 10.59
-    },
-    "Clemson": {
-      "rank": 83,
-      "luck": -0.071,
-      "record": "4-3",
-      "conf": "ACC",
-      "adj_em": 10.54
-    },
-    "Washington": {
-      "rank": 84,
-      "luck": 0.017,
-      "record": "5-1",
-      "conf": "B10",
-      "adj_em": 10.31
+      "adj_em": 12.87
     },
     "Butler": {
-      "rank": 85,
-      "luck": -0.109,
-      "record": "4-3",
+      "rank": 76,
+      "luck": -0.106,
+      "record": "5-3",
       "conf": "BE",
-      "adj_em": 10.23
+      "adj_em": 12.56
     },
-    "Syracuse": {
-      "rank": 86,
-      "luck": -0.007,
-      "record": "4-2",
-      "conf": "ACC",
-      "adj_em": 9.98
+    "UCF": {
+      "rank": 77,
+      "luck": -0.072,
+      "record": "5-3",
+      "conf": "B12",
+      "adj_em": 12.2
     },
-    "California": {
-      "rank": 87,
-      "luck": -0.007,
+    "Oklahoma": {
+      "rank": 78,
+      "luck": -0.021,
       "record": "5-2",
+      "conf": "SEC",
+      "adj_em": 12.16
+    },
+    "Maryland": {
+      "rank": 79,
+      "luck": -0.244,
+      "record": "3-5",
+      "conf": "B10",
+      "adj_em": 12.07
+    },
+    "Wake Forest": {
+      "rank": 80,
+      "luck": 0.033,
+      "record": "6-2",
       "conf": "ACC",
-      "adj_em": 9.88
+      "adj_em": 11.95
+    },
+    "Georgetown": {
+      "rank": 81,
+      "luck": 0.007,
+      "record": "6-2",
+      "conf": "BE",
+      "adj_em": 11.86
+    },
+    "Oregon St.": {
+      "rank": 82,
+      "luck": 0.073,
+      "record": "9-0",
+      "conf": "P12",
+      "adj_em": 11.81
+    },
+    "SMU": {
+      "rank": 83,
+      "luck": 0.058,
+      "record": "6-2",
+      "conf": "ACC",
+      "adj_em": 11.6
+    },
+    "South Carolina": {
+      "rank": 84,
+      "luck": -0.008,
+      "record": "6-1",
+      "conf": "SEC",
+      "adj_em": 11.33
+    },
+    "Arizona St.": {
+      "rank": 85,
+      "luck": -0.085,
+      "record": "5-2",
+      "conf": "B12",
+      "adj_em": 11.27
+    },
+    "Wyoming": {
+      "rank": 86,
+      "luck": -0.054,
+      "record": "6-2",
+      "conf": "MWC",
+      "adj_em": 11.22
     },
     "Santa Clara": {
-      "rank": 88,
-      "luck": 0.123,
-      "record": "6-2",
+      "rank": 87,
+      "luck": 0.095,
+      "record": "7-2",
       "conf": "WCC",
-      "adj_em": 9.45
+      "adj_em": 10.74
+    },
+    "South Florida": {
+      "rank": 88,
+      "luck": -0.111,
+      "record": "5-3",
+      "conf": "Amer",
+      "adj_em": 10.25
     },
     "Stanford": {
       "rank": 89,
-      "luck": -0.031,
+      "luck": -0.089,
+      "record": "6-3",
+      "conf": "ACC",
+      "adj_em": 10.23
+    },
+    "Clemson": {
+      "rank": 90,
+      "luck": -0.126,
+      "record": "4-4",
+      "conf": "ACC",
+      "adj_em": 10.05
+    },
+    "George Mason": {
+      "rank": 91,
+      "luck": -0.058,
+      "record": "7-1",
+      "conf": "A10",
+      "adj_em": 9.99
+    },
+    "Syracuse": {
+      "rank": 92,
+      "luck": 0.005,
       "record": "5-2",
       "conf": "ACC",
-      "adj_em": 9.44
+      "adj_em": 9.98
     },
-    "South Carolina": {
-      "rank": 90,
-      "luck": 0.056,
-      "record": "5-0",
-      "conf": "SEC",
-      "adj_em": 9.03
-    },
-    "Wyoming": {
-      "rank": 91,
-      "luck": -0.052,
-      "record": "5-2",
-      "conf": "MWC",
-      "adj_em": 9.0
-    },
-    "South Florida": {
-      "rank": 92,
-      "luck": -0.172,
-      "record": "4-3",
-      "conf": "Amer",
-      "adj_em": 8.95
-    },
-    "Wright St.": {
+    "Davidson": {
       "rank": 93,
-      "luck": -0.027,
-      "record": "6-1",
-      "conf": "Horz",
-      "adj_em": 8.74
+      "luck": -0.051,
+      "record": "6-2",
+      "conf": "A10",
+      "adj_em": 9.82
+    },
+    "Washington": {
+      "rank": 94,
+      "luck": -0.057,
+      "record": "6-2",
+      "conf": "B10",
+      "adj_em": 9.49
     },
     "George Washington": {
-      "rank": 94,
-      "luck": -0.117,
-      "record": "5-2",
+      "rank": 95,
+      "luck": -0.112,
+      "record": "6-2",
       "conf": "A10",
-      "adj_em": 8.59
+      "adj_em": 9.1
     },
     "Boston College": {
-      "rank": 95,
-      "luck": 0.02,
-      "record": "6-0",
-      "conf": "ACC",
-      "adj_em": 8.32
-    },
-    "Colorado": {
       "rank": 96,
-      "luck": -0.08,
-      "record": "3-3",
-      "conf": "B12",
-      "adj_em": 8.24
+      "luck": 0.054,
+      "record": "7-1",
+      "conf": "ACC",
+      "adj_em": 8.88
     },
     "Penn St.": {
       "rank": 97,
-      "luck": 0.019,
-      "record": "5-1",
+      "luck": 0.026,
+      "record": "6-2",
       "conf": "B10",
-      "adj_em": 8.19
+      "adj_em": 8.56
+    },
+    "Colorado": {
+      "rank": 98,
+      "luck": -0.126,
+      "record": "3-4",
+      "conf": "B12",
+      "adj_em": 8.54
+    },
+    "Wright St.": {
+      "rank": 99,
+      "luck": -0.097,
+      "record": "6-2",
+      "conf": "Horz",
+      "adj_em": 7.54
+    },
+    "Colorado St.": {
+      "rank": 100,
+      "luck": 0.053,
+      "record": "5-3",
+      "conf": "P12",
+      "adj_em": 7.36
+    },
+    "UNLV": {
+      "rank": 101,
+      "luck": 0.082,
+      "record": "5-3",
+      "conf": "MWC",
+      "adj_em": 7.36
     },
     "Western Kentucky": {
-      "rank": 98,
-      "luck": -0.155,
-      "record": "5-2",
+      "rank": 102,
+      "luck": -0.017,
+      "record": "5-3",
       "conf": "CUSA",
-      "adj_em": 7.56
-    },
-    "Davidson": {
-      "rank": 99,
-      "luck": -0.09,
-      "record": "4-2",
-      "conf": "A10",
-      "adj_em": 7.34
-    },
-    "Seattle": {
-      "rank": 100,
-      "luck": 0.017,
-      "record": "5-2",
-      "conf": "WCC",
-      "adj_em": 7.1
-    },
-    "George Mason": {
-      "rank": 101,
-      "luck": -0.082,
-      "record": "5-1",
-      "conf": "A10",
-      "adj_em": 7.09
+      "adj_em": 7.14
     },
     "Illinois St.": {
-      "rank": 102,
+      "rank": 103,
       "luck": -0.189,
       "record": "4-4",
       "conf": "MVC",
-      "adj_em": 6.74
-    },
-    "Colorado St.": {
-      "rank": 103,
-      "luck": 0.006,
-      "record": "4-3",
-      "conf": "P12",
-      "adj_em": 6.72
+      "adj_em": 7.0
     },
     "Miami OH": {
       "rank": 104,
       "luck": 0.0,
-      "record": "5-0",
+      "record": "6-0",
       "conf": "MAC",
-      "adj_em": 6.67
-    },
-    "UNLV": {
-      "rank": 105,
-      "luck": 0.098,
-      "record": "4-3",
-      "conf": "MWC",
-      "adj_em": 6.49
-    },
-    "Akron": {
-      "rank": 106,
-      "luck": -0.111,
-      "record": "5-2",
-      "conf": "MAC",
-      "adj_em": 6.46
-    },
-    "Washington St.": {
-      "rank": 107,
-      "luck": -0.106,
-      "record": "3-4",
-      "conf": "P12",
-      "adj_em": 6.26
-    },
-    "Northwestern": {
-      "rank": 108,
-      "luck": 0.007,
-      "record": "4-3",
-      "conf": "B10",
-      "adj_em": 6.12
+      "adj_em": 6.68
     },
     "Charlotte": {
-      "rank": 109,
-      "luck": -0.028,
-      "record": "4-2",
+      "rank": 105,
+      "luck": -0.02,
+      "record": "6-2",
       "conf": "Amer",
-      "adj_em": 5.75
+      "adj_em": 6.22
+    },
+    "Seattle": {
+      "rank": 106,
+      "luck": -0.05,
+      "record": "5-3",
+      "conf": "WCC",
+      "adj_em": 6.16
     },
     "Rhode Island": {
-      "rank": 110,
+      "rank": 107,
       "luck": 0.001,
-      "record": "6-1",
+      "record": "7-1",
       "conf": "A10",
-      "adj_em": 5.74
+      "adj_em": 5.87
+    },
+    "Washington St.": {
+      "rank": 108,
+      "luck": -0.058,
+      "record": "4-4",
+      "conf": "P12",
+      "adj_em": 5.86
+    },
+    "UC Irvine": {
+      "rank": 109,
+      "luck": -0.136,
+      "record": "4-3",
+      "conf": "BW",
+      "adj_em": 5.85
+    },
+    "Tulsa": {
+      "rank": 110,
+      "luck": -0.053,
+      "record": "5-3",
+      "conf": "Amer",
+      "adj_em": 5.69
     },
     "Montana St.": {
       "rank": 111,
       "luck": -0.134,
-      "record": "2-4",
+      "record": "3-4",
       "conf": "BSky",
-      "adj_em": 5.5
+      "adj_em": 5.29
     },
-    "Utah Valley": {
+    "Northwestern": {
       "rank": 112,
-      "luck": 0.083,
-      "record": "5-1",
-      "conf": "BW",
-      "adj_em": 5.05
+      "luck": 0.055,
+      "record": "5-3",
+      "conf": "B10",
+      "adj_em": 5.19
     },
-    "UNC Wilmington": {
+    "Dayton": {
       "rank": 113,
-      "luck": -0.06,
-      "record": "5-1",
-      "conf": "CAA",
-      "adj_em": 4.86
-    },
-    "Kansas St.": {
-      "rank": 114,
       "luck": -0.039,
-      "record": "3-3",
-      "conf": "B12",
-      "adj_em": 4.83
+      "record": "4-4",
+      "conf": "A10",
+      "adj_em": 4.98
     },
-    "UC Irvine": {
-      "rank": 115,
-      "luck": -0.252,
-      "record": "3-3",
-      "conf": "BW",
-      "adj_em": 4.6
-    },
-    "Tulsa": {
-      "rank": 116,
-      "luck": -0.025,
-      "record": "4-3",
-      "conf": "Amer",
-      "adj_em": 4.59
+    "San Diego": {
+      "rank": 114,
+      "luck": 0.041,
+      "record": "7-1",
+      "conf": "WCC",
+      "adj_em": 4.65
     },
     "Sam Houston St.": {
-      "rank": 117,
+      "rank": 115,
       "luck": -0.031,
-      "record": "3-4",
+      "record": "4-4",
       "conf": "CUSA",
-      "adj_em": 4.37
+      "adj_em": 4.62
     },
     "James Madison": {
-      "rank": 118,
-      "luck": -0.04,
-      "record": "5-2",
+      "rank": 116,
+      "luck": 0.006,
+      "record": "6-2",
       "conf": "SB",
-      "adj_em": 4.33
+      "adj_em": 4.48
+    },
+    "UTEP": {
+      "rank": 117,
+      "luck": 0.016,
+      "record": "6-1",
+      "conf": "MWC",
+      "adj_em": 4.47
+    },
+    "UNC Wilmington": {
+      "rank": 118,
+      "luck": 0.023,
+      "record": "8-1",
+      "conf": "CAA",
+      "adj_em": 4.42
     },
     "Fordham": {
       "rank": 119,
-      "luck": 0.118,
-      "record": "5-2",
+      "luck": 0.151,
+      "record": "7-2",
       "conf": "A10",
-      "adj_em": 4.31
+      "adj_em": 4.36
+    },
+    "Akron": {
+      "rank": 120,
+      "luck": -0.124,
+      "record": "5-3",
+      "conf": "MAC",
+      "adj_em": 4.23
     },
     "McNeese": {
-      "rank": 120,
-      "luck": -0.081,
-      "record": "2-2",
-      "conf": "Slnd",
-      "adj_em": 4.19
-    },
-    "San Diego": {
       "rank": 121,
-      "luck": 0.05,
-      "record": "6-1",
-      "conf": "WCC",
-      "adj_em": 4.12
-    },
-    "Richmond": {
-      "rank": 122,
-      "luck": -0.035,
-      "record": "4-3",
-      "conf": "A10",
-      "adj_em": 3.77
+      "luck": 0.047,
+      "record": "3-2",
+      "conf": "Slnd",
+      "adj_em": 4.0
     },
     "St. Bonaventure": {
-      "rank": 123,
-      "luck": 0.051,
-      "record": "6-1",
+      "rank": 122,
+      "luck": 0.082,
+      "record": "7-1",
       "conf": "A10",
-      "adj_em": 3.7
-    },
-    "Dayton": {
-      "rank": 124,
-      "luck": -0.095,
-      "record": "3-4",
-      "conf": "A10",
-      "adj_em": 3.69
+      "adj_em": 3.92
     },
     "Loyola Chicago": {
-      "rank": 125,
-      "luck": -0.077,
-      "record": "4-3",
+      "rank": 123,
+      "luck": -0.126,
+      "record": "4-4",
       "conf": "A10",
-      "adj_em": 3.63
+      "adj_em": 3.71
+    },
+    "Tennessee Tech": {
+      "rank": 124,
+      "luck": 0.052,
+      "record": "7-2",
+      "conf": "SC",
+      "adj_em": 3.47
     },
     "North Texas": {
-      "rank": 126,
-      "luck": -0.013,
-      "record": "3-2",
+      "rank": 125,
+      "luck": 0.039,
+      "record": "5-3",
       "conf": "Amer",
-      "adj_em": 3.08
+      "adj_em": 3.38
+    },
+    "Saint Joseph's": {
+      "rank": 126,
+      "luck": 0.108,
+      "record": "7-1",
+      "conf": "A10",
+      "adj_em": 3.21
+    },
+    "Kansas St.": {
+      "rank": 127,
+      "luck": -0.079,
+      "record": "3-5",
+      "conf": "B12",
+      "adj_em": 3.03
     },
     "Furman": {
-      "rank": 127,
-      "luck": 0.03,
-      "record": "7-1",
-      "conf": "SC",
-      "adj_em": 2.98
-    },
-    "Penn": {
       "rank": 128,
-      "luck": 0.023,
-      "record": "4-3",
-      "conf": "Ivy",
-      "adj_em": 2.8
+      "luck": 0.06,
+      "record": "8-1",
+      "conf": "SC",
+      "adj_em": 2.89
+    },
+    "Charleston": {
+      "rank": 129,
+      "luck": 0.053,
+      "record": "6-2",
+      "conf": "CAA",
+      "adj_em": 2.79
+    },
+    "San Jose St.": {
+      "rank": 130,
+      "luck": -0.039,
+      "record": "5-3",
+      "conf": "MWC",
+      "adj_em": 2.69
+    },
+    "Duquesne": {
+      "rank": 131,
+      "luck": 0.102,
+      "record": "6-2",
+      "conf": "A10",
+      "adj_em": 2.42
+    },
+    "Central Arkansas": {
+      "rank": 132,
+      "luck": 0.043,
+      "record": "5-3",
+      "conf": "UAC",
+      "adj_em": 2.38
     },
     "Pacific": {
-      "rank": 129,
-      "luck": -0.009,
-      "record": "5-1",
+      "rank": 133,
+      "luck": -0.038,
+      "record": "7-2",
       "conf": "WCC",
-      "adj_em": 2.33
+      "adj_em": 2.29
+    },
+    "Richmond": {
+      "rank": 134,
+      "luck": 0.064,
+      "record": "6-3",
+      "conf": "A10",
+      "adj_em": 2.28
+    },
+    "Utah Valley": {
+      "rank": 135,
+      "luck": 0.155,
+      "record": "5-2",
+      "conf": "BW",
+      "adj_em": 2.2
+    },
+    "Illinois Chicago": {
+      "rank": 136,
+      "luck": -0.011,
+      "record": "5-3",
+      "conf": "MVC",
+      "adj_em": 2.0
     },
     "Utah": {
-      "rank": 130,
+      "rank": 137,
       "luck": 0.015,
       "record": "3-3",
       "conf": "B12",
-      "adj_em": 2.27
-    },
-    "Central Arkansas": {
-      "rank": 131,
-      "luck": 0.043,
-      "record": "4-3",
-      "conf": "UAC",
-      "adj_em": 2.24
-    },
-    "UTEP": {
-      "rank": 132,
-      "luck": 0.03,
-      "record": "5-1",
-      "conf": "MWC",
-      "adj_em": 2.17
-    },
-    "Saint Joseph's": {
-      "rank": 133,
-      "luck": 0.126,
-      "record": "5-1",
-      "conf": "A10",
-      "adj_em": 2.15
+      "adj_em": 1.93
     },
     "Western Michigan": {
-      "rank": 134,
-      "luck": 0.037,
-      "record": "5-1",
-      "conf": "MAC",
-      "adj_em": 1.8
-    },
-    "Tennessee Tech": {
-      "rank": 135,
-      "luck": 0.044,
-      "record": "6-2",
-      "conf": "SC",
-      "adj_em": 1.75
-    },
-    "St. Thomas": {
-      "rank": 136,
-      "luck": -0.089,
-      "record": "5-3",
-      "conf": "Sum",
-      "adj_em": 1.69
-    },
-    "Georgia Tech": {
-      "rank": 137,
-      "luck": 0.01,
-      "record": "5-2",
-      "conf": "ACC",
-      "adj_em": 1.68
-    },
-    "Illinois Chicago": {
       "rank": 138,
-      "luck": -0.026,
-      "record": "4-3",
-      "conf": "MVC",
+      "luck": 0.037,
+      "record": "6-1",
+      "conf": "MAC",
       "adj_em": 1.67
     },
-    "Florida Atlantic": {
-      "rank": 139,
-      "luck": 0.238,
-      "record": "5-1",
-      "conf": "Amer",
-      "adj_em": 1.65
-    },
-    "Duquesne": {
-      "rank": 140,
-      "luck": 0.148,
-      "record": "5-2",
-      "conf": "A10",
-      "adj_em": 1.61
-    },
-    "Columbia": {
-      "rank": 141,
-      "luck": 0.025,
-      "record": "5-1",
-      "conf": "Ivy",
-      "adj_em": 1.5
-    },
     "Liberty": {
-      "rank": 142,
-      "luck": 0.085,
-      "record": "4-2",
+      "rank": 139,
+      "luck": -0.004,
+      "record": "5-4",
       "conf": "CUSA",
-      "adj_em": 1.35
+      "adj_em": 1.22
     },
-    "Charleston": {
-      "rank": 143,
-      "luck": -0.035,
-      "record": "4-2",
-      "conf": "CAA",
-      "adj_em": 1.2
+    "Florida Atlantic": {
+      "rank": 140,
+      "luck": 0.138,
+      "record": "5-2",
+      "conf": "Amer",
+      "adj_em": 1.22
     },
     "Old Dominion": {
-      "rank": 144,
-      "luck": 0.143,
-      "record": "6-1",
+      "rank": 141,
+      "luck": 0.087,
+      "record": "6-2",
       "conf": "SB",
-      "adj_em": 0.99
+      "adj_em": 1.16
     },
-    "Toledo": {
-      "rank": 145,
-      "luck": 0.057,
-      "record": "3-3",
-      "conf": "MAC",
-      "adj_em": 0.94
+    "UC San Diego": {
+      "rank": 142,
+      "luck": 0.136,
+      "record": "4-3",
+      "conf": "BW",
+      "adj_em": 1.06
     },
     "Stephen F. Austin": {
-      "rank": 146,
+      "rank": 143,
       "luck": -0.002,
       "record": "6-1",
       "conf": "Slnd",
-      "adj_em": 0.93
+      "adj_em": 0.89
     },
-    "Cal St. Fullerton": {
-      "rank": 147,
-      "luck": 0.05,
-      "record": "3-2",
-      "conf": "BW",
-      "adj_em": 0.83
+    "Georgia Tech": {
+      "rank": 144,
+      "luck": 0.003,
+      "record": "6-2",
+      "conf": "ACC",
+      "adj_em": 0.88
     },
     "Valparaiso": {
-      "rank": 148,
-      "luck": 0.053,
-      "record": "4-2",
-      "conf": "MVC",
-      "adj_em": 0.82
-    },
-    "Ohio": {
-      "rank": 149,
-      "luck": 0.219,
-      "record": "4-1",
-      "conf": "MAC",
-      "adj_em": 0.76
-    },
-    "Kennesaw St.": {
-      "rank": 150,
-      "luck": -0.003,
+      "rank": 145,
+      "luck": 0.074,
       "record": "5-2",
-      "conf": "CUSA",
-      "adj_em": 0.68
+      "conf": "MVC",
+      "adj_em": 0.86
     },
-    "Pepperdine": {
-      "rank": 151,
-      "luck": -0.311,
-      "record": "4-3",
-      "conf": "WCC",
-      "adj_em": 0.58
-    },
-    "San Jose St.": {
-      "rank": 152,
-      "luck": -0.045,
-      "record": "4-3",
-      "conf": "MWC",
-      "adj_em": 0.43
-    },
-    "UC San Diego": {
-      "rank": 153,
-      "luck": 0.078,
-      "record": "3-3",
+    "Cal St. Fullerton": {
+      "rank": 146,
+      "luck": 0.094,
+      "record": "4-2",
       "conf": "BW",
-      "adj_em": 0.27
+      "adj_em": 0.8
     },
-    "Loyola Marymount": {
-      "rank": 154,
-      "luck": -0.14,
-      "record": "4-3",
-      "conf": "WCC",
-      "adj_em": 0.15
+    "Penn": {
+      "rank": 147,
+      "luck": 0.008,
+      "record": "5-4",
+      "conf": "Ivy",
+      "adj_em": 0.74
     },
-    "UAB": {
-      "rank": 155,
-      "luck": 0.04,
-      "record": "4-3",
-      "conf": "Amer",
-      "adj_em": 0.11
+    "Columbia": {
+      "rank": 148,
+      "luck": -0.058,
+      "record": "6-2",
+      "conf": "Ivy",
+      "adj_em": 0.64
     },
     "Marshall": {
-      "rank": 156,
-      "luck": -0.193,
-      "record": "2-4",
+      "rank": 149,
+      "luck": -0.126,
+      "record": "4-4",
       "conf": "SB",
-      "adj_em": -0.25
-    },
-    "Drake": {
-      "rank": 157,
-      "luck": -0.139,
-      "record": "4-2",
-      "conf": "MVC",
-      "adj_em": -0.43
-    },
-    "Eastern Michigan": {
-      "rank": 158,
-      "luck": 0.216,
-      "record": "5-1",
-      "conf": "MAC",
-      "adj_em": -0.67
-    },
-    "Eastern Washington": {
-      "rank": 159,
-      "luck": 0.055,
-      "record": "2-4",
-      "conf": "BSky",
-      "adj_em": -0.83
-    },
-    "Southern Illinois": {
-      "rank": 160,
-      "luck": -0.204,
-      "record": "3-4",
-      "conf": "MVC",
-      "adj_em": -0.86
+      "adj_em": 0.49
     },
     "Princeton": {
-      "rank": 161,
-      "luck": 0.072,
-      "record": "4-2",
+      "rank": 150,
+      "luck": 0.068,
+      "record": "6-3",
       "conf": "Ivy",
-      "adj_em": -0.99
+      "adj_em": 0.42
     },
-    "Belmont": {
-      "rank": 162,
-      "luck": 0.111,
-      "record": "5-2",
-      "conf": "MVC",
-      "adj_em": -1.23
+    "St. Thomas": {
+      "rank": 151,
+      "luck": -0.182,
+      "record": "5-6",
+      "conf": "Sum",
+      "adj_em": 0.38
+    },
+    "Loyola Marymount": {
+      "rank": 152,
+      "luck": -0.125,
+      "record": "5-4",
+      "conf": "WCC",
+      "adj_em": 0.08
+    },
+    "Pepperdine": {
+      "rank": 153,
+      "luck": -0.092,
+      "record": "6-3",
+      "conf": "WCC",
+      "adj_em": -0.0
+    },
+    "UAB": {
+      "rank": 154,
+      "luck": 0.04,
+      "record": "5-3",
+      "conf": "Amer",
+      "adj_em": -0.09
+    },
+    "Toledo": {
+      "rank": 155,
+      "luck": 0.021,
+      "record": "3-4",
+      "conf": "MAC",
+      "adj_em": -0.1
+    },
+    "Fresno St.": {
+      "rank": 156,
+      "luck": 0.097,
+      "record": "6-2",
+      "conf": "P12",
+      "adj_em": -0.18
     },
     "Massachusetts": {
-      "rank": 163,
-      "luck": -0.022,
-      "record": "3-2",
-      "conf": "MAC",
-      "adj_em": -1.24
-    },
-    "East Tennessee St.": {
-      "rank": 164,
-      "luck": -0.013,
-      "record": "3-3",
-      "conf": "SC",
-      "adj_em": -1.27
-    },
-    "Temple": {
-      "rank": 165,
-      "luck": -0.024,
-      "record": "3-4",
-      "conf": "Amer",
-      "adj_em": -1.4
-    },
-    "American": {
-      "rank": 166,
-      "luck": 0.174,
+      "rank": 157,
+      "luck": 0.038,
       "record": "4-2",
-      "conf": "PL",
-      "adj_em": -1.46
+      "conf": "MAC",
+      "adj_em": -0.35
     },
-    "Hawaii": {
-      "rank": 167,
-      "luck": 0.13,
-      "record": "3-2",
-      "conf": "MWC",
-      "adj_em": -1.48
-    },
-    "William & Mary": {
-      "rank": 168,
-      "luck": 0.127,
-      "record": "6-2",
+    "Towson": {
+      "rank": 158,
+      "luck": -0.026,
+      "record": "5-4",
       "conf": "CAA",
-      "adj_em": -1.61
+      "adj_em": -0.42
+    },
+    "Ohio": {
+      "rank": 159,
+      "luck": 0.138,
+      "record": "4-2",
+      "conf": "MAC",
+      "adj_em": -0.74
+    },
+    "Colgate": {
+      "rank": 160,
+      "luck": -0.046,
+      "record": "5-4",
+      "conf": "PL",
+      "adj_em": -0.8
+    },
+    "Kennesaw St.": {
+      "rank": 161,
+      "luck": -0.044,
+      "record": "5-3",
+      "conf": "CUSA",
+      "adj_em": -0.93
+    },
+    "Appalachian St.": {
+      "rank": 162,
+      "luck": 0.119,
+      "record": "6-3",
+      "conf": "SB",
+      "adj_em": -1.05
     },
     "Lamar": {
-      "rank": 169,
+      "rank": 163,
       "luck": -0.26,
       "record": "4-2",
       "conf": "Slnd",
-      "adj_em": -1.64
+      "adj_em": -1.14
+    },
+    "American": {
+      "rank": 164,
+      "luck": 0.106,
+      "record": "6-3",
+      "conf": "PL",
+      "adj_em": -1.25
+    },
+    "Drake": {
+      "rank": 165,
+      "luck": -0.028,
+      "record": "5-4",
+      "conf": "MVC",
+      "adj_em": -1.33
+    },
+    "William & Mary": {
+      "rank": 166,
+      "luck": 0.045,
+      "record": "6-3",
+      "conf": "CAA",
+      "adj_em": -1.39
+    },
+    "Belmont": {
+      "rank": 167,
+      "luck": 0.024,
+      "record": "5-3",
+      "conf": "MVC",
+      "adj_em": -1.48
     },
     "Yale": {
-      "rank": 170,
-      "luck": 0.096,
-      "record": "4-4",
+      "rank": 168,
+      "luck": 0.162,
+      "record": "6-4",
       "conf": "Ivy",
+      "adj_em": -1.57
+    },
+    "Temple": {
+      "rank": 169,
+      "luck": -0.024,
+      "record": "3-4",
+      "conf": "Amer",
+      "adj_em": -1.78
+    },
+    "Arkansas St.": {
+      "rank": 170,
+      "luck": 0.151,
+      "record": "7-2",
+      "conf": "SB",
+      "adj_em": -1.83
+    },
+    "Chattanooga": {
+      "rank": 171,
+      "luck": -0.042,
+      "record": "5-3",
+      "conf": "SC",
       "adj_em": -1.84
     },
     "Howard": {
-      "rank": 171,
-      "luck": -0.011,
-      "record": "4-3",
+      "rank": 172,
+      "luck": -0.043,
+      "record": "4-4",
       "conf": "MEAC",
       "adj_em": -1.93
     },
-    "Arkansas St.": {
-      "rank": 172,
-      "luck": 0.074,
-      "record": "5-2",
-      "conf": "SB",
-      "adj_em": -2.02
+    "Rice": {
+      "rank": 173,
+      "luck": 0.106,
+      "record": "6-3",
+      "conf": "Amer",
+      "adj_em": -2.01
     },
     "San Francisco": {
-      "rank": 173,
-      "luck": 0.025,
-      "record": "4-3",
+      "rank": 174,
+      "luck": 0.078,
+      "record": "5-3",
       "conf": "WCC",
-      "adj_em": -2.13
+      "adj_em": -2.01
+    },
+    "Southern Illinois": {
+      "rank": 175,
+      "luck": -0.217,
+      "record": "3-5",
+      "conf": "MVC",
+      "adj_em": -2.17
     },
     "Middle Tennessee": {
-      "rank": 174,
-      "luck": 0.263,
-      "record": "6-2",
-      "conf": "CUSA",
-      "adj_em": -2.21
-    },
-    "Hofstra": {
-      "rank": 175,
-      "luck": 0.031,
-      "record": "2-3",
-      "conf": "CAA",
-      "adj_em": -2.25
-    },
-    "Georgia St.": {
       "rank": 176,
-      "luck": -0.25,
-      "record": "3-4",
-      "conf": "SB",
-      "adj_em": -2.27
-    },
-    "South Dakota St.": {
-      "rank": 177,
-      "luck": 0.109,
-      "record": "5-1",
-      "conf": "Sum",
-      "adj_em": -2.38
-    },
-    "Appalachian St.": {
-      "rank": 178,
-      "luck": 0.044,
-      "record": "4-3",
-      "conf": "SB",
-      "adj_em": -2.47
-    },
-    "Towson": {
-      "rank": 179,
-      "luck": -0.122,
-      "record": "3-4",
-      "conf": "CAA",
-      "adj_em": -2.54
-    },
-    "Jacksonville St.": {
-      "rank": 180,
-      "luck": 0.068,
-      "record": "3-3",
+      "luck": 0.263,
+      "record": "7-2",
       "conf": "CUSA",
-      "adj_em": -2.68
+      "adj_em": -2.46
+    },
+    "CSUN": {
+      "rank": 177,
+      "luck": -0.201,
+      "record": "2-4",
+      "conf": "BW",
+      "adj_em": -2.48
+    },
+    "New Mexico St.": {
+      "rank": 178,
+      "luck": -0.143,
+      "record": "2-6",
+      "conf": "CUSA",
+      "adj_em": -2.56
+    },
+    "Northern Illinois": {
+      "rank": 179,
+      "luck": 0.097,
+      "record": "6-3",
+      "conf": "Horz",
+      "adj_em": -2.59
+    },
+    "Radford": {
+      "rank": 180,
+      "luck": -0.055,
+      "record": "4-5",
+      "conf": "BSth",
+      "adj_em": -2.7
     },
     "Kent St.": {
       "rank": 181,
       "luck": 0.129,
-      "record": "3-3",
+      "record": "4-3",
       "conf": "MAC",
-      "adj_em": -2.69
+      "adj_em": -2.72
     },
-    "Northern Illinois": {
+    "Portland St.": {
       "rank": 182,
-      "luck": 0.002,
-      "record": "4-3",
-      "conf": "Horz",
-      "adj_em": -2.75
+      "luck": 0.082,
+      "record": "5-4",
+      "conf": "BSky",
+      "adj_em": -2.89
     },
-    "UTSA": {
+    "Siena": {
       "rank": 183,
-      "luck": 0.08,
-      "record": "4-2",
-      "conf": "Amer",
-      "adj_em": -2.78
-    },
-    "FIU": {
-      "rank": 184,
-      "luck": 0.104,
-      "record": "5-1",
-      "conf": "CUSA",
-      "adj_em": -2.9
-    },
-    "Tennessee Martin": {
-      "rank": 185,
-      "luck": -0.205,
+      "luck": 0.142,
       "record": "5-3",
-      "conf": "OVC",
-      "adj_em": -2.97
+      "conf": "MC",
+      "adj_em": -2.92
     },
-    "Fresno St.": {
-      "rank": 186,
-      "luck": 0.096,
-      "record": "4-2",
-      "conf": "P12",
-      "adj_em": -2.99
-    },
-    "Tulane": {
-      "rank": 187,
-      "luck": -0.128,
-      "record": "2-4",
-      "conf": "Amer",
-      "adj_em": -3.02
-    },
-    "Cornell": {
-      "rank": 188,
-      "luck": -0.009,
-      "record": "4-3",
-      "conf": "Ivy",
-      "adj_em": -3.21
-    },
-    "New Mexico St.": {
-      "rank": 189,
-      "luck": -0.197,
-      "record": "1-6",
-      "conf": "CUSA",
-      "adj_em": -3.26
+    "Georgia St.": {
+      "rank": 184,
+      "luck": -0.27,
+      "record": "3-5",
+      "conf": "SB",
+      "adj_em": -2.94
     },
     "Cal Poly": {
-      "rank": 190,
+      "rank": 185,
       "luck": 0.172,
       "record": "3-3",
       "conf": "BW",
-      "adj_em": -3.28
+      "adj_em": -3.08
+    },
+    "Eastern Michigan": {
+      "rank": 186,
+      "luck": 0.16,
+      "record": "5-2",
+      "conf": "MAC",
+      "adj_em": -3.13
+    },
+    "Hawaii": {
+      "rank": 187,
+      "luck": 0.203,
+      "record": "4-2",
+      "conf": "MWC",
+      "adj_em": -3.14
+    },
+    "Bethune Cookman": {
+      "rank": 188,
+      "luck": -0.039,
+      "record": "1-7",
+      "conf": "SWAC",
+      "adj_em": -3.4
     },
     "Houston Christian": {
-      "rank": 191,
+      "rank": 189,
       "luck": -0.001,
       "record": "5-1",
       "conf": "Slnd",
-      "adj_em": -3.36
+      "adj_em": -3.41
     },
-    "Rice": {
-      "rank": 192,
-      "luck": 0.192,
+    "Tennessee Martin": {
+      "rank": 190,
+      "luck": -0.205,
+      "record": "6-3",
+      "conf": "OVC",
+      "adj_em": -3.6
+    },
+    "FIU": {
+      "rank": 191,
+      "luck": 0.016,
       "record": "5-2",
-      "conf": "Amer",
-      "adj_em": -3.47
+      "conf": "CUSA",
+      "adj_em": -3.6
     },
-    "Vermont": {
+    "Cornell": {
+      "rank": 192,
+      "luck": -0.009,
+      "record": "5-3",
+      "conf": "Ivy",
+      "adj_em": -3.65
+    },
+    "Eastern Washington": {
       "rank": 193,
-      "luck": -0.239,
-      "record": "3-4",
-      "conf": "AE",
-      "adj_em": -3.54
+      "luck": -0.007,
+      "record": "2-6",
+      "conf": "BSky",
+      "adj_em": -3.69
     },
-    "Bowling Green": {
+    "Tennessee St.": {
       "rank": 194,
-      "luck": 0.033,
-      "record": "4-2",
-      "conf": "MAC",
-      "adj_em": -3.54
+      "luck": -0.039,
+      "record": "2-4",
+      "conf": "OVC",
+      "adj_em": -3.78
+    },
+    "Jacksonville St.": {
+      "rank": 195,
+      "luck": 0.025,
+      "record": "4-5",
+      "conf": "CUSA",
+      "adj_em": -3.88
     },
     "UT Arlington": {
-      "rank": 195,
+      "rank": 196,
       "luck": 0.023,
       "record": "6-2",
       "conf": "UAC",
-      "adj_em": -3.55
-    },
-    "Bethune Cookman": {
-      "rank": 196,
-      "luck": -0.001,
-      "record": "1-5",
-      "conf": "SWAC",
-      "adj_em": -3.76
-    },
-    "UC Riverside": {
-      "rank": 197,
-      "luck": 0.112,
-      "record": "3-2",
-      "conf": "BW",
-      "adj_em": -3.78
-    },
-    "South Alabama": {
-      "rank": 198,
-      "luck": 0.033,
-      "record": "5-4",
-      "conf": "SB",
-      "adj_em": -3.79
-    },
-    "Troy": {
-      "rank": 199,
-      "luck": 0.119,
-      "record": "3-4",
-      "conf": "SB",
-      "adj_em": -3.89
-    },
-    "Elon": {
-      "rank": 200,
-      "luck": -0.038,
-      "record": "3-4",
-      "conf": "CAA",
-      "adj_em": -4.09
+      "adj_em": -3.95
     },
     "Buffalo": {
-      "rank": 201,
-      "luck": -0.133,
-      "record": "3-3",
+      "rank": 197,
+      "luck": -0.175,
+      "record": "3-4",
       "conf": "MAC",
-      "adj_em": -4.09
+      "adj_em": -4.16
     },
-    "UC Davis": {
-      "rank": 202,
-      "luck": -0.145,
-      "record": "3-2",
-      "conf": "MWC",
-      "adj_em": -4.28
+    "Elon": {
+      "rank": 198,
+      "luck": -0.027,
+      "record": "3-5",
+      "conf": "CAA",
+      "adj_em": -4.29
     },
-    "Siena": {
-      "rank": 203,
-      "luck": 0.223,
-      "record": "5-2",
-      "conf": "MC",
-      "adj_em": -4.4
-    },
-    "CSUN": {
-      "rank": 204,
-      "luck": -0.01,
-      "record": "1-4",
+    "UC Riverside": {
+      "rank": 199,
+      "luck": 0.071,
+      "record": "4-3",
       "conf": "BW",
-      "adj_em": -4.42
+      "adj_em": -4.45
+    },
+    "East Tennessee St.": {
+      "rank": 200,
+      "luck": 0.022,
+      "record": "4-4",
+      "conf": "SC",
+      "adj_em": -4.53
+    },
+    "Bowling Green": {
+      "rank": 201,
+      "luck": 0.073,
+      "record": "4-3",
+      "conf": "MAC",
+      "adj_em": -4.57
+    },
+    "Tulane": {
+      "rank": 202,
+      "luck": -0.08,
+      "record": "3-5",
+      "conf": "Amer",
+      "adj_em": -4.59
     },
     "Louisiana Tech": {
-      "rank": 205,
-      "luck": 0.108,
-      "record": "5-2",
+      "rank": 203,
+      "luck": 0.038,
+      "record": "5-3",
       "conf": "SB",
-      "adj_em": -4.43
+      "adj_em": -4.65
+    },
+    "Merrimack": {
+      "rank": 204,
+      "luck": -0.058,
+      "record": "3-5",
+      "conf": "MC",
+      "adj_em": -4.66
     },
     "Samford": {
-      "rank": 206,
+      "rank": 205,
       "luck": 0.144,
-      "record": "4-2",
+      "record": "5-2",
       "conf": "SC",
-      "adj_em": -4.58
+      "adj_em": -4.7
     },
-    "Tennessee St.": {
+    "Tarleton St.": {
+      "rank": 206,
+      "luck": 0.068,
+      "record": "5-3",
+      "conf": "UAC",
+      "adj_em": -4.73
+    },
+    "Austin Peay": {
       "rank": 207,
-      "luck": -0.06,
-      "record": "2-3",
-      "conf": "OVC",
-      "adj_em": -4.67
-    },
-    "Chattanooga": {
-      "rank": 208,
-      "luck": -0.031,
-      "record": "4-3",
-      "conf": "SC",
-      "adj_em": -4.67
-    },
-    "Portland": {
-      "rank": 209,
-      "luck": 0.003,
-      "record": "4-4",
-      "conf": "WCC",
-      "adj_em": -4.88
-    },
-    "Monmouth": {
-      "rank": 210,
-      "luck": 0.001,
-      "record": "1-5",
-      "conf": "CAA",
-      "adj_em": -4.95
+      "luck": -0.144,
+      "record": "3-4",
+      "conf": "UAC",
+      "adj_em": -4.75
     },
     "Harvard": {
-      "rank": 211,
-      "luck": -0.132,
-      "record": "3-5",
+      "rank": 208,
+      "luck": -0.155,
+      "record": "3-6",
       "conf": "Ivy",
-      "adj_em": -5.07
+      "adj_em": -4.89
+    },
+    "UMass Lowell": {
+      "rank": 209,
+      "luck": 0.029,
+      "record": "6-3",
+      "conf": "AE",
+      "adj_em": -4.93
     },
     "Texas A&M Corpus Chris": {
-      "rank": 212,
+      "rank": 210,
       "luck": -0.022,
       "record": "2-5",
       "conf": "Slnd",
-      "adj_em": -5.17
+      "adj_em": -4.95
     },
-    "East Carolina": {
-      "rank": 213,
-      "luck": -0.129,
-      "record": "3-4",
-      "conf": "Amer",
-      "adj_em": -5.18
-    },
-    "Austin Peay": {
-      "rank": 214,
-      "luck": -0.143,
-      "record": "3-3",
-      "conf": "UAC",
-      "adj_em": -5.25
+    "Drexel": {
+      "rank": 211,
+      "luck": 0.145,
+      "record": "4-3",
+      "conf": "CAA",
+      "adj_em": -5.0
     },
     "Stony Brook": {
-      "rank": 215,
-      "luck": -0.098,
-      "record": "3-2",
+      "rank": 212,
+      "luck": 0.085,
+      "record": "5-2",
       "conf": "CAA",
-      "adj_em": -5.3
+      "adj_em": -5.28
     },
-    "Campbell": {
-      "rank": 216,
-      "luck": 0.057,
-      "record": "3-4",
-      "conf": "CAA",
+    "South Dakota St.": {
+      "rank": 213,
+      "luck": -0.098,
+      "record": "5-4",
+      "conf": "Sum",
+      "adj_em": -5.28
+    },
+    "Mercer": {
+      "rank": 214,
+      "luck": 0.053,
+      "record": "4-5",
+      "conf": "SC",
       "adj_em": -5.35
     },
-    "Queens": {
+    "South Alabama": {
+      "rank": 215,
+      "luck": 0.053,
+      "record": "6-5",
+      "conf": "SB",
+      "adj_em": -5.35
+    },
+    "Delaware": {
+      "rank": 216,
+      "luck": 0.038,
+      "record": "4-4",
+      "conf": "CUSA",
+      "adj_em": -5.41
+    },
+    "Western Carolina": {
       "rank": 217,
-      "luck": 0.178,
-      "record": "3-4",
-      "conf": "ASun",
-      "adj_em": -5.42
+      "luck": -0.031,
+      "record": "3-5",
+      "conf": "SC",
+      "adj_em": -5.47
     },
-    "Portland St.": {
+    "Florida Gulf Coast": {
       "rank": 218,
-      "luck": -0.043,
-      "record": "3-4",
-      "conf": "BSky",
-      "adj_em": -5.49
+      "luck": -0.033,
+      "record": "4-5",
+      "conf": "ASun",
+      "adj_em": -5.51
     },
-    "Longwood": {
+    "Troy": {
       "rank": 219,
-      "luck": 0.016,
-      "record": "4-3",
-      "conf": "BSth",
-      "adj_em": -5.55
+      "luck": 0.111,
+      "record": "3-5",
+      "conf": "SB",
+      "adj_em": -5.53
     },
-    "Cal St. Bakersfield": {
+    "East Carolina": {
       "rank": 220,
-      "luck": -0.048,
-      "record": "4-1",
-      "conf": "BW",
-      "adj_em": -5.55
+      "luck": -0.129,
+      "record": "4-4",
+      "conf": "Amer",
+      "adj_em": -5.67
     },
     "Northern Iowa": {
       "rank": 221,
-      "luck": 0.038,
-      "record": "3-4",
+      "luck": 0.048,
+      "record": "4-5",
       "conf": "MVC",
-      "adj_em": -5.59
+      "adj_em": -5.74
     },
-    "Southern Miss": {
+    "UC Davis": {
       "rank": 222,
-      "luck": 0.186,
+      "luck": 0.049,
       "record": "5-3",
-      "conf": "SB",
-      "adj_em": -5.63
+      "conf": "MWC",
+      "adj_em": -5.74
     },
-    "Mercer": {
+    "Queens": {
       "rank": 223,
-      "luck": 0.053,
+      "luck": 0.166,
       "record": "3-5",
-      "conf": "SC",
-      "adj_em": -5.68
-    },
-    "Denver": {
-      "rank": 224,
-      "luck": -0.13,
-      "record": "1-5",
-      "conf": "WCC",
-      "adj_em": -5.79
-    },
-    "UT Rio Grande Valley": {
-      "rank": 225,
-      "luck": 0.065,
-      "record": "4-2",
-      "conf": "Slnd",
+      "conf": "ASun",
       "adj_em": -5.8
     },
-    "La Salle": {
-      "rank": 226,
-      "luck": -0.027,
+    "Campbell": {
+      "rank": 224,
+      "luck": 0.057,
       "record": "3-4",
-      "conf": "A10",
-      "adj_em": -5.82
-    },
-    "Delaware": {
-      "rank": 227,
-      "luck": 0.1,
-      "record": "4-3",
-      "conf": "CUSA",
-      "adj_em": -5.87
-    },
-    "Sacramento St.": {
-      "rank": 228,
-      "luck": -0.025,
-      "record": "1-3",
-      "conf": "BW",
-      "adj_em": -5.95
+      "conf": "CAA",
+      "adj_em": -5.8
     },
     "Lipscomb": {
-      "rank": 229,
-      "luck": 0.098,
-      "record": "4-5",
-      "conf": "ASun",
-      "adj_em": -6.02
-    },
-    "Missouri St.": {
-      "rank": 230,
-      "luck": 0.126,
-      "record": "5-0",
-      "conf": "CUSA",
-      "adj_em": -6.06
-    },
-    "Bradley": {
-      "rank": 231,
+      "rank": 225,
       "luck": 0.09,
-      "record": "3-4",
-      "conf": "MVC",
-      "adj_em": -6.16
+      "record": "4-6",
+      "conf": "ASun",
+      "adj_em": -5.89
     },
-    "Drexel": {
-      "rank": 232,
-      "luck": 0.133,
-      "record": "3-3",
+    "Monmouth": {
+      "rank": 226,
+      "luck": -0.008,
+      "record": "1-6",
       "conf": "CAA",
-      "adj_em": -6.2
+      "adj_em": -5.9
     },
-    "Western Carolina": {
-      "rank": 233,
-      "luck": -0.009,
-      "record": "2-4",
-      "conf": "SC",
-      "adj_em": -6.28
+    "Portland": {
+      "rank": 227,
+      "luck": 0.015,
+      "record": "4-5",
+      "conf": "WCC",
+      "adj_em": -5.97
     },
-    "Tarleton St.": {
-      "rank": 234,
-      "luck": 0.067,
-      "record": "4-3",
+    "Northern Arizona": {
+      "rank": 228,
+      "luck": -0.066,
+      "record": "2-5",
+      "conf": "BSky",
+      "adj_em": -6.07
+    },
+    "Abilene Christian": {
+      "rank": 229,
+      "luck": 0.099,
+      "record": "5-3",
       "conf": "UAC",
-      "adj_em": -6.31
+      "adj_em": -6.19
+    },
+    "Cal St. Bakersfield": {
+      "rank": 230,
+      "luck": -0.118,
+      "record": "4-3",
+      "conf": "BW",
+      "adj_em": -6.22
+    },
+    "Oral Roberts": {
+      "rank": 231,
+      "luck": 0.136,
+      "record": "5-3",
+      "conf": "Sum",
+      "adj_em": -6.25
+    },
+    "Sacramento St.": {
+      "rank": 232,
+      "luck": -0.085,
+      "record": "1-4",
+      "conf": "BW",
+      "adj_em": -6.26
     },
     "Boston University": {
-      "rank": 235,
+      "rank": 233,
       "luck": 0.129,
       "record": "6-2",
       "conf": "PL",
+      "adj_em": -6.29
+    },
+    "Milwaukee": {
+      "rank": 234,
+      "luck": 0.003,
+      "record": "2-6",
+      "conf": "Horz",
+      "adj_em": -6.37
+    },
+    "Denver": {
+      "rank": 235,
+      "luck": -0.103,
+      "record": "1-6",
+      "conf": "WCC",
       "adj_em": -6.39
     },
-    "North Dakota St.": {
+    "Fairfield": {
       "rank": 236,
-      "luck": -0.047,
-      "record": "3-5",
-      "conf": "Sum",
-      "adj_em": -6.43
+      "luck": 0.201,
+      "record": "6-2",
+      "conf": "MC",
+      "adj_em": -6.44
+    },
+    "Missouri St.": {
+      "rank": 237,
+      "luck": 0.089,
+      "record": "5-1",
+      "conf": "CUSA",
+      "adj_em": -6.52
     },
     "Central Michigan": {
-      "rank": 237,
+      "rank": 238,
       "luck": 0.128,
       "record": "4-3",
       "conf": "MAC",
-      "adj_em": -6.49
+      "adj_em": -6.64
     },
-    "Oral Roberts": {
-      "rank": 238,
-      "luck": 0.095,
-      "record": "4-3",
-      "conf": "Sum",
-      "adj_em": -6.57
+    "Hofstra": {
+      "rank": 239,
+      "luck": -0.028,
+      "record": "3-5",
+      "conf": "CAA",
+      "adj_em": -6.75
     },
     "Evansville": {
-      "rank": 239,
+      "rank": 240,
       "luck": -0.016,
       "record": "3-4",
       "conf": "MVC",
-      "adj_em": -6.65
-    },
-    "Colgate": {
-      "rank": 240,
-      "luck": -0.131,
-      "record": "2-4",
-      "conf": "PL",
-      "adj_em": -6.67
-    },
-    "Radford": {
-      "rank": 241,
-      "luck": -0.005,
-      "record": "2-4",
-      "conf": "BSth",
       "adj_em": -6.76
     },
-    "Ball St.": {
-      "rank": 242,
-      "luck": -0.065,
-      "record": "2-4",
-      "conf": "MAC",
-      "adj_em": -6.99
+    "UT Rio Grande Valley": {
+      "rank": 241,
+      "luck": 0.083,
+      "record": "4-3",
+      "conf": "Slnd",
+      "adj_em": -6.87
     },
-    "Green Bay": {
-      "rank": 243,
-      "luck": 0.097,
+    "La Salle": {
+      "rank": 242,
+      "luck": 0.051,
       "record": "4-4",
-      "conf": "Horz",
+      "conf": "A10",
+      "adj_em": -6.88
+    },
+    "Longwood": {
+      "rank": 243,
+      "luck": 0.02,
+      "record": "5-4",
+      "conf": "BSth",
       "adj_em": -7.05
     },
-    "UMass Lowell": {
-      "rank": 244,
-      "luck": 0.039,
-      "record": "4-2",
-      "conf": "AE",
-      "adj_em": -7.09
-    },
-    "Utah Tech": {
-      "rank": 245,
-      "luck": -0.124,
-      "record": "1-5",
-      "conf": "BSky",
-      "adj_em": -7.1
-    },
     "Northeastern": {
-      "rank": 246,
-      "luck": 0.01,
-      "record": "2-4",
+      "rank": 244,
+      "luck": -0.021,
+      "record": "2-6",
       "conf": "CAA",
-      "adj_em": -7.1
+      "adj_em": -7.32
     },
-    "Florida Gulf Coast": {
+    "Ball St.": {
+      "rank": 245,
+      "luck": 0.039,
+      "record": "3-4",
+      "conf": "MAC",
+      "adj_em": -7.48
+    },
+    "North Dakota St.": {
+      "rank": 246,
+      "luck": -0.064,
+      "record": "3-8",
+      "conf": "Sum",
+      "adj_em": -7.56
+    },
+    "Southern Miss": {
       "rank": 247,
-      "luck": -0.038,
-      "record": "2-5",
-      "conf": "ASun",
-      "adj_em": -7.19
+      "luck": 0.143,
+      "record": "5-4",
+      "conf": "SB",
+      "adj_em": -7.57
     },
     "Oakland": {
       "rank": 248,
-      "luck": 0.018,
-      "record": "1-7",
+      "luck": 0.025,
+      "record": "1-8",
       "conf": "Horz",
-      "adj_em": -7.19
-    },
-    "Lehigh": {
-      "rank": 249,
-      "luck": -0.018,
-      "record": "4-3",
-      "conf": "PL",
-      "adj_em": -7.34
-    },
-    "Eastern Kentucky": {
-      "rank": 250,
-      "luck": -0.178,
-      "record": "5-2",
-      "conf": "UAC",
-      "adj_em": -7.35
-    },
-    "Milwaukee": {
-      "rank": 251,
-      "luck": 0.024,
-      "record": "2-5",
-      "conf": "Horz",
-      "adj_em": -7.36
-    },
-    "Indiana St.": {
-      "rank": 252,
-      "luck": 0.157,
-      "record": "3-4",
-      "conf": "MVC",
-      "adj_em": -7.69
-    },
-    "Abilene Christian": {
-      "rank": 253,
-      "luck": 0.022,
-      "record": "3-3",
-      "conf": "UAC",
-      "adj_em": -7.69
+      "adj_em": -7.57
     },
     "Purdue Fort Wayne": {
-      "rank": 254,
-      "luck": 0.132,
-      "record": "5-2",
+      "rank": 249,
+      "luck": 0.171,
+      "record": "6-2",
       "conf": "Horz",
-      "adj_em": -7.71
+      "adj_em": -7.6
     },
-    "Northern Arizona": {
-      "rank": 255,
-      "luck": -0.158,
-      "record": "1-5",
-      "conf": "BSky",
-      "adj_em": -7.78
-    },
-    "Coastal Carolina": {
-      "rank": 256,
-      "luck": -0.105,
-      "record": "2-5",
-      "conf": "SB",
-      "adj_em": -7.91
-    },
-    "Iona": {
-      "rank": 257,
-      "luck": -0.034,
-      "record": "3-5",
-      "conf": "MC",
-      "adj_em": -8.01
-    },
-    "Northern Kentucky": {
-      "rank": 258,
-      "luck": 0.059,
-      "record": "3-4",
-      "conf": "Horz",
-      "adj_em": -8.06
+    "Indiana St.": {
+      "rank": 250,
+      "luck": 0.157,
+      "record": "4-4",
+      "conf": "MVC",
+      "adj_em": -7.68
     },
     "Little Rock": {
-      "rank": 259,
+      "rank": 251,
       "luck": 0.072,
-      "record": "3-4",
+      "record": "4-4",
       "conf": "UAC",
-      "adj_em": -8.14
-    },
-    "Youngstown St.": {
-      "rank": 260,
-      "luck": 0.16,
-      "record": "3-4",
-      "conf": "Horz",
-      "adj_em": -8.24
+      "adj_em": -7.73
     },
     "Idaho": {
-      "rank": 261,
-      "luck": 0.092,
-      "record": "4-3",
+      "rank": 252,
+      "luck": 0.075,
+      "record": "4-4",
       "conf": "BSky",
-      "adj_em": -8.46
+      "adj_em": -7.75
     },
-    "Georgia Southern": {
-      "rank": 262,
-      "luck": 0.015,
-      "record": "3-5",
-      "conf": "SB",
-      "adj_em": -8.47
+    "Utah Tech": {
+      "rank": 253,
+      "luck": -0.088,
+      "record": "2-6",
+      "conf": "BSky",
+      "adj_em": -7.77
+    },
+    "UTSA": {
+      "rank": 254,
+      "luck": 0.022,
+      "record": "4-4",
+      "conf": "Amer",
+      "adj_em": -7.96
     },
     "Bellarmine": {
-      "rank": 263,
-      "luck": 0.022,
-      "record": "3-5",
+      "rank": 255,
+      "luck": 0.047,
+      "record": "4-6",
       "conf": "ASun",
-      "adj_em": -8.57
+      "adj_em": -7.99
+    },
+    "Bradley": {
+      "rank": 256,
+      "luck": 0.079,
+      "record": "3-5",
+      "conf": "MVC",
+      "adj_em": -8.2
+    },
+    "Youngstown St.": {
+      "rank": 257,
+      "luck": 0.16,
+      "record": "4-4",
+      "conf": "Horz",
+      "adj_em": -8.23
+    },
+    "Vermont": {
+      "rank": 258,
+      "luck": -0.143,
+      "record": "3-7",
+      "conf": "AE",
+      "adj_em": -8.47
     },
     "Kansas City": {
-      "rank": 264,
-      "luck": -0.132,
-      "record": "3-5",
+      "rank": 259,
+      "luck": -0.079,
+      "record": "4-5",
       "conf": "Sum",
-      "adj_em": -8.77
+      "adj_em": -8.72
     },
-    "East Texas A&M": {
-      "rank": 265,
-      "luck": 0.21,
-      "record": "4-3",
-      "conf": "Slnd",
-      "adj_em": -8.79
+    "Lehigh": {
+      "rank": 260,
+      "luck": -0.045,
+      "record": "4-5",
+      "conf": "PL",
+      "adj_em": -8.75
     },
     "Jacksonville": {
-      "rank": 266,
+      "rank": 261,
       "luck": -0.06,
-      "record": "2-5",
+      "record": "3-5",
       "conf": "ASun",
-      "adj_em": -8.8
+      "adj_em": -8.76
     },
-    "Long Beach St.": {
-      "rank": 267,
-      "luck": -0.027,
-      "record": "1-5",
-      "conf": "BW",
-      "adj_em": -8.88
+    "Presbyterian": {
+      "rank": 262,
+      "luck": 0.139,
+      "record": "3-4",
+      "conf": "BSth",
+      "adj_em": -8.77
     },
     "Montana": {
-      "rank": 268,
+      "rank": 263,
       "luck": -0.006,
       "record": "3-3",
       "conf": "BSky",
-      "adj_em": -8.94
+      "adj_em": -8.83
     },
-    "Presbyterian": {
-      "rank": 269,
+    "Coastal Carolina": {
+      "rank": 264,
+      "luck": -0.015,
+      "record": "3-5",
+      "conf": "SB",
+      "adj_em": -9.01
+    },
+    "Long Beach St.": {
+      "rank": 265,
+      "luck": 0.057,
+      "record": "2-5",
+      "conf": "BW",
+      "adj_em": -9.03
+    },
+    "Green Bay": {
+      "rank": 266,
       "luck": 0.064,
-      "record": "2-4",
-      "conf": "BSth",
-      "adj_em": -8.95
+      "record": "4-5",
+      "conf": "Horz",
+      "adj_em": -9.08
+    },
+    "Eastern Kentucky": {
+      "rank": 267,
+      "luck": -0.132,
+      "record": "5-4",
+      "conf": "UAC",
+      "adj_em": -9.1
     },
     "Wofford": {
+      "rank": 268,
+      "luck": 0.115,
+      "record": "5-4",
+      "conf": "SC",
+      "adj_em": -9.12
+    },
+    "Lafayette": {
+      "rank": 269,
+      "luck": -0.078,
+      "record": "5-5",
+      "conf": "PL",
+      "adj_em": -9.19
+    },
+    "Grambling St.": {
       "rank": 270,
-      "luck": 0.184,
+      "luck": 0.178,
+      "record": "4-3",
+      "conf": "SWAC",
+      "adj_em": -9.24
+    },
+    "South Dakota": {
+      "rank": 271,
+      "luck": -0.159,
+      "record": "5-5",
+      "conf": "Sum",
+      "adj_em": -9.38
+    },
+    "Georgia Southern": {
+      "rank": 272,
+      "luck": -0.006,
+      "record": "3-6",
+      "conf": "SB",
+      "adj_em": -9.4
+    },
+    "The Citadel": {
+      "rank": 273,
+      "luck": 0.088,
       "record": "5-3",
       "conf": "SC",
-      "adj_em": -9.0
-    },
-    "Merrimack": {
-      "rank": 271,
-      "luck": -0.072,
-      "record": "1-4",
-      "conf": "MC",
-      "adj_em": -9.04
+      "adj_em": -9.5
     },
     "Robert Morris": {
-      "rank": 272,
-      "luck": 0.06,
-      "record": "2-5",
-      "conf": "Horz",
-      "adj_em": -9.06
-    },
-    "Hampton": {
-      "rank": 273,
-      "luck": -0.036,
-      "record": "1-4",
-      "conf": "CAA",
-      "adj_em": -9.62
-    },
-    "IU Indy": {
       "rank": 274,
-      "luck": -0.062,
-      "record": "4-3",
+      "luck": 0.037,
+      "record": "2-6",
       "conf": "Horz",
-      "adj_em": -9.63
-    },
-    "Brown": {
-      "rank": 275,
-      "luck": -0.138,
-      "record": "2-5",
-      "conf": "Ivy",
-      "adj_em": -9.63
-    },
-    "Fairfield": {
-      "rank": 276,
-      "luck": 0.252,
-      "record": "4-2",
-      "conf": "MC",
       "adj_em": -9.72
     },
-    "Quinnipiac": {
+    "Bryant": {
+      "rank": 275,
+      "luck": 0.054,
+      "record": "4-5",
+      "conf": "AE",
+      "adj_em": -9.81
+    },
+    "North Florida": {
+      "rank": 276,
+      "luck": 0.117,
+      "record": "5-4",
+      "conf": "ASun",
+      "adj_em": -9.82
+    },
+    "Charleston Southern": {
       "rank": 277,
-      "luck": -0.03,
-      "record": "3-4",
-      "conf": "MC",
-      "adj_em": -9.99
+      "luck": 0.004,
+      "record": "4-5",
+      "conf": "BSth",
+      "adj_em": -9.9
     },
-    "Louisiana": {
+    "Iona": {
       "rank": 278,
-      "luck": -0.02,
-      "record": "2-4",
-      "conf": "SB",
-      "adj_em": -10.17
+      "luck": -0.051,
+      "record": "3-6",
+      "conf": "MC",
+      "adj_em": -9.94
     },
-    "Southern Utah": {
+    "SIUE": {
       "rank": 279,
-      "luck": -0.071,
-      "record": "3-5",
-      "conf": "BSky",
-      "adj_em": -10.19
+      "luck": -0.133,
+      "record": "4-5",
+      "conf": "OVC",
+      "adj_em": -9.94
+    },
+    "Air Force": {
+      "rank": 280,
+      "luck": 0.188,
+      "record": "5-3",
+      "conf": "MWC",
+      "adj_em": -9.96
     },
     "North Alabama": {
-      "rank": 280,
+      "rank": 281,
       "luck": 0.198,
       "record": "5-2",
       "conf": "UAC",
-      "adj_em": -10.27
+      "adj_em": -10.11
     },
     "LIU": {
-      "rank": 281,
+      "rank": 282,
       "luck": 0.022,
       "record": "1-7",
       "conf": "NEC",
-      "adj_em": -10.29
+      "adj_em": -10.18
     },
-    "Southern": {
-      "rank": 282,
-      "luck": -0.063,
-      "record": "1-5",
-      "conf": "SWAC",
+    "East Texas A&M": {
+      "rank": 283,
+      "luck": 0.188,
+      "record": "4-4",
+      "conf": "Slnd",
+      "adj_em": -10.31
+    },
+    "Louisiana": {
+      "rank": 284,
+      "luck": -0.046,
+      "record": "2-5",
+      "conf": "SB",
       "adj_em": -10.35
     },
-    "Air Force": {
-      "rank": 283,
-      "luck": 0.168,
-      "record": "4-3",
-      "conf": "MWC",
+    "Southern Utah": {
+      "rank": 285,
+      "luck": -0.121,
+      "record": "3-6",
+      "conf": "BSky",
+      "adj_em": -10.41
+    },
+    "Quinnipiac": {
+      "rank": 286,
+      "luck": -0.056,
+      "record": "3-5",
+      "conf": "MC",
       "adj_em": -10.42
     },
-    "Southeastern Louisiana": {
-      "rank": 284,
-      "luck": 0.159,
-      "record": "2-4",
-      "conf": "Slnd",
-      "adj_em": -10.49
+    "Northern Kentucky": {
+      "rank": 287,
+      "luck": 0.033,
+      "record": "3-5",
+      "conf": "Horz",
+      "adj_em": -10.44
     },
     "Idaho St.": {
-      "rank": 285,
+      "rank": 288,
       "luck": -0.068,
-      "record": "1-5",
+      "record": "2-5",
       "conf": "BSky",
-      "adj_em": -10.61
-    },
-    "LSU New Orleans": {
-      "rank": 286,
-      "luck": 0.167,
-      "record": "3-2",
-      "conf": "Slnd",
-      "adj_em": -10.71
-    },
-    "South Dakota": {
-      "rank": 287,
-      "luck": -0.019,
-      "record": "3-5",
-      "conf": "Sum",
-      "adj_em": -10.73
+      "adj_em": -10.48
     },
     "UNC Greensboro": {
-      "rank": 288,
+      "rank": 289,
       "luck": -0.009,
       "record": "4-4",
       "conf": "SC",
-      "adj_em": -10.77
+      "adj_em": -10.62
     },
     "Winthrop": {
-      "rank": 289,
-      "luck": -0.224,
-      "record": "0-7",
-      "conf": "BSth",
-      "adj_em": -10.86
-    },
-    "Nicholls": {
       "rank": 290,
-      "luck": -0.039,
-      "record": "2-5",
-      "conf": "Slnd",
-      "adj_em": -11.06
+      "luck": -0.224,
+      "record": "1-7",
+      "conf": "BSth",
+      "adj_em": -10.67
     },
-    "North Carolina A&T": {
+    "Southeastern Louisiana": {
       "rank": 291,
-      "luck": 0.005,
-      "record": "4-2",
-      "conf": "CAA",
-      "adj_em": -11.12
-    },
-    "Northern Colorado": {
-      "rank": 292,
-      "luck": -0.013,
+      "luck": 0.219,
       "record": "3-4",
-      "conf": "BSky",
-      "adj_em": -11.12
-    },
-    "Cleveland St.": {
-      "rank": 293,
-      "luck": 0.072,
-      "record": "3-4",
-      "conf": "Horz",
-      "adj_em": -11.14
-    },
-    "Bryant": {
-      "rank": 294,
-      "luck": 0.053,
-      "record": "3-5",
-      "conf": "AE",
-      "adj_em": -11.28
-    },
-    "Marist": {
-      "rank": 295,
-      "luck": 0.016,
-      "record": "3-3",
-      "conf": "MC",
-      "adj_em": -11.28
+      "conf": "Slnd",
+      "adj_em": -10.7
     },
     "Alabama St.": {
-      "rank": 296,
+      "rank": 292,
       "luck": 0.032,
-      "record": "2-5",
+      "record": "3-5",
       "conf": "SWAC",
+      "adj_em": -10.71
+    },
+    "Brown": {
+      "rank": 293,
+      "luck": -0.126,
+      "record": "3-6",
+      "conf": "Ivy",
+      "adj_em": -10.83
+    },
+    "IU Indy": {
+      "rank": 294,
+      "luck": 0.006,
+      "record": "4-4",
+      "conf": "Horz",
+      "adj_em": -10.9
+    },
+    "North Dakota": {
+      "rank": 295,
+      "luck": 0.118,
+      "record": "5-4",
+      "conf": "Sum",
+      "adj_em": -11.1
+    },
+    "Northern Colorado": {
+      "rank": 296,
+      "luck": 0.017,
+      "record": "4-5",
+      "conf": "BSky",
+      "adj_em": -11.25
+    },
+    "Northwestern St.": {
+      "rank": 297,
+      "luck": -0.097,
+      "record": "2-5",
+      "conf": "Slnd",
       "adj_em": -11.29
     },
+    "VMI": {
+      "rank": 298,
+      "luck": -0.023,
+      "record": "5-4",
+      "conf": "SC",
+      "adj_em": -11.33
+    },
+    "Nebraska Omaha": {
+      "rank": 299,
+      "luck": 0.023,
+      "record": "4-5",
+      "conf": "Sum",
+      "adj_em": -11.34
+    },
+    "Stetson": {
+      "rank": 300,
+      "luck": -0.02,
+      "record": "2-6",
+      "conf": "ASun",
+      "adj_em": -11.36
+    },
+    "Cleveland St.": {
+      "rank": 301,
+      "luck": 0.072,
+      "record": "4-4",
+      "conf": "Horz",
+      "adj_em": -11.38
+    },
+    "Southern": {
+      "rank": 302,
+      "luck": -0.035,
+      "record": "1-7",
+      "conf": "SWAC",
+      "adj_em": -11.43
+    },
+    "North Carolina A&T": {
+      "rank": 303,
+      "luck": 0.013,
+      "record": "5-2",
+      "conf": "CAA",
+      "adj_em": -11.46
+    },
     "Alabama A&M": {
-      "rank": 297,
+      "rank": 304,
       "luck": -0.001,
       "record": "4-3",
       "conf": "SWAC",
-      "adj_em": -11.39
+      "adj_em": -11.6
     },
-    "Lafayette": {
-      "rank": 298,
-      "luck": -0.09,
-      "record": "3-4",
-      "conf": "PL",
-      "adj_em": -11.47
-    },
-    "Grambling St.": {
-      "rank": 299,
-      "luck": 0.056,
-      "record": "2-3",
-      "conf": "SWAC",
-      "adj_em": -11.67
-    },
-    "Jackson St.": {
-      "rank": 300,
-      "luck": 0.139,
-      "record": "2-4",
-      "conf": "SWAC",
-      "adj_em": -11.77
-    },
-    "Charleston Southern": {
-      "rank": 301,
-      "luck": -0.136,
-      "record": "2-5",
-      "conf": "BSth",
-      "adj_em": -11.96
+    "Nicholls": {
+      "rank": 305,
+      "luck": -0.022,
+      "record": "2-6",
+      "conf": "Slnd",
+      "adj_em": -11.87
     },
     "Fairleigh Dickinson": {
-      "rank": 302,
+      "rank": 306,
       "luck": 0.211,
-      "record": "4-3",
-      "conf": "NEC",
-      "adj_em": -12.01
-    },
-    "VMI": {
-      "rank": 303,
-      "luck": 0.041,
       "record": "5-3",
-      "conf": "SC",
-      "adj_em": -12.03
-    },
-    "Stetson": {
-      "rank": 304,
-      "luck": -0.02,
-      "record": "1-6",
-      "conf": "ASun",
+      "conf": "NEC",
       "adj_em": -12.11
     },
-    "Weber St.": {
-      "rank": 305,
-      "luck": 0.083,
-      "record": "2-4",
-      "conf": "BSky",
-      "adj_em": -12.18
+    "Marist": {
+      "rank": 307,
+      "luck": 0.072,
+      "record": "3-4",
+      "conf": "MC",
+      "adj_em": -12.19
+    },
+    "UNC Asheville": {
+      "rank": 308,
+      "luck": 0.001,
+      "record": "3-6",
+      "conf": "BSth",
+      "adj_em": -12.53
+    },
+    "LSU New Orleans": {
+      "rank": 309,
+      "luck": -0.016,
+      "record": "3-4",
+      "conf": "Slnd",
+      "adj_em": -12.53
     },
     "Southeast Missouri": {
-      "rank": 306,
-      "luck": -0.022,
-      "record": "3-4",
-      "conf": "OVC",
-      "adj_em": -12.2
-    },
-    "North Florida": {
-      "rank": 307,
-      "luck": 0.052,
-      "record": "3-4",
-      "conf": "ASun",
-      "adj_em": -12.23
-    },
-    "Northwestern St.": {
-      "rank": 308,
-      "luck": -0.125,
-      "record": "1-5",
-      "conf": "Slnd",
-      "adj_em": -12.39
-    },
-    "Dartmouth": {
-      "rank": 309,
-      "luck": 0.05,
-      "record": "4-2",
-      "conf": "Ivy",
-      "adj_em": -12.56
-    },
-    "SIUE": {
       "rank": 310,
-      "luck": -0.162,
-      "record": "3-4",
+      "luck": -0.042,
+      "record": "3-5",
       "conf": "OVC",
-      "adj_em": -12.62
-    },
-    "Le Moyne": {
-      "rank": 311,
-      "luck": 0.026,
-      "record": "3-4",
-      "conf": "NEC",
-      "adj_em": -12.62
-    },
-    "North Dakota": {
-      "rank": 312,
-      "luck": 0.168,
-      "record": "4-3",
-      "conf": "Sum",
-      "adj_em": -12.83
-    },
-    "The Citadel": {
-      "rank": 313,
-      "luck": 0.172,
-      "record": "4-2",
-      "conf": "SC",
-      "adj_em": -12.85
-    },
-    "Navy": {
-      "rank": 314,
-      "luck": 0.196,
-      "record": "5-3",
-      "conf": "PL",
-      "adj_em": -12.92
+      "adj_em": -12.55
     },
     "Binghamton": {
-      "rank": 315,
+      "rank": 311,
       "luck": 0.108,
       "record": "5-3",
       "conf": "AE",
-      "adj_em": -13.06
+      "adj_em": -12.69
+    },
+    "Jackson St.": {
+      "rank": 312,
+      "luck": 0.128,
+      "record": "2-5",
+      "conf": "SWAC",
+      "adj_em": -12.69
     },
     "New Hampshire": {
-      "rank": 316,
-      "luck": 0.012,
-      "record": "4-4",
+      "rank": 313,
+      "luck": 0.064,
+      "record": "5-4",
       "conf": "AE",
-      "adj_em": -13.06
+      "adj_em": -12.84
+    },
+    "Dartmouth": {
+      "rank": 314,
+      "luck": -0.102,
+      "record": "4-4",
+      "conf": "Ivy",
+      "adj_em": -12.87
+    },
+    "Manhattan": {
+      "rank": 315,
+      "luck": 0.02,
+      "record": "3-5",
+      "conf": "MC",
+      "adj_em": -12.88
+    },
+    "Le Moyne": {
+      "rank": 316,
+      "luck": 0.009,
+      "record": "4-6",
+      "conf": "NEC",
+      "adj_em": -13.25
     },
     "Prairie View A&M": {
       "rank": 317,
-      "luck": -0.027,
-      "record": "2-4",
-      "conf": "SWAC",
-      "adj_em": -13.2
-    },
-    "UNC Asheville": {
-      "rank": 318,
-      "luck": -0.049,
+      "luck": -0.065,
       "record": "2-6",
-      "conf": "BSth",
-      "adj_em": -13.29
-    },
-    "Nebraska Omaha": {
-      "rank": 319,
-      "luck": 0.082,
-      "record": "3-3",
-      "conf": "Sum",
-      "adj_em": -13.64
-    },
-    "UMBC": {
-      "rank": 320,
-      "luck": 0.067,
-      "record": "4-5",
-      "conf": "AE",
-      "adj_em": -13.7
-    },
-    "Central Connecticut": {
-      "rank": 321,
-      "luck": 0.25,
-      "record": "4-2",
-      "conf": "NEC",
-      "adj_em": -13.87
+      "conf": "SWAC",
+      "adj_em": -13.57
     },
     "Mercyhurst": {
-      "rank": 322,
+      "rank": 318,
       "luck": 0.092,
       "record": "4-5",
       "conf": "NEC",
-      "adj_em": -13.91
+      "adj_em": -13.72
     },
-    "West Florida": {
+    "Maine": {
+      "rank": 319,
+      "luck": 0.091,
+      "record": "4-6",
+      "conf": "AE",
+      "adj_em": -14.01
+    },
+    "Chicago St.": {
+      "rank": 320,
+      "luck": 0.059,
+      "record": "3-6",
+      "conf": "NEC",
+      "adj_em": -14.06
+    },
+    "Lindenwood": {
+      "rank": 321,
+      "luck": -0.133,
+      "record": "2-6",
+      "conf": "OVC",
+      "adj_em": -14.1
+    },
+    "Weber St.": {
+      "rank": 322,
+      "luck": 0.049,
+      "record": "2-6",
+      "conf": "BSky",
+      "adj_em": -14.21
+    },
+    "Incarnate Word": {
       "rank": 323,
-      "luck": -0.239,
-      "record": "3-4",
-      "conf": "ASun",
-      "adj_em": -14.0
+      "luck": -0.056,
+      "record": "1-7",
+      "conf": "Slnd",
+      "adj_em": -14.49
     },
     "Sacred Heart": {
       "rank": 324,
-      "luck": -0.037,
-      "record": "2-4",
+      "luck": 0.045,
+      "record": "3-4",
       "conf": "MC",
-      "adj_em": -14.11
-    },
-    "Southern Indiana": {
-      "rank": 325,
-      "luck": -0.141,
-      "record": "2-6",
-      "conf": "OVC",
-      "adj_em": -14.56
+      "adj_em": -14.59
     },
     "Cal Baptist": {
-      "rank": 326,
+      "rank": 325,
       "luck": 0.007,
       "record": "2-5",
       "conf": "BW",
-      "adj_em": -14.62
+      "adj_em": -14.69
     },
-    "Lindenwood": {
-      "rank": 327,
-      "luck": -0.118,
-      "record": "2-5",
+    "Southern Indiana": {
+      "rank": 326,
+      "luck": -0.165,
+      "record": "2-7",
       "conf": "OVC",
+      "adj_em": -14.71
+    },
+    "Hampton": {
+      "rank": 327,
+      "luck": -0.007,
+      "record": "1-7",
+      "conf": "CAA",
       "adj_em": -14.81
     },
-    "Louisiana Monroe": {
+    "UMBC": {
       "rank": 328,
-      "luck": -0.058,
-      "record": "2-7",
-      "conf": "SB",
-      "adj_em": -15.04
+      "luck": 0.068,
+      "record": "4-6",
+      "conf": "AE",
+      "adj_em": -14.99
     },
-    "Niagara": {
+    "Navy": {
       "rank": 329,
-      "luck": 0.023,
-      "record": "1-4",
-      "conf": "MC",
-      "adj_em": -15.05
+      "luck": 0.209,
+      "record": "6-4",
+      "conf": "PL",
+      "adj_em": -14.99
     },
-    "Texas Southern": {
+    "Army": {
       "rank": 330,
-      "luck": -0.101,
-      "record": "1-6",
-      "conf": "SWAC",
-      "adj_em": -15.21
+      "luck": 0.044,
+      "record": "4-5",
+      "conf": "PL",
+      "adj_em": -15.28
     },
     "Wagner": {
       "rank": 331,
       "luck": -0.007,
       "record": "2-5",
       "conf": "NEC",
-      "adj_em": -15.43
-    },
-    "Maine": {
-      "rank": 332,
-      "luck": 0.048,
-      "record": "2-5",
-      "conf": "AE",
-      "adj_em": -15.46
-    },
-    "Mount St. Mary's": {
-      "rank": 333,
-      "luck": 0.102,
-      "record": "2-4",
-      "conf": "MC",
-      "adj_em": -15.66
-    },
-    "Bucknell": {
-      "rank": 334,
-      "luck": 0.052,
-      "record": "1-6",
-      "conf": "PL",
-      "adj_em": -15.93
-    },
-    "Norfolk St.": {
-      "rank": 335,
-      "luck": -0.03,
-      "record": "2-5",
-      "conf": "MEAC",
-      "adj_em": -16.3
-    },
-    "Incarnate Word": {
-      "rank": 336,
-      "luck": -0.025,
-      "record": "1-5",
-      "conf": "Slnd",
-      "adj_em": -16.43
-    },
-    "Chicago St.": {
-      "rank": 337,
-      "luck": 0.013,
-      "record": "2-6",
-      "conf": "NEC",
-      "adj_em": -16.56
+      "adj_em": -15.39
     },
     "Morehead St.": {
-      "rank": 338,
-      "luck": 0.065,
-      "record": "3-4",
+      "rank": 332,
+      "luck": -0.044,
+      "record": "3-6",
       "conf": "OVC",
-      "adj_em": -16.58
+      "adj_em": -15.5
+    },
+    "West Florida": {
+      "rank": 333,
+      "luck": -0.16,
+      "record": "3-6",
+      "conf": "ASun",
+      "adj_em": -15.55
+    },
+    "Norfolk St.": {
+      "rank": 334,
+      "luck": -0.031,
+      "record": "2-7",
+      "conf": "MEAC",
+      "adj_em": -15.72
+    },
+    "Bucknell": {
+      "rank": 335,
+      "luck": 0.008,
+      "record": "1-8",
+      "conf": "PL",
+      "adj_em": -15.8
+    },
+    "Louisiana Monroe": {
+      "rank": 336,
+      "luck": -0.046,
+      "record": "2-8",
+      "conf": "SB",
+      "adj_em": -16.35
+    },
+    "Central Connecticut": {
+      "rank": 337,
+      "luck": 0.12,
+      "record": "4-4",
+      "conf": "NEC",
+      "adj_em": -16.42
     },
     "New Haven": {
-      "rank": 339,
+      "rank": 338,
       "luck": 0.221,
-      "record": "4-3",
+      "record": "5-3",
       "conf": "NEC",
-      "adj_em": -16.94
+      "adj_em": -16.52
     },
-    "Manhattan": {
-      "rank": 340,
-      "luck": -0.005,
-      "record": "1-5",
-      "conf": "MC",
-      "adj_em": -17.08
-    },
-    "North Carolina Central": {
-      "rank": 341,
-      "luck": -0.03,
+    "Mount St. Mary's": {
+      "rank": 339,
+      "luck": 0.064,
       "record": "2-5",
-      "conf": "MEAC",
-      "adj_em": -17.48
+      "conf": "MC",
+      "adj_em": -16.89
     },
-    "Detroit Mercy": {
+    "Texas Southern": {
+      "rank": 340,
+      "luck": -0.082,
+      "record": "1-7",
+      "conf": "SWAC",
+      "adj_em": -17.55
+    },
+    "Niagara": {
+      "rank": 341,
+      "luck": 0.038,
+      "record": "2-6",
+      "conf": "MC",
+      "adj_em": -17.69
+    },
+    "Stonehill": {
       "rank": 342,
-      "luck": -0.063,
-      "record": "0-6",
-      "conf": "Horz",
-      "adj_em": -17.54
+      "luck": 0.012,
+      "record": "3-5",
+      "conf": "NEC",
+      "adj_em": -17.97
+    },
+    "Albany": {
+      "rank": 343,
+      "luck": 0.107,
+      "record": "4-5",
+      "conf": "AE",
+      "adj_em": -18.02
     },
     "South Carolina St.": {
-      "rank": 343,
+      "rank": 344,
       "luck": 0.019,
-      "record": "3-4",
+      "record": "3-5",
       "conf": "MEAC",
-      "adj_em": -17.86
+      "adj_em": -18.03
+    },
+    "Gardner Webb": {
+      "rank": 345,
+      "luck": -0.05,
+      "record": "2-6",
+      "conf": "BSth",
+      "adj_em": -18.04
+    },
+    "Western Illinois": {
+      "rank": 346,
+      "luck": -0.193,
+      "record": "2-7",
+      "conf": "OVC",
+      "adj_em": -18.11
     },
     "Coppin St.": {
-      "rank": 344,
+      "rank": 347,
       "luck": -0.032,
       "record": "1-7",
       "conf": "MEAC",
-      "adj_em": -18.02
+      "adj_em": -18.16
     },
-    "Army": {
-      "rank": 345,
-      "luck": 0.001,
-      "record": "2-5",
-      "conf": "PL",
-      "adj_em": -18.22
+    "Detroit Mercy": {
+      "rank": 348,
+      "luck": -0.082,
+      "record": "0-7",
+      "conf": "Horz",
+      "adj_em": -18.64
     },
-    "Stonehill": {
-      "rank": 346,
-      "luck": 0.014,
-      "record": "3-4",
-      "conf": "NEC",
-      "adj_em": -18.34
+    "North Carolina Central": {
+      "rank": 349,
+      "luck": -0.018,
+      "record": "2-6",
+      "conf": "MEAC",
+      "adj_em": -19.01
     },
     "West Georgia": {
-      "rank": 347,
-      "luck": -0.04,
-      "record": "2-5",
+      "rank": 350,
+      "luck": -0.05,
+      "record": "2-6",
       "conf": "UAC",
-      "adj_em": -18.43
+      "adj_em": -19.29
     },
     "Saint Peter's": {
-      "rank": 348,
-      "luck": -0.104,
-      "record": "0-6",
-      "conf": "MC",
-      "adj_em": -18.65
-    },
-    "Western Illinois": {
-      "rank": 349,
-      "luck": -0.174,
-      "record": "2-6",
-      "conf": "OVC",
-      "adj_em": -18.92
-    },
-    "Albany": {
-      "rank": 350,
-      "luck": 0.111,
-      "record": "4-4",
-      "conf": "AE",
-      "adj_em": -18.92
-    },
-    "Alcorn St.": {
       "rank": 351,
-      "luck": -0.045,
+      "luck": -0.077,
       "record": "0-7",
-      "conf": "SWAC",
-      "adj_em": -19.3
+      "conf": "MC",
+      "adj_em": -19.34
     },
     "Loyola MD": {
       "rank": 352,
       "luck": -0.081,
       "record": "2-5",
       "conf": "PL",
-      "adj_em": -19.34
+      "adj_em": -19.57
     },
-    "Morgan St.": {
+    "Alcorn St.": {
       "rank": 353,
-      "luck": 0.075,
-      "record": "4-4",
-      "conf": "MEAC",
-      "adj_em": -19.6
-    },
-    "Gardner Webb": {
-      "rank": 354,
-      "luck": -0.088,
-      "record": "1-6",
-      "conf": "BSth",
-      "adj_em": -19.65
+      "luck": -0.045,
+      "record": "0-9",
+      "conf": "SWAC",
+      "adj_em": -19.77
     },
     "USC Upstate": {
-      "rank": 355,
-      "luck": -0.003,
-      "record": "1-6",
+      "rank": 354,
+      "luck": 0.004,
+      "record": "3-7",
       "conf": "BSth",
-      "adj_em": -20.32
+      "adj_em": -20.71
+    },
+    "Canisius": {
+      "rank": 355,
+      "luck": 0.148,
+      "record": "4-5",
+      "conf": "MC",
+      "adj_em": -20.83
     },
     "Delaware St.": {
       "rank": 356,
-      "luck": -0.139,
-      "record": "2-5",
+      "luck": -0.112,
+      "record": "2-6",
       "conf": "MEAC",
-      "adj_em": -20.69
+      "adj_em": -21.12
     },
     "NJIT": {
       "rank": 357,
-      "luck": 0.04,
-      "record": "1-7",
+      "luck": -0.006,
+      "record": "1-9",
       "conf": "AE",
-      "adj_em": -20.78
+      "adj_em": -21.36
     },
-    "Canisius": {
+    "Eastern Illinois": {
       "rank": 358,
-      "luck": 0.18,
-      "record": "4-4",
-      "conf": "MC",
-      "adj_em": -20.94
-    },
-    "Maryland Eastern Shore": {
-      "rank": 359,
-      "luck": -0.042,
+      "luck": -0.059,
       "record": "2-7",
-      "conf": "MEAC",
-      "adj_em": -21.22
+      "conf": "OVC",
+      "adj_em": -21.37
+    },
+    "Holy Cross": {
+      "rank": 359,
+      "luck": -0.047,
+      "record": "1-7",
+      "conf": "PL",
+      "adj_em": -21.48
     },
     "Rider": {
       "rank": 360,
-      "luck": 0.047,
-      "record": "2-6",
+      "luck": -0.006,
+      "record": "2-7",
       "conf": "MC",
-      "adj_em": -22.15
+      "adj_em": -21.55
+    },
+    "Maryland Eastern Shore": {
+      "rank": 361,
+      "luck": -0.036,
+      "record": "2-8",
+      "conf": "MEAC",
+      "adj_em": -22.02
     },
     "Florida A&M": {
-      "rank": 361,
+      "rank": 362,
       "luck": -0.0,
       "record": "0-7",
       "conf": "SWAC",
-      "adj_em": -22.41
+      "adj_em": -22.83
     },
-    "Eastern Illinois": {
-      "rank": 362,
-      "luck": -0.021,
-      "record": "2-6",
-      "conf": "OVC",
-      "adj_em": -22.61
-    },
-    "Holy Cross": {
+    "Morgan St.": {
       "rank": 363,
-      "luck": -0.112,
-      "record": "0-6",
-      "conf": "PL",
-      "adj_em": -22.69
+      "luck": 0.07,
+      "record": "4-5",
+      "conf": "MEAC",
+      "adj_em": -22.96
     },
-    "Arkansas Pine Bluff": {
+    "Mississippi Valley St.": {
       "rank": 364,
       "luck": -0.015,
       "record": "0-6",
       "conf": "SWAC",
-      "adj_em": -23.65
+      "adj_em": -23.11
     },
-    "Mississippi Valley St.": {
+    "Arkansas Pine Bluff": {
       "rank": 365,
-      "luck": -0.022,
-      "record": "0-5",
+      "luck": -0.008,
+      "record": "0-8",
       "conf": "SWAC",
-      "adj_em": -23.88
+      "adj_em": -26.61
     }
   }
 }
