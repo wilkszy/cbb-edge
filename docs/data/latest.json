@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-11-28",
-  "generated": "Nov 28, 2026 9:14 PM ET",
+  "slate_date": "2026-11-29",
+  "generated": "Nov 29, 2026 9:45 PM ET",
   "kenpom_through": "Tuesday, November 24",
   "hca": 3.2,
   "margin_sd": 13.0,
@@ -9,683 +9,69 @@
   "ml_min_edge": 0.03,
   "games": [
     {
-      "id": "675af2e2acc87f1c2e6733db1fae1e4e",
-      "tip": "7:02 PM",
-      "tip_iso": "2026-11-29T00:02:08+00:00",
-      "home": "Southern Illinois",
-      "away": "Portland St.",
-      "home_raw": "Southern Illinois Salukis",
-      "away_raw": "Portland St Vikings",
-      "home_rank": 160,
-      "away_rank": 218,
-      "home_conf": "MVC",
-      "away_conf": "BSky",
+      "id": "b7e390fab133d61c3b77dc3d080068c1",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-11-30T01:00:00+00:00",
+      "home": "Grand Canyon",
+      "away": "Incarnate Word",
+      "home_raw": "Grand Canyon Antelopes",
+      "away_raw": "Incarnate Word Cardinals",
+      "home_rank": 44,
+      "away_rank": 336,
+      "home_conf": "MWC",
+      "away_conf": "Slnd",
       "neutral": false,
-      "book_spread": 4.5,
+      "book_spread": -24.5,
       "books": {
-        "MGM": 4.5
+        "MGM": -23.5,
+        "FD": -27.5,
+        "DK": -26.5,
+        "BR": -24.5,
+        "ESPN": -23.5
       },
-      "proj_spread": -6.6,
-      "proj_score": "Portland St. 77, Southern Illinois 83",
-      "poss": 73.5,
-      "diff": 11.1,
-      "pick": "Southern Illinois",
+      "proj_spread": -28.7,
+      "proj_score": "Incarnate Word 63, Grand Canyon 92",
+      "poss": 73.2,
+      "diff": 4.2,
+      "pick": "Grand Canyon",
       "best_line": {
-        "point": 4.5,
-        "price": 110,
-        "book": "MGM"
-      },
-      "kp_home_wp": 0.695,
-      "mkt_home_wp": 0.024,
-      "model_home_wp": 0.359,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.204,
-      "away_luck": -0.043,
-      "proj_total": 160.2,
-      "proj_home_pts": 83.4,
-      "proj_away_pts": 76.8,
-      "imp_home": 81.0,
-      "imp_away": 85.5,
-      "book_total": 166.5,
-      "totals_books": {
-        "MGM": 166.5
-      },
-      "tot_diff": -6.3,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 166.5,
-        "price": 110,
-        "book": "MGM"
-      },
-      "ml_home": 4000,
-      "ml_away": -100000,
-      "ml_edge": 0.336
-    },
-    {
-      "id": "ec961e773c72348f784ad65dd8fd83a3",
-      "tip": "8:01 PM",
-      "tip_iso": "2026-11-29T01:01:16+00:00",
-      "home": "Notre Dame",
-      "away": "Stonehill",
-      "home_raw": "Notre Dame Fighting Irish",
-      "away_raw": "Stonehill Skyhawks",
-      "home_rank": 52,
-      "away_rank": 346,
-      "home_conf": "ACC",
-      "away_conf": "NEC",
-      "neutral": false,
-      "book_spread": -17.5,
-      "books": {
-        "DK": -16.5,
-        "ESPN": -16.5,
-        "MGM": -18.5,
-        "FD": -17.5,
-        "BR": -18.5
-      },
-      "proj_spread": -27.9,
-      "proj_score": "Stonehill 64, Notre Dame 92",
-      "poss": 69.5,
-      "diff": 10.4,
-      "pick": "Notre Dame",
-      "best_line": {
-        "point": -16.5,
-        "price": -120,
-        "book": "DK"
-      },
-      "kp_home_wp": 0.984,
-      "mkt_home_wp": 0.969,
-      "model_home_wp": 0.977,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.047,
-      "away_luck": 0.014,
-      "proj_total": 155.1,
-      "proj_home_pts": 91.5,
-      "proj_away_pts": 63.6,
-      "imp_home": 73.5,
-      "imp_away": 56.0,
-      "book_total": 129.5,
-      "totals_books": {
-        "DK": 129.5,
-        "ESPN": 129.5,
-        "MGM": 130.5,
-        "FD": 131.5,
-        "BR": 129.5
-      },
-      "tot_diff": 25.6,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 129.5,
-        "price": -110,
-        "book": "DK"
-      },
-      "ml_home": -50000,
-      "ml_away": 3500,
-      "ml_edge": 0.008
-    },
-    {
-      "id": "23fa84767409d0b0926e13fc1acf4c8d",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-11-29T00:00:00+00:00",
-      "home": "Monmouth",
-      "away": "Saint Joseph's",
-      "home_raw": "Monmouth Hawks",
-      "away_raw": "Saint Joseph's Hawks",
-      "home_rank": 210,
-      "away_rank": 133,
-      "home_conf": "CAA",
-      "away_conf": "A10",
-      "neutral": false,
-      "book_spread": 10.5,
-      "books": {
-        "DK": 10.5,
-        "ESPN": 11.5,
-        "FD": 10.5
-      },
-      "proj_spread": 1.8,
-      "proj_score": "Saint Joseph's 75, Monmouth 73",
-      "poss": 73.0,
-      "diff": 8.7,
-      "pick": "Monmouth",
-      "best_line": {
-        "point": 11.5,
-        "price": -160,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.445,
-      "mkt_home_wp": null,
-      "model_home_wp": 0.445,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.001,
-      "away_luck": 0.126,
-      "proj_total": 147.4,
-      "proj_home_pts": 72.8,
-      "proj_away_pts": 74.6,
-      "imp_home": 69.0,
-      "imp_away": 79.5,
-      "book_total": 148.5,
-      "totals_books": {
-        "MGM": 148.5
-      },
-      "tot_diff": -1.1,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 148.5,
+        "point": -23.5,
         "price": -118,
         "book": "MGM"
       },
-      "ml_home": null,
-      "ml_away": null,
-      "ml_edge": null
-    },
-    {
-      "id": "2969a91168251baffa46c87c548deab4",
-      "tip": "8:12 PM",
-      "tip_iso": "2026-11-29T01:12:16+00:00",
-      "home": "Minnesota",
-      "away": "California",
-      "home_raw": "Minnesota Golden Gophers",
-      "away_raw": "California Golden Bears",
-      "home_rank": 20,
-      "away_rank": 87,
-      "home_conf": "B10",
-      "away_conf": "ACC",
-      "neutral": true,
-      "book_spread": -2.5,
-      "books": {
-        "DK": -2.5,
-        "ESPN": -2.5,
-        "FD": -1.5,
-        "MGM": -2.5,
-        "BR": -2.5
-      },
-      "proj_spread": -9.5,
-      "proj_score": "California 66, Minnesota 75",
-      "poss": 65.4,
-      "diff": 7.0,
-      "pick": "Minnesota",
-      "best_line": {
-        "point": -1.5,
-        "price": -125,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.769,
-      "mkt_home_wp": 0.583,
-      "model_home_wp": 0.676,
-      "ml_min_edge": 0.03,
-      "neutral_src": "espn",
-      "home_luck": 0.047,
-      "away_luck": -0.007,
-      "proj_total": 140.9,
-      "proj_home_pts": 75.2,
-      "proj_away_pts": 65.7,
-      "imp_home": 74.5,
-      "imp_away": 72.0,
-      "book_total": 146.5,
-      "totals_books": {
-        "DK": 146.5,
-        "ESPN": 145.5,
-        "FD": 146.5,
-        "MGM": 147.5,
-        "BR": 146.5
-      },
-      "tot_diff": -5.6,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 147.5,
-        "price": -110,
-        "book": "MGM"
-      },
-      "ml_home": -175,
-      "ml_away": 125,
-      "ml_edge": 0.093,
-      "top_plays": [
-        {
-          "type": "Moneyline",
-          "side": "Minnesota",
-          "line": null,
-          "price": -275,
-          "book": "median",
-          "prob": 0.737,
-          "be": 0.733,
-          "why": "Model 74% vs. market 70%",
-          "game": "2969a91168251baffa46c87c548deab4",
-          "matchup": "California @ Minnesota",
-          "tip": "8:00 PM",
-          "neutral": true,
-          "same_game": false
-        }
-      ]
-    },
-    {
-      "id": "89d7f45fe31e4356f1089f7590e2f644",
-      "tip": "7:30 PM",
-      "tip_iso": "2026-11-29T00:30:00+00:00",
-      "home": "Duquesne",
-      "away": "South Carolina St.",
-      "home_raw": "Duquesne Dukes",
-      "away_raw": "South Carolina St Bulldogs",
-      "home_rank": 140,
-      "away_rank": 343,
-      "home_conf": "A10",
-      "away_conf": "MEAC",
-      "neutral": false,
-      "book_spread": -23.0,
-      "books": {
-        "DK": -21.5,
-        "ESPN": -23.5,
-        "MGM": -22.5,
-        "BR": -23.5
-      },
-      "proj_spread": -16.8,
-      "proj_score": "South Carolina St. 64, Duquesne 81",
-      "poss": 69.6,
-      "diff": -6.2,
-      "pick": "South Carolina St.",
-      "best_line": {
-        "point": 23.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.902,
+      "kp_home_wp": 0.986,
       "mkt_home_wp": 0.971,
-      "model_home_wp": 0.936,
+      "model_home_wp": 0.979,
       "ml_min_edge": 0.03,
       "neutral_src": null,
-      "home_luck": 0.148,
-      "away_luck": 0.019,
-      "proj_total": 144.8,
-      "proj_home_pts": 80.8,
-      "proj_away_pts": 64.0,
-      "imp_home": 77.8,
-      "imp_away": 54.8,
-      "book_total": 132.5,
-      "totals_books": {
-        "DK": 134.5,
-        "ESPN": 129.5,
-        "MGM": 132.5,
-        "BR": 132.5
-      },
-      "tot_diff": 12.3,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 129.5,
-        "price": -120,
-        "book": "ESPN"
-      },
-      "ml_home": -10000,
-      "ml_away": 3300,
-      "ml_edge": 0.035
-    },
-    {
-      "id": "c12532f69cb63c9a2e000c7d4d4575b6",
-      "tip": "10:30 PM",
-      "tip_iso": "2026-11-29T03:30:00+00:00",
-      "home": "Louisville",
-      "away": "Creighton",
-      "home_raw": "Louisville Cardinals",
-      "away_raw": "Creighton Bluejays",
-      "home_rank": 36,
-      "away_rank": 35,
-      "home_conf": "ACC",
-      "away_conf": "BE",
-      "neutral": true,
-      "book_spread": -5.5,
-      "books": {
-        "DK": -6.5,
-        "FD": -5.5,
-        "BR": -5.5,
-        "MGM": -5.5,
-        "ESPN": -5.5
-      },
-      "proj_spread": 0.1,
-      "proj_score": "Creighton 78, Louisville 78",
-      "poss": 72.1,
-      "diff": -5.6,
-      "pick": "Creighton",
-      "best_line": {
-        "point": 6.5,
-        "price": -112,
-        "book": "DK"
-      },
-      "kp_home_wp": 0.498,
-      "mkt_home_wp": 0.676,
-      "model_home_wp": 0.587,
-      "ml_min_edge": 0.03,
-      "neutral_src": "espn",
-      "home_luck": 0.093,
-      "away_luck": -0.012,
-      "proj_total": 156.1,
-      "proj_home_pts": 78.0,
-      "proj_away_pts": 78.1,
-      "imp_home": 82.0,
-      "imp_away": 76.5,
+      "home_luck": 0.059,
+      "away_luck": -0.025,
+      "proj_total": 155.2,
+      "proj_home_pts": 91.9,
+      "proj_away_pts": 63.3,
+      "imp_home": 91.5,
+      "imp_away": 67.0,
       "book_total": 158.5,
       "totals_books": {
-        "DK": 158.5,
-        "FD": 158.5,
-        "BR": 158.5,
         "MGM": 158.5,
+        "FD": 157.5,
+        "DK": 157.5,
+        "BR": 158.5,
         "ESPN": 158.5
       },
-      "tot_diff": -2.4,
+      "tot_diff": -3.3,
       "ou_pick": "Under",
       "ou_best": {
         "point": 158.5,
         "price": -110,
-        "book": "DK"
-      },
-      "ml_home": -238,
-      "ml_away": 195,
-      "ml_edge": 0.089
-    },
-    {
-      "id": "74d5ac66072f44d8588f37b9ba1dd114",
-      "tip": "7:02 PM",
-      "tip_iso": "2026-11-29T00:02:20+00:00",
-      "home": "Army",
-      "away": "Rider",
-      "home_raw": "Army Knights",
-      "away_raw": "Rider Broncs",
-      "home_rank": 345,
-      "away_rank": 360,
-      "home_conf": "PL",
-      "away_conf": "MC",
-      "neutral": false,
-      "book_spread": -1.5,
-      "books": {
-        "MGM": -1.5
-      },
-      "proj_spread": -5.6,
-      "proj_score": "Rider 66, Army 72",
-      "poss": 64.6,
-      "diff": 4.1,
-      "pick": "Army",
-      "best_line": {
-        "point": -1.5,
-        "price": 320,
         "book": "MGM"
       },
-      "kp_home_wp": 0.666,
-      "mkt_home_wp": 0.791,
-      "model_home_wp": 0.728,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.001,
-      "away_luck": 0.047,
-      "proj_total": 138.6,
-      "proj_home_pts": 72.1,
-      "proj_away_pts": 66.5,
-      "imp_home": 66.0,
-      "imp_away": 64.5,
-      "book_total": 130.5,
-      "totals_books": {
-        "MGM": 130.5
-      },
-      "tot_diff": 8.1,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 130.5,
-        "price": -150,
-        "book": "MGM"
-      },
-      "ml_home": -520,
-      "ml_away": 350,
-      "ml_edge": -0.062
-    },
-    {
-      "id": "8774d47b06a3896ee110309106803f1a",
-      "tip": "10:00 PM",
-      "tip_iso": "2026-11-29T03:00:00+00:00",
-      "home": "UC San Diego",
-      "away": "Loyola Marymount",
-      "home_raw": "UC San Diego Tritons",
-      "away_raw": "Loyola Marymount Lions",
-      "home_rank": 153,
-      "away_rank": 154,
-      "home_conf": "BW",
-      "away_conf": "WCC",
-      "neutral": false,
-      "book_spread": -1.5,
-      "books": {
-        "DK": -2.5,
-        "ESPN": -1.5,
-        "FD": -1.5,
-        "MGM": -2.5,
-        "BR": -1.5
-      },
-      "proj_spread": -3.3,
-      "proj_score": "Loyola Marymount 77, UC San Diego 81",
-      "poss": 69.2,
-      "diff": 1.8,
-      "pick": "UC San Diego",
-      "best_line": {
-        "point": -1.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.599,
-      "mkt_home_wp": 0.546,
-      "model_home_wp": 0.573,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.078,
-      "away_luck": -0.14,
-      "proj_total": 158.1,
-      "proj_home_pts": 80.7,
-      "proj_away_pts": 77.4,
-      "imp_home": 77.5,
-      "imp_away": 76.0,
-      "book_total": 153.5,
-      "totals_books": {
-        "DK": 153.5,
-        "ESPN": 152.5,
-        "FD": 153.5,
-        "MGM": 153.5,
-        "BR": 153.5
-      },
-      "tot_diff": 4.6,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 152.5,
-        "price": -110,
-        "book": "ESPN"
-      },
-      "ml_home": -132,
-      "ml_away": 110,
-      "ml_edge": 0.026
-    },
-    {
-      "id": "72a6c6f2d7b437d489d489b8850db58a",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-11-29T00:00:00+00:00",
-      "home": "San Francisco",
-      "away": "Bethune Cookman",
-      "home_raw": "San Francisco Dons",
-      "away_raw": "Bethune-Cookman Wildcats",
-      "home_rank": 173,
-      "away_rank": 196,
-      "home_conf": "WCC",
-      "away_conf": "SWAC",
-      "neutral": false,
-      "book_spread": -3.5,
-      "books": {
-        "MGM": -1.5,
-        "FD": -3.5,
-        "BR": -4.5
-      },
-      "proj_spread": -4.3,
-      "proj_score": "Bethune Cookman 71, San Francisco 75",
-      "poss": 69.6,
-      "diff": 0.8,
-      "pick": "San Francisco",
-      "best_line": {
-        "point": -1.5,
-        "price": -155,
-        "book": "MGM"
-      },
-      "kp_home_wp": 0.631,
-      "mkt_home_wp": 0.857,
-      "model_home_wp": 0.744,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.025,
-      "away_luck": -0.001,
-      "proj_total": 146.5,
-      "proj_home_pts": 75.4,
-      "proj_away_pts": 71.1,
-      "imp_home": 78.2,
-      "imp_away": 74.8,
-      "book_total": 153.0,
-      "totals_books": {
-        "MGM": 152.5,
-        "BR": 153.5
-      },
-      "tot_diff": -6.5,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 153.5,
-        "price": -167,
-        "book": "BR"
-      },
-      "ml_home": -1265.0,
-      "ml_away": 562.5,
-      "ml_edge": -0.113
-    },
-    {
-      "id": "0621e218a662075859e747c4fa500e6b",
-      "tip": "7:02 PM",
-      "tip_iso": "2026-11-29T00:02:07+00:00",
-      "home": "Charleston Southern",
-      "away": "Morehead St.",
-      "home_raw": "Charleston Southern Buccaneers",
-      "away_raw": "Morehead St Eagles",
-      "home_rank": 301,
-      "away_rank": 338,
-      "home_conf": "BSth",
-      "away_conf": "OVC",
-      "neutral": true,
-      "book_spread": -2.5,
-      "books": {
-        "MGM": -2.5
-      },
-      "proj_spread": -2.6,
-      "proj_score": "Morehead St. 72, Charleston Southern 74",
-      "poss": 69.0,
-      "diff": 0.1,
-      "pick": "Charleston Southern",
-      "best_line": {
-        "point": -2.5,
-        "price": 118,
-        "book": "MGM"
-      },
-      "kp_home_wp": 0.58,
-      "mkt_home_wp": 0.949,
-      "model_home_wp": 0.765,
-      "ml_min_edge": 0.03,
-      "neutral_src": "espn",
-      "home_luck": -0.136,
-      "away_luck": 0.065,
-      "proj_total": 146.4,
-      "proj_home_pts": 74.5,
-      "proj_away_pts": 71.9,
-      "imp_home": 89.0,
-      "imp_away": 86.5,
-      "book_total": 175.5,
-      "totals_books": {
-        "MGM": 175.5
-      },
-      "tot_diff": -29.1,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 175.5,
-        "price": 115,
-        "book": "MGM"
-      },
-      "ml_home": -6500,
-      "ml_away": 1800,
-      "ml_edge": -0.185
+      "ml_home": -10000,
+      "ml_away": 3300,
+      "ml_edge": 0.008
     }
   ],
-  "top5": [
-    {
-      "type": "Moneyline",
-      "side": "Minnesota",
-      "line": null,
-      "price": -275,
-      "book": "median",
-      "prob": 0.737,
-      "be": 0.733,
-      "why": "Model 74% vs. market 70%",
-      "game": "2969a91168251baffa46c87c548deab4",
-      "matchup": "California @ Minnesota",
-      "tip": "8:00 PM",
-      "neutral": true,
-      "same_game": false
-    },
-    {
-      "type": "Moneyline",
-      "side": "American",
-      "line": null,
-      "price": -180,
-      "book": "median",
-      "prob": 0.661,
-      "be": 0.643,
-      "why": "Model 66% vs. market 62%",
-      "game": "f74785461a18d105d8e622152c252eab",
-      "matchup": "UMass Lowell @ American",
-      "tip": "4:00 PM",
-      "neutral": false,
-      "same_game": false
-    },
-    {
-      "type": "Spread",
-      "side": "Alcorn St.",
-      "line": 27.5,
-      "price": -113,
-      "book": "DK",
-      "prob": 0.629,
-      "be": 0.531,
-      "why": "KenPom +19.1 vs. line +27.5",
-      "game": "6b7546051f151f75d04c67037d323b96",
-      "matchup": "Alcorn St. @ Georgia Tech",
-      "tip": "1:00 PM",
-      "neutral": false,
-      "same_game": false
-    },
-    {
-      "type": "Spread",
-      "side": "Prairie View A&M",
-      "line": 33.5,
-      "price": -112,
-      "book": "DK",
-      "prob": 0.624,
-      "be": 0.528,
-      "why": "KenPom +25.5 vs. line +33.5",
-      "game": "01b42eb6b1e23ee85c7d97b0c211ef15",
-      "matchup": "Prairie View A&M @ Iowa",
-      "tip": "2:00 PM",
-      "neutral": false,
-      "same_game": false
-    },
-    {
-      "type": "Moneyline",
-      "side": "Hofstra",
-      "line": null,
-      "price": -118,
-      "book": "median",
-      "prob": 0.613,
-      "be": 0.541,
-      "why": "Model 61% vs. market 52%",
-      "game": "8ec4611ab3948ec44a5bf544d46e2be5",
-      "matchup": "Merrimack @ Hofstra",
-      "tip": "3:30 PM",
-      "neutral": false,
-      "same_game": false
-    }
-  ],
+  "top5": [],
   "top5_dropped": [],
   "green_plays": [],
   "unmatched": [],
@@ -693,32 +79,32 @@
   "avg_t": 69.1,
   "track": {
     "started": "2026-11-13",
-    "pending": 6,
+    "pending": 0,
     "no_result": 3,
     "overall": {
-      "n": 707,
-      "proj_mae": 10.05,
-      "book_mae": 9.87,
+      "n": 713,
+      "proj_mae": 10.07,
+      "book_mae": 9.89,
       "proj_closer": 0.474,
-      "proj_win": 0.715,
-      "book_win": 0.72,
+      "proj_win": 0.714,
+      "book_win": 0.721,
       "ats": {
-        "w": 372,
-        "l": 334,
+        "w": 375,
+        "l": 337,
         "p": 1,
         "pct": 0.527
       },
       "ats_value": {
-        "w": 44,
-        "l": 46,
+        "w": 45,
+        "l": 48,
         "p": 0,
-        "pct": 0.489
+        "pct": 0.484
       },
       "ats_big": {
-        "w": 73,
+        "w": 74,
         "l": 54,
         "p": 0,
-        "pct": 0.575
+        "pct": 0.578
       },
       "ats_big_value": {
         "w": 60,
@@ -726,68 +112,68 @@
         "p": 0,
         "pct": 0.571
       },
-      "big_book_bias": -2.0,
+      "big_book_bias": -2.1,
       "tot": {
-        "n": 707,
+        "n": 713,
         "proj_mae": 13.55,
         "book_mae": 13.31,
         "rec": {
-          "w": 370,
-          "l": 337,
+          "w": 372,
+          "l": 341,
           "p": 0,
-          "pct": 0.523
+          "pct": 0.522
         },
         "rec4": {
-          "w": 88,
-          "l": 69,
+          "w": 89,
+          "l": 70,
           "p": 0,
-          "pct": 0.561
+          "pct": 0.56
         }
       },
       "tt": {
-        "n": 1414,
+        "n": 1426,
         "proj_mae": 8.48,
         "book_mae": 8.29,
         "rec": {
-          "w": 690,
-          "l": 703,
+          "w": 695,
+          "l": 710,
           "p": 21,
           "pct": 0.495
         },
         "rec3": {
-          "w": 125,
-          "l": 132,
+          "w": 127,
+          "l": 134,
           "p": 4,
-          "pct": 0.486
+          "pct": 0.487
         },
         "over": {
-          "w": 378,
-          "l": 366,
+          "w": 381,
+          "l": 372,
           "p": 11,
-          "pct": 0.508
+          "pct": 0.506
         },
         "under": {
-          "w": 312,
-          "l": 337,
+          "w": 314,
+          "l": 338,
           "p": 10,
-          "pct": 0.481
+          "pct": 0.482
         }
       },
       "plays": {
         "rec": {
           "w": 31,
-          "l": 33,
+          "l": 34,
           "p": 0,
-          "pct": 0.484
+          "pct": 0.477
         },
-        "exp": 0.621,
-        "units": -8.4,
+        "exp": 0.623,
+        "units": -9.4,
         "by_type": {
           "Moneyline": {
             "w": 10,
-            "l": 11,
+            "l": 12,
             "p": 0,
-            "pct": 0.476
+            "pct": 0.455
           },
           "Spread": {
             "w": 15,
@@ -864,38 +250,38 @@
         }
       },
       "ml": {
-        "n": 216,
+        "n": 219,
         "w": 92,
-        "units": -2.29,
-        "exp": 0.429
+        "units": -5.29,
+        "exp": 0.428
       }
     },
     "months": [
       {
         "month": "2026-11",
-        "n": 707,
-        "proj_mae": 10.05,
-        "book_mae": 9.87,
+        "n": 713,
+        "proj_mae": 10.07,
+        "book_mae": 9.89,
         "proj_closer": 0.474,
-        "proj_win": 0.715,
-        "book_win": 0.72,
+        "proj_win": 0.714,
+        "book_win": 0.721,
         "ats": {
-          "w": 372,
-          "l": 334,
+          "w": 375,
+          "l": 337,
           "p": 1,
           "pct": 0.527
         },
         "ats_value": {
-          "w": 44,
-          "l": 46,
+          "w": 45,
+          "l": 48,
           "p": 0,
-          "pct": 0.489
+          "pct": 0.484
         },
         "ats_big": {
-          "w": 73,
+          "w": 74,
           "l": 54,
           "p": 0,
-          "pct": 0.575
+          "pct": 0.578
         },
         "ats_big_value": {
           "w": 60,
@@ -903,68 +289,68 @@
           "p": 0,
           "pct": 0.571
         },
-        "big_book_bias": -2.0,
+        "big_book_bias": -2.1,
         "tot": {
-          "n": 707,
+          "n": 713,
           "proj_mae": 13.55,
           "book_mae": 13.31,
           "rec": {
-            "w": 370,
-            "l": 337,
+            "w": 372,
+            "l": 341,
             "p": 0,
-            "pct": 0.523
+            "pct": 0.522
           },
           "rec4": {
-            "w": 88,
-            "l": 69,
+            "w": 89,
+            "l": 70,
             "p": 0,
-            "pct": 0.561
+            "pct": 0.56
           }
         },
         "tt": {
-          "n": 1414,
+          "n": 1426,
           "proj_mae": 8.48,
           "book_mae": 8.29,
           "rec": {
-            "w": 690,
-            "l": 703,
+            "w": 695,
+            "l": 710,
             "p": 21,
             "pct": 0.495
           },
           "rec3": {
-            "w": 125,
-            "l": 132,
+            "w": 127,
+            "l": 134,
             "p": 4,
-            "pct": 0.486
+            "pct": 0.487
           },
           "over": {
-            "w": 378,
-            "l": 366,
+            "w": 381,
+            "l": 372,
             "p": 11,
-            "pct": 0.508
+            "pct": 0.506
           },
           "under": {
-            "w": 312,
-            "l": 337,
+            "w": 314,
+            "l": 338,
             "p": 10,
-            "pct": 0.481
+            "pct": 0.482
           }
         },
         "plays": {
           "rec": {
             "w": 31,
-            "l": 33,
+            "l": 34,
             "p": 0,
-            "pct": 0.484
+            "pct": 0.477
           },
-          "exp": 0.621,
-          "units": -8.4,
+          "exp": 0.623,
+          "units": -9.4,
           "by_type": {
             "Moneyline": {
               "w": 10,
-              "l": 11,
+              "l": 12,
               "p": 0,
-              "pct": 0.476
+              "pct": 0.455
             },
             "Spread": {
               "w": 15,
@@ -1041,10 +427,10 @@
           }
         },
         "ml": {
-          "n": 216,
+          "n": 219,
           "w": 92,
-          "units": -2.29,
-          "exp": 0.429
+          "units": -5.29,
+          "exp": 0.428
         }
       }
     ],
@@ -1052,22 +438,22 @@
       {
         "label": "Under 2",
         "all": {
-          "w": 202,
-          "l": 167,
+          "w": 204,
+          "l": 168,
           "p": 1,
-          "pct": 0.547
+          "pct": 0.548
         },
         "comp": {
-          "w": 192,
-          "l": 163,
+          "w": 193,
+          "l": 164,
           "p": 1,
           "pct": 0.541
         },
         "big": {
-          "w": 10,
+          "w": 11,
           "l": 4,
           "p": 0,
-          "pct": 0.714
+          "pct": 0.733
         }
       },
       {
@@ -1095,15 +481,15 @@
         "label": "3 to 5",
         "all": {
           "w": 60,
-          "l": 60,
+          "l": 61,
           "p": 0,
-          "pct": 0.5
+          "pct": 0.496
         },
         "comp": {
           "w": 39,
-          "l": 41,
+          "l": 42,
           "p": 0,
-          "pct": 0.487
+          "pct": 0.481
         },
         "big": {
           "w": 21,
@@ -1115,14 +501,14 @@
       {
         "label": "5+",
         "all": {
-          "w": 44,
-          "l": 31,
+          "w": 45,
+          "l": 32,
           "p": 0,
-          "pct": 0.587
+          "pct": 0.584
         },
         "comp": {
-          "w": 5,
-          "l": 5,
+          "w": 6,
+          "l": 6,
           "p": 0,
           "pct": 0.5
         },
@@ -1281,6 +667,80 @@
         "imp_over": 3,
         "imp_under": 1,
         "imp_vs": 6.9,
+        "imp_n": 4
+      },
+      {
+        "team": "California",
+        "g": 4,
+        "w": 4,
+        "l": 0,
+        "kp_w": 3,
+        "kp_l": 1,
+        "upsets": 1,
+        "upset_losses": 0,
+        "beat": 3,
+        "short": 1,
+        "margin_vs": 15.0,
+        "pts_over": 3,
+        "pts_under": 1,
+        "pts_vs": 3.7,
+        "pts_n": 4,
+        "tot_over": 1,
+        "tot_under": 3,
+        "ats_w": 3,
+        "ats_l": 1,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Minnesota",
+            "at": "@",
+            "score": "66-54",
+            "won": true,
+            "proj": -9.5,
+            "margin": 12,
+            "line": 6.5
+          },
+          {
+            "date": "2026-11-23",
+            "opp": "Alabama St.",
+            "at": "vs.",
+            "score": "96-54",
+            "won": true,
+            "proj": 15.2,
+            "margin": 42,
+            "line": -18.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "East Texas A&M",
+            "at": "vs.",
+            "score": "86-54",
+            "won": true,
+            "proj": 12.2,
+            "margin": 32,
+            "line": -14.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "Utah Tech",
+            "at": "vs.",
+            "score": "79-73",
+            "won": true,
+            "proj": 14.0,
+            "margin": 6,
+            "line": -14.5
+          }
+        ],
+        "tot_vs": -7.7,
+        "tot_n": 4,
+        "tb_over": 1,
+        "tb_under": 3,
+        "tb_vs": -7.8,
+        "tb_n": 4,
+        "imp_over": 2,
+        "imp_under": 2,
+        "imp_vs": 2.5,
         "imp_n": 4
       },
       {
@@ -1506,70 +966,6 @@
         "imp_n": 4
       },
       {
-        "team": "California",
-        "g": 3,
-        "w": 3,
-        "l": 0,
-        "kp_w": 3,
-        "kp_l": 0,
-        "upsets": 0,
-        "upset_losses": 0,
-        "beat": 2,
-        "short": 1,
-        "margin_vs": 12.9,
-        "pts_over": 2,
-        "pts_under": 1,
-        "pts_vs": 4.8,
-        "pts_n": 3,
-        "tot_over": 1,
-        "tot_under": 2,
-        "ats_w": 2,
-        "ats_l": 1,
-        "last": "2026-11-23",
-        "games": [
-          {
-            "date": "2026-11-23",
-            "opp": "Alabama St.",
-            "at": "vs.",
-            "score": "96-54",
-            "won": true,
-            "proj": 15.2,
-            "margin": 42,
-            "line": -18.5
-          },
-          {
-            "date": "2026-11-19",
-            "opp": "East Texas A&M",
-            "at": "vs.",
-            "score": "86-54",
-            "won": true,
-            "proj": 12.2,
-            "margin": 32,
-            "line": -14.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "Utah Tech",
-            "at": "vs.",
-            "score": "79-73",
-            "won": true,
-            "proj": 14.0,
-            "margin": 6,
-            "line": -14.5
-          }
-        ],
-        "tot_vs": -3.2,
-        "tot_n": 3,
-        "tb_over": 1,
-        "tb_under": 2,
-        "tb_vs": -2.5,
-        "tb_n": 3,
-        "imp_over": 2,
-        "imp_under": 1,
-        "imp_vs": 4.2,
-        "imp_n": 3
-      },
-      {
         "team": "Cal St. Fullerton",
         "g": 3,
         "w": 2,
@@ -1706,90 +1102,6 @@
         "imp_under": 0,
         "imp_vs": 10.1,
         "imp_n": 4
-      },
-      {
-        "team": "Creighton",
-        "g": 5,
-        "w": 5,
-        "l": 0,
-        "kp_w": 2,
-        "kp_l": 3,
-        "upsets": 3,
-        "upset_losses": 0,
-        "beat": 5,
-        "short": 0,
-        "margin_vs": 11.7,
-        "pts_over": 5,
-        "pts_under": 0,
-        "pts_vs": 12.3,
-        "pts_n": 5,
-        "tot_over": 3,
-        "tot_under": 2,
-        "ats_w": 4,
-        "ats_l": 1,
-        "last": "2026-11-27",
-        "games": [
-          {
-            "date": "2026-11-27",
-            "opp": "Gonzaga",
-            "at": "@",
-            "score": "97-89",
-            "won": true,
-            "proj": -4.3,
-            "margin": 8,
-            "line": 6.5
-          },
-          {
-            "date": "2026-11-26",
-            "opp": "TCU",
-            "at": "vs.",
-            "score": "95-87",
-            "won": true,
-            "proj": 2.5,
-            "margin": 8,
-            "line": -1.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "Michigan",
-            "at": "@",
-            "score": "99-73",
-            "won": true,
-            "proj": -4.1,
-            "margin": 26,
-            "line": 5.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Bethune Cookman",
-            "at": "vs.",
-            "score": "88-65",
-            "won": true,
-            "proj": 17.8,
-            "margin": 23,
-            "line": -23.5
-          },
-          {
-            "date": "2026-11-15",
-            "opp": "Iowa",
-            "at": "@",
-            "score": "70-69",
-            "won": true,
-            "proj": -4.6,
-            "margin": 1,
-            "line": 4.5
-          }
-        ],
-        "tot_vs": 12.8,
-        "tot_n": 5,
-        "tb_over": 4,
-        "tb_under": 1,
-        "tb_vs": 11.7,
-        "tb_n": 5,
-        "imp_over": 3,
-        "imp_under": 1,
-        "imp_vs": 11.6,
-        "imp_n": 5
       },
       {
         "team": "West Virginia",
@@ -4052,6 +3364,90 @@
         "imp_n": 5
       },
       {
+        "team": "Duquesne",
+        "g": 5,
+        "w": 4,
+        "l": 1,
+        "kp_w": 3,
+        "kp_l": 2,
+        "upsets": 1,
+        "upset_losses": 0,
+        "beat": 4,
+        "short": 1,
+        "margin_vs": 7.5,
+        "pts_over": 3,
+        "pts_under": 2,
+        "pts_vs": 0.8,
+        "pts_n": 5,
+        "tot_over": 1,
+        "tot_under": 4,
+        "ats_w": 3,
+        "ats_l": 2,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "South Carolina St.",
+            "at": "vs.",
+            "score": "79-53",
+            "won": true,
+            "proj": 16.8,
+            "margin": 26,
+            "line": -17.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "High Point",
+            "at": "vs.",
+            "score": "70-75",
+            "won": false,
+            "proj": -10.7,
+            "margin": -5,
+            "line": 9.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "Wyoming",
+            "at": "@",
+            "score": "79-61",
+            "won": true,
+            "proj": -3.4,
+            "margin": 18,
+            "line": 4.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Howard",
+            "at": "vs.",
+            "score": "74-68",
+            "won": true,
+            "proj": 2.8,
+            "margin": 6,
+            "line": -6.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "Binghamton",
+            "at": "vs.",
+            "score": "71-58",
+            "won": true,
+            "proj": 14.9,
+            "margin": 13,
+            "line": -17.5
+          }
+        ],
+        "tot_vs": -5.9,
+        "tot_n": 5,
+        "tb_over": 2,
+        "tb_under": 3,
+        "tb_vs": -2.9,
+        "tb_n": 5,
+        "imp_over": 2,
+        "imp_under": 3,
+        "imp_vs": 1.6,
+        "imp_n": 5
+      },
+      {
         "team": "UC Santa Barbara",
         "g": 3,
         "w": 3,
@@ -4338,80 +3734,6 @@
         "imp_n": 5
       },
       {
-        "team": "Duquesne",
-        "g": 4,
-        "w": 3,
-        "l": 1,
-        "kp_w": 2,
-        "kp_l": 2,
-        "upsets": 1,
-        "upset_losses": 0,
-        "beat": 3,
-        "short": 1,
-        "margin_vs": 7.1,
-        "pts_over": 3,
-        "pts_under": 1,
-        "pts_vs": 1.4,
-        "pts_n": 4,
-        "tot_over": 1,
-        "tot_under": 3,
-        "ats_w": 2,
-        "ats_l": 2,
-        "last": "2026-11-24",
-        "games": [
-          {
-            "date": "2026-11-24",
-            "opp": "High Point",
-            "at": "vs.",
-            "score": "70-75",
-            "won": false,
-            "proj": -10.7,
-            "margin": -5,
-            "line": 9.5
-          },
-          {
-            "date": "2026-11-22",
-            "opp": "Wyoming",
-            "at": "@",
-            "score": "79-61",
-            "won": true,
-            "proj": -3.4,
-            "margin": 18,
-            "line": 4.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Howard",
-            "at": "vs.",
-            "score": "74-68",
-            "won": true,
-            "proj": 2.8,
-            "margin": 6,
-            "line": -6.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "Binghamton",
-            "at": "vs.",
-            "score": "71-58",
-            "won": true,
-            "proj": 14.9,
-            "margin": 13,
-            "line": -17.5
-          }
-        ],
-        "tot_vs": -4.2,
-        "tot_n": 4,
-        "tb_over": 2,
-        "tb_under": 2,
-        "tb_vs": -1.2,
-        "tb_n": 4,
-        "imp_over": 2,
-        "imp_under": 2,
-        "imp_vs": 2.1,
-        "imp_n": 4
-      },
-      {
         "team": "Boston University",
         "g": 4,
         "w": 3,
@@ -4538,70 +3860,6 @@
         "imp_under": 2,
         "imp_vs": -1.2,
         "imp_n": 2
-      },
-      {
-        "team": "Minnesota",
-        "g": 3,
-        "w": 3,
-        "l": 0,
-        "kp_w": 3,
-        "kp_l": 0,
-        "upsets": 0,
-        "upset_losses": 0,
-        "beat": 3,
-        "short": 0,
-        "margin_vs": 7.0,
-        "pts_over": 3,
-        "pts_under": 0,
-        "pts_vs": 10.6,
-        "pts_n": 3,
-        "tot_over": 3,
-        "tot_under": 0,
-        "ats_w": 3,
-        "ats_l": 0,
-        "last": "2026-11-22",
-        "games": [
-          {
-            "date": "2026-11-22",
-            "opp": "Utah",
-            "at": "vs.",
-            "score": "77-62",
-            "won": true,
-            "proj": 12.0,
-            "margin": 15,
-            "line": -9.5
-          },
-          {
-            "date": "2026-11-20",
-            "opp": "Oklahoma St.",
-            "at": "vs.",
-            "score": "85-70",
-            "won": true,
-            "proj": 1.6,
-            "margin": 15,
-            "line": -1.5
-          },
-          {
-            "date": "2026-11-16",
-            "opp": "Western Illinois",
-            "at": "vs.",
-            "score": "99-63",
-            "won": true,
-            "proj": 31.4,
-            "margin": 36,
-            "line": -34.5
-          }
-        ],
-        "tot_vs": 14.2,
-        "tot_n": 3,
-        "tb_over": 3,
-        "tb_under": 0,
-        "tb_vs": 13.2,
-        "tb_n": 3,
-        "imp_over": 3,
-        "imp_under": 0,
-        "imp_vs": 10.0,
-        "imp_n": 3
       },
       {
         "team": "George Washington",
@@ -6242,78 +5500,192 @@
         "imp_n": 4
       },
       {
-        "team": "Notre Dame",
-        "g": 4,
-        "w": 3,
+        "team": "Louisville",
+        "g": 6,
+        "w": 5,
         "l": 1,
         "kp_w": 2,
-        "kp_l": 2,
-        "upsets": 1,
-        "upset_losses": 0,
-        "beat": 3,
-        "short": 1,
-        "margin_vs": 5.5,
+        "kp_l": 4,
+        "upsets": 4,
+        "upset_losses": 1,
+        "beat": 4,
+        "short": 2,
+        "margin_vs": 5.4,
         "pts_over": 3,
-        "pts_under": 0,
-        "pts_vs": 11.8,
-        "pts_n": 4,
-        "tot_over": 3,
-        "tot_under": 1,
-        "ats_w": 3,
-        "ats_l": 1,
-        "last": "2026-11-24",
+        "pts_under": 3,
+        "pts_vs": 5.6,
+        "pts_n": 6,
+        "tot_over": 4,
+        "tot_under": 2,
+        "ats_w": 4,
+        "ats_l": 2,
+        "last": "2026-11-28",
         "games": [
           {
-            "date": "2026-11-24",
-            "opp": "Central Michigan",
+            "date": "2026-11-28",
+            "opp": "Creighton",
             "at": "vs.",
-            "score": "88-70",
+            "score": "96-69",
             "won": true,
-            "proj": 19.7,
-            "margin": 18,
-            "line": -20.5
+            "proj": -0.1,
+            "margin": 27,
+            "line": -5.5
           },
           {
-            "date": "2026-11-19",
-            "opp": "Auburn",
+            "date": "2026-11-27",
+            "opp": "Tennessee",
             "at": "vs.",
-            "score": "78-73",
+            "score": "84-64",
             "won": true,
-            "proj": -4.4,
-            "margin": 5,
-            "line": 3.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Rutgers",
-            "at": "vs.",
-            "score": "110-100",
-            "won": true,
-            "proj": 1.3,
-            "margin": 10,
+            "proj": -2.7,
+            "margin": 20,
             "line": -3.5
           },
           {
-            "date": "2026-11-17",
-            "opp": "Florida",
+            "date": "2026-11-26",
+            "opp": "St. John's",
+            "at": "vs.",
+            "score": "93-90",
+            "won": true,
+            "proj": -3.9,
+            "margin": 3,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Texas Tech",
+            "at": "vs.",
+            "score": "72-64",
+            "won": true,
+            "proj": -5.8,
+            "margin": 8,
+            "line": 2.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "Stetson",
+            "at": "vs.",
+            "score": "83-69",
+            "won": true,
+            "proj": 25.7,
+            "margin": 14,
+            "line": -36.5
+          },
+          {
+            "date": "2026-11-15",
+            "opp": "Memphis",
             "at": "@",
-            "score": "78-86",
+            "score": "78-98",
             "won": false,
-            "proj": -13.8,
-            "margin": -8,
-            "line": 15.5
+            "proj": 6.5,
+            "margin": -20,
+            "line": -9.5
           }
         ],
-        "tot_vs": 18.1,
-        "tot_n": 4,
+        "tot_vs": 5.9,
+        "tot_n": 6,
         "tb_over": 3,
+        "tb_under": 3,
+        "tb_vs": 3.2,
+        "tb_n": 6,
+        "imp_over": 3,
+        "imp_under": 3,
+        "imp_vs": 1.7,
+        "imp_n": 6
+      },
+      {
+        "team": "Creighton",
+        "g": 6,
+        "w": 5,
+        "l": 1,
+        "kp_w": 3,
+        "kp_l": 3,
+        "upsets": 3,
+        "upset_losses": 1,
+        "beat": 5,
+        "short": 1,
+        "margin_vs": 5.3,
+        "pts_over": 5,
+        "pts_under": 1,
+        "pts_vs": 8.7,
+        "pts_n": 6,
+        "tot_over": 4,
+        "tot_under": 2,
+        "ats_w": 4,
+        "ats_l": 2,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Louisville",
+            "at": "@",
+            "score": "69-96",
+            "won": false,
+            "proj": 0.1,
+            "margin": -27,
+            "line": 5.5
+          },
+          {
+            "date": "2026-11-27",
+            "opp": "Gonzaga",
+            "at": "@",
+            "score": "97-89",
+            "won": true,
+            "proj": -4.3,
+            "margin": 8,
+            "line": 6.5
+          },
+          {
+            "date": "2026-11-26",
+            "opp": "TCU",
+            "at": "vs.",
+            "score": "95-87",
+            "won": true,
+            "proj": 2.5,
+            "margin": 8,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Michigan",
+            "at": "@",
+            "score": "99-73",
+            "won": true,
+            "proj": -4.1,
+            "margin": 26,
+            "line": 5.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Bethune Cookman",
+            "at": "vs.",
+            "score": "88-65",
+            "won": true,
+            "proj": 17.8,
+            "margin": 23,
+            "line": -23.5
+          },
+          {
+            "date": "2026-11-15",
+            "opp": "Iowa",
+            "at": "@",
+            "score": "70-69",
+            "won": true,
+            "proj": -4.6,
+            "margin": 1,
+            "line": 4.5
+          }
+        ],
+        "tot_vs": 12.1,
+        "tot_n": 6,
+        "tb_over": 5,
         "tb_under": 1,
-        "tb_vs": 20.0,
-        "tb_n": 4,
-        "imp_over": 4,
-        "imp_under": 0,
-        "imp_vs": 12.5,
-        "imp_n": 4
+        "tb_vs": 10.8,
+        "tb_n": 6,
+        "imp_over": 3,
+        "imp_under": 2,
+        "imp_vs": 8.4,
+        "imp_n": 6
       },
       {
         "team": "St. John's",
@@ -6387,80 +5759,6 @@
         "imp_over": 3,
         "imp_under": 1,
         "imp_vs": 8.0,
-        "imp_n": 4
-      },
-      {
-        "team": "Loyola Marymount",
-        "g": 4,
-        "w": 3,
-        "l": 1,
-        "kp_w": 3,
-        "kp_l": 1,
-        "upsets": 1,
-        "upset_losses": 1,
-        "beat": 3,
-        "short": 1,
-        "margin_vs": 5.3,
-        "pts_over": 3,
-        "pts_under": 1,
-        "pts_vs": 2.1,
-        "pts_n": 4,
-        "tot_over": 1,
-        "tot_under": 3,
-        "ats_w": 3,
-        "ats_l": 1,
-        "last": "2026-11-25",
-        "games": [
-          {
-            "date": "2026-11-25",
-            "opp": "Eastern Washington",
-            "at": "vs.",
-            "score": "81-72",
-            "won": true,
-            "proj": 3.9,
-            "margin": 9,
-            "line": -7.5
-          },
-          {
-            "date": "2026-11-22",
-            "opp": "UC Irvine",
-            "at": "vs.",
-            "score": "72-68",
-            "won": true,
-            "proj": -4.4,
-            "margin": 4,
-            "line": 1.5
-          },
-          {
-            "date": "2026-11-21",
-            "opp": "Cal Baptist",
-            "at": "vs.",
-            "score": "73-80",
-            "won": false,
-            "proj": 11.3,
-            "margin": -7,
-            "line": -13.5
-          },
-          {
-            "date": "2026-11-15",
-            "opp": "Chicago St.",
-            "at": "vs.",
-            "score": "86-49",
-            "won": true,
-            "proj": 10.9,
-            "margin": 37,
-            "line": -18.5
-          }
-        ],
-        "tot_vs": -1.0,
-        "tot_n": 4,
-        "tb_over": 3,
-        "tb_under": 1,
-        "tb_vs": 4.2,
-        "tb_n": 4,
-        "imp_over": 3,
-        "imp_under": 1,
-        "imp_vs": 2.8,
         "imp_n": 4
       },
       {
@@ -8280,6 +7578,90 @@
         "imp_n": 3
       },
       {
+        "team": "Loyola Marymount",
+        "g": 5,
+        "w": 3,
+        "l": 2,
+        "kp_w": 3,
+        "kp_l": 2,
+        "upsets": 1,
+        "upset_losses": 1,
+        "beat": 3,
+        "short": 2,
+        "margin_vs": 3.5,
+        "pts_over": 3,
+        "pts_under": 2,
+        "pts_vs": 1.6,
+        "pts_n": 5,
+        "tot_over": 2,
+        "tot_under": 3,
+        "ats_w": 3,
+        "ats_l": 2,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "UC San Diego",
+            "at": "@",
+            "score": "77-84",
+            "won": false,
+            "proj": -3.3,
+            "margin": -7,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Eastern Washington",
+            "at": "vs.",
+            "score": "81-72",
+            "won": true,
+            "proj": 3.9,
+            "margin": 9,
+            "line": -7.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "UC Irvine",
+            "at": "vs.",
+            "score": "72-68",
+            "won": true,
+            "proj": -4.4,
+            "margin": 4,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-21",
+            "opp": "Cal Baptist",
+            "at": "vs.",
+            "score": "73-80",
+            "won": false,
+            "proj": 11.3,
+            "margin": -7,
+            "line": -13.5
+          },
+          {
+            "date": "2026-11-15",
+            "opp": "Chicago St.",
+            "at": "vs.",
+            "score": "86-49",
+            "won": true,
+            "proj": 10.9,
+            "margin": 37,
+            "line": -18.5
+          }
+        ],
+        "tot_vs": -0.2,
+        "tot_n": 5,
+        "tb_over": 4,
+        "tb_under": 1,
+        "tb_vs": 4.9,
+        "tb_n": 5,
+        "imp_over": 4,
+        "imp_under": 1,
+        "imp_vs": 2.4,
+        "imp_n": 5
+      },
+      {
         "team": "Charleston Southern",
         "g": 6,
         "w": 2,
@@ -9264,6 +8646,90 @@
         "imp_under": 2,
         "imp_vs": -2.1,
         "imp_n": 4
+      },
+      {
+        "team": "Notre Dame",
+        "g": 5,
+        "w": 4,
+        "l": 1,
+        "kp_w": 3,
+        "kp_l": 2,
+        "upsets": 1,
+        "upset_losses": 0,
+        "beat": 3,
+        "short": 2,
+        "margin_vs": 2.7,
+        "pts_over": 3,
+        "pts_under": 1,
+        "pts_vs": 5.2,
+        "pts_n": 5,
+        "tot_over": 3,
+        "tot_under": 2,
+        "ats_w": 3,
+        "ats_l": 2,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Stonehill",
+            "at": "vs.",
+            "score": "70-51",
+            "won": true,
+            "proj": 27.9,
+            "margin": 19,
+            "line": -29.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Central Michigan",
+            "at": "vs.",
+            "score": "88-70",
+            "won": true,
+            "proj": 19.7,
+            "margin": 18,
+            "line": -20.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "Auburn",
+            "at": "vs.",
+            "score": "78-73",
+            "won": true,
+            "proj": -4.4,
+            "margin": 5,
+            "line": 3.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Rutgers",
+            "at": "vs.",
+            "score": "110-100",
+            "won": true,
+            "proj": 1.3,
+            "margin": 10,
+            "line": -3.5
+          },
+          {
+            "date": "2026-11-17",
+            "opp": "Florida",
+            "at": "@",
+            "score": "78-86",
+            "won": false,
+            "proj": -13.8,
+            "margin": -8,
+            "line": 15.5
+          }
+        ],
+        "tot_vs": 7.7,
+        "tot_n": 5,
+        "tb_over": 3,
+        "tb_under": 2,
+        "tb_vs": 10.5,
+        "tb_n": 5,
+        "imp_over": 4,
+        "imp_under": 1,
+        "imp_vs": 6.2,
+        "imp_n": 5
       },
       {
         "team": "Illinois St.",
@@ -11743,90 +11209,6 @@
         "imp_over": 0,
         "imp_under": 4,
         "imp_vs": -9.3,
-        "imp_n": 5
-      },
-      {
-        "team": "Louisville",
-        "g": 5,
-        "w": 4,
-        "l": 1,
-        "kp_w": 2,
-        "kp_l": 3,
-        "upsets": 3,
-        "upset_losses": 1,
-        "beat": 3,
-        "short": 2,
-        "margin_vs": 1.0,
-        "pts_over": 2,
-        "pts_under": 3,
-        "pts_vs": 3.2,
-        "pts_n": 5,
-        "tot_over": 3,
-        "tot_under": 2,
-        "ats_w": 3,
-        "ats_l": 2,
-        "last": "2026-11-27",
-        "games": [
-          {
-            "date": "2026-11-27",
-            "opp": "Tennessee",
-            "at": "vs.",
-            "score": "84-64",
-            "won": true,
-            "proj": -2.7,
-            "margin": 20,
-            "line": -3.5
-          },
-          {
-            "date": "2026-11-26",
-            "opp": "St. John's",
-            "at": "vs.",
-            "score": "93-90",
-            "won": true,
-            "proj": -3.9,
-            "margin": 3,
-            "line": 1.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "Texas Tech",
-            "at": "vs.",
-            "score": "72-64",
-            "won": true,
-            "proj": -5.8,
-            "margin": 8,
-            "line": 2.5
-          },
-          {
-            "date": "2026-11-19",
-            "opp": "Stetson",
-            "at": "vs.",
-            "score": "83-69",
-            "won": true,
-            "proj": 25.7,
-            "margin": 14,
-            "line": -36.5
-          },
-          {
-            "date": "2026-11-15",
-            "opp": "Memphis",
-            "at": "@",
-            "score": "78-98",
-            "won": false,
-            "proj": 6.5,
-            "margin": -20,
-            "line": -9.5
-          }
-        ],
-        "tot_vs": 5.3,
-        "tot_n": 5,
-        "tb_over": 2,
-        "tb_under": 3,
-        "tb_vs": 2.5,
-        "tb_n": 5,
-        "imp_over": 2,
-        "imp_under": 3,
-        "imp_vs": -0.8,
         "imp_n": 5
       },
       {
@@ -14319,6 +13701,144 @@
         "imp_over": 2,
         "imp_under": 1,
         "imp_vs": 5.6,
+        "imp_n": 3
+      },
+      {
+        "team": "Minnesota",
+        "g": 4,
+        "w": 3,
+        "l": 1,
+        "kp_w": 4,
+        "kp_l": 0,
+        "upsets": 0,
+        "upset_losses": 1,
+        "beat": 3,
+        "short": 1,
+        "margin_vs": -0.1,
+        "pts_over": 3,
+        "pts_under": 1,
+        "pts_vs": 2.7,
+        "pts_n": 4,
+        "tot_over": 3,
+        "tot_under": 1,
+        "ats_w": 3,
+        "ats_l": 1,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "California",
+            "at": "vs.",
+            "score": "54-66",
+            "won": false,
+            "proj": 9.5,
+            "margin": -12,
+            "line": -6.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "Utah",
+            "at": "vs.",
+            "score": "77-62",
+            "won": true,
+            "proj": 12.0,
+            "margin": 15,
+            "line": -9.5
+          },
+          {
+            "date": "2026-11-20",
+            "opp": "Oklahoma St.",
+            "at": "vs.",
+            "score": "85-70",
+            "won": true,
+            "proj": 1.6,
+            "margin": 15,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-16",
+            "opp": "Western Illinois",
+            "at": "vs.",
+            "score": "99-63",
+            "won": true,
+            "proj": 31.4,
+            "margin": 36,
+            "line": -34.5
+          }
+        ],
+        "tot_vs": 5.5,
+        "tot_n": 4,
+        "tb_over": 3,
+        "tb_under": 1,
+        "tb_vs": 4.0,
+        "tb_n": 4,
+        "imp_over": 3,
+        "imp_under": 1,
+        "imp_vs": 2.2,
+        "imp_n": 4
+      },
+      {
+        "team": "Bethune Cookman",
+        "g": 3,
+        "w": 0,
+        "l": 3,
+        "kp_w": 0,
+        "kp_l": 3,
+        "upsets": 0,
+        "upset_losses": 0,
+        "beat": 2,
+        "short": 1,
+        "margin_vs": -0.1,
+        "pts_over": 2,
+        "pts_under": 1,
+        "pts_vs": 2.7,
+        "pts_n": 3,
+        "tot_over": 2,
+        "tot_under": 1,
+        "ats_w": 3,
+        "ats_l": 0,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "San Francisco",
+            "at": "@",
+            "score": "74-75",
+            "won": false,
+            "proj": -4.3,
+            "margin": -1,
+            "line": 9.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Richmond",
+            "at": "@",
+            "score": "79-86",
+            "won": false,
+            "proj": -8.5,
+            "margin": -7,
+            "line": 11.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Creighton",
+            "at": "@",
+            "score": "65-88",
+            "won": false,
+            "proj": -17.8,
+            "margin": -23,
+            "line": 23.5
+          }
+        ],
+        "tot_vs": 5.6,
+        "tot_n": 3,
+        "tb_over": 3,
+        "tb_under": 0,
+        "tb_vs": 6.5,
+        "tb_n": 3,
+        "imp_over": 3,
+        "imp_under": 0,
+        "imp_vs": 5.5,
         "imp_n": 3
       },
       {
@@ -17780,60 +17300,6 @@
         "imp_n": 4
       },
       {
-        "team": "Bethune Cookman",
-        "g": 2,
-        "w": 0,
-        "l": 2,
-        "kp_w": 0,
-        "kp_l": 2,
-        "upsets": 0,
-        "upset_losses": 0,
-        "beat": 1,
-        "short": 1,
-        "margin_vs": -1.8,
-        "pts_over": 1,
-        "pts_under": 1,
-        "pts_vs": 2.6,
-        "pts_n": 2,
-        "tot_over": 1,
-        "tot_under": 1,
-        "ats_w": 2,
-        "ats_l": 0,
-        "last": "2026-11-25",
-        "games": [
-          {
-            "date": "2026-11-25",
-            "opp": "Richmond",
-            "at": "@",
-            "score": "79-86",
-            "won": false,
-            "proj": -8.5,
-            "margin": -7,
-            "line": 11.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Creighton",
-            "at": "@",
-            "score": "65-88",
-            "won": false,
-            "proj": -17.8,
-            "margin": -23,
-            "line": 23.5
-          }
-        ],
-        "tot_vs": 7.1,
-        "tot_n": 2,
-        "tb_over": 2,
-        "tb_under": 0,
-        "tb_vs": 9.0,
-        "tb_n": 2,
-        "imp_over": 2,
-        "imp_under": 0,
-        "imp_vs": 5.8,
-        "imp_n": 2
-      },
-      {
         "team": "Grambling St.",
         "g": 3,
         "w": 1,
@@ -18246,6 +17712,80 @@
         "imp_under": 2,
         "imp_vs": -7.0,
         "imp_n": 3
+      },
+      {
+        "team": "Stonehill",
+        "g": 4,
+        "w": 1,
+        "l": 3,
+        "kp_w": 1,
+        "kp_l": 3,
+        "upsets": 1,
+        "upset_losses": 1,
+        "beat": 2,
+        "short": 2,
+        "margin_vs": -2.2,
+        "pts_over": 2,
+        "pts_under": 2,
+        "pts_vs": -0.9,
+        "pts_n": 4,
+        "tot_over": 2,
+        "tot_under": 2,
+        "ats_w": 2,
+        "ats_l": 2,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Notre Dame",
+            "at": "@",
+            "score": "51-70",
+            "won": false,
+            "proj": -27.9,
+            "margin": -19,
+            "line": 29.5
+          },
+          {
+            "date": "2026-11-21",
+            "opp": "Northeastern",
+            "at": "vs.",
+            "score": "95-82",
+            "won": true,
+            "proj": -8.9,
+            "margin": 13,
+            "line": 8.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "New Hampshire",
+            "at": "vs.",
+            "score": "70-90",
+            "won": false,
+            "proj": 0.7,
+            "margin": -20,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "Texas Tech",
+            "at": "@",
+            "score": "37-88",
+            "won": false,
+            "proj": -32.3,
+            "margin": -51,
+            "line": 40.5
+          }
+        ],
+        "tot_vs": 0.3,
+        "tot_n": 4,
+        "tb_over": 2,
+        "tb_under": 2,
+        "tb_vs": 2.5,
+        "tb_n": 4,
+        "imp_over": 2,
+        "imp_under": 2,
+        "imp_vs": 1.6,
+        "imp_n": 4
       },
       {
         "team": "Clemson",
@@ -19772,6 +19312,90 @@
         "imp_n": 4
       },
       {
+        "team": "San Francisco",
+        "g": 5,
+        "w": 2,
+        "l": 3,
+        "kp_w": 3,
+        "kp_l": 2,
+        "upsets": 0,
+        "upset_losses": 1,
+        "beat": 1,
+        "short": 4,
+        "margin_vs": -3.5,
+        "pts_over": 2,
+        "pts_under": 3,
+        "pts_vs": -0.7,
+        "pts_n": 5,
+        "tot_over": 3,
+        "tot_under": 2,
+        "ats_w": 1,
+        "ats_l": 4,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Bethune Cookman",
+            "at": "vs.",
+            "score": "75-74",
+            "won": true,
+            "proj": 4.3,
+            "margin": 1,
+            "line": -9.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Oregon St.",
+            "at": "vs.",
+            "score": "73-87",
+            "won": false,
+            "proj": -9.6,
+            "margin": -14,
+            "line": 8.5
+          },
+          {
+            "date": "2026-11-23",
+            "opp": "Nevada",
+            "at": "vs.",
+            "score": "62-71",
+            "won": false,
+            "proj": -8.6,
+            "margin": -9,
+            "line": 7.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Louisiana",
+            "at": "vs.",
+            "score": "77-56",
+            "won": true,
+            "proj": 6.1,
+            "margin": 21,
+            "line": -10.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "Portland St.",
+            "at": "vs.",
+            "score": "68-84",
+            "won": false,
+            "proj": 8.1,
+            "margin": -16,
+            "line": -10.5
+          }
+        ],
+        "tot_vs": 2.1,
+        "tot_n": 5,
+        "tb_over": 3,
+        "tb_under": 2,
+        "tb_vs": 2.3,
+        "tb_n": 5,
+        "imp_over": 2,
+        "imp_under": 3,
+        "imp_vs": -2.0,
+        "imp_n": 5
+      },
+      {
         "team": "Oklahoma St.",
         "g": 4,
         "w": 2,
@@ -19982,80 +19606,6 @@
         "imp_under": 3,
         "imp_vs": -9.0,
         "imp_n": 3
-      },
-      {
-        "team": "San Francisco",
-        "g": 4,
-        "w": 1,
-        "l": 3,
-        "kp_w": 2,
-        "kp_l": 2,
-        "upsets": 0,
-        "upset_losses": 1,
-        "beat": 1,
-        "short": 3,
-        "margin_vs": -3.5,
-        "pts_over": 2,
-        "pts_under": 2,
-        "pts_vs": -0.8,
-        "pts_n": 4,
-        "tot_over": 2,
-        "tot_under": 2,
-        "ats_w": 1,
-        "ats_l": 3,
-        "last": "2026-11-24",
-        "games": [
-          {
-            "date": "2026-11-24",
-            "opp": "Oregon St.",
-            "at": "vs.",
-            "score": "73-87",
-            "won": false,
-            "proj": -9.6,
-            "margin": -14,
-            "line": 8.5
-          },
-          {
-            "date": "2026-11-23",
-            "opp": "Nevada",
-            "at": "vs.",
-            "score": "62-71",
-            "won": false,
-            "proj": -8.6,
-            "margin": -9,
-            "line": 7.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Louisiana",
-            "at": "vs.",
-            "score": "77-56",
-            "won": true,
-            "proj": 6.1,
-            "margin": 21,
-            "line": -10.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "Portland St.",
-            "at": "vs.",
-            "score": "68-84",
-            "won": false,
-            "proj": 8.1,
-            "margin": -16,
-            "line": -10.5
-          }
-        ],
-        "tot_vs": 2.0,
-        "tot_n": 4,
-        "tb_over": 2,
-        "tb_under": 2,
-        "tb_vs": 2.5,
-        "tb_n": 4,
-        "imp_over": 2,
-        "imp_under": 2,
-        "imp_vs": -1.6,
-        "imp_n": 4
       },
       {
         "team": "Indiana St.",
@@ -22776,70 +22326,6 @@
         "imp_n": 4
       },
       {
-        "team": "South Carolina St.",
-        "g": 3,
-        "w": 0,
-        "l": 3,
-        "kp_w": 0,
-        "kp_l": 3,
-        "upsets": 0,
-        "upset_losses": 0,
-        "beat": 0,
-        "short": 3,
-        "margin_vs": -5.7,
-        "pts_over": 0,
-        "pts_under": 3,
-        "pts_vs": -8.7,
-        "pts_n": 3,
-        "tot_over": 0,
-        "tot_under": 3,
-        "ats_w": 1,
-        "ats_l": 2,
-        "last": "2026-11-23",
-        "games": [
-          {
-            "date": "2026-11-23",
-            "opp": "North Carolina A&T",
-            "at": "vs.",
-            "score": "60-62",
-            "won": false,
-            "proj": -1.7,
-            "margin": -2,
-            "line": 2.5
-          },
-          {
-            "date": "2026-11-20",
-            "opp": "The Citadel",
-            "at": "@",
-            "score": "63-79",
-            "won": false,
-            "proj": -4.6,
-            "margin": -16,
-            "line": 2.5
-          },
-          {
-            "date": "2026-11-15",
-            "opp": "Charleston",
-            "at": "@",
-            "score": "66-90",
-            "won": false,
-            "proj": -18.5,
-            "margin": -24,
-            "line": 18.5
-          }
-        ],
-        "tot_vs": -11.7,
-        "tot_n": 3,
-        "tb_over": 0,
-        "tb_under": 3,
-        "tb_vs": -11.2,
-        "tb_n": 3,
-        "imp_over": 0,
-        "imp_under": 3,
-        "imp_vs": -8.7,
-        "imp_n": 3
-      },
-      {
         "team": "Canisius",
         "g": 4,
         "w": 2,
@@ -22912,70 +22398,6 @@
         "imp_under": 3,
         "imp_vs": -5.0,
         "imp_n": 4
-      },
-      {
-        "team": "Stonehill",
-        "g": 3,
-        "w": 1,
-        "l": 2,
-        "kp_w": 1,
-        "kp_l": 2,
-        "upsets": 1,
-        "upset_losses": 1,
-        "beat": 1,
-        "short": 2,
-        "margin_vs": -5.8,
-        "pts_over": 2,
-        "pts_under": 1,
-        "pts_vs": 3.0,
-        "pts_n": 3,
-        "tot_over": 2,
-        "tot_under": 1,
-        "ats_w": 1,
-        "ats_l": 2,
-        "last": "2026-11-21",
-        "games": [
-          {
-            "date": "2026-11-21",
-            "opp": "Northeastern",
-            "at": "vs.",
-            "score": "95-82",
-            "won": true,
-            "proj": -8.9,
-            "margin": 13,
-            "line": 8.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "New Hampshire",
-            "at": "vs.",
-            "score": "70-90",
-            "won": false,
-            "proj": 0.7,
-            "margin": -20,
-            "line": 1.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "Texas Tech",
-            "at": "@",
-            "score": "37-88",
-            "won": false,
-            "proj": -32.3,
-            "margin": -51,
-            "line": 40.5
-          }
-        ],
-        "tot_vs": 11.7,
-        "tot_n": 3,
-        "tb_over": 2,
-        "tb_under": 1,
-        "tb_vs": 12.5,
-        "tb_n": 3,
-        "imp_over": 2,
-        "imp_under": 1,
-        "imp_vs": 5.0,
-        "imp_n": 3
       },
       {
         "team": "Xavier",
@@ -23844,6 +23266,80 @@
         "imp_under": 2,
         "imp_vs": -1.7,
         "imp_n": 3
+      },
+      {
+        "team": "South Carolina St.",
+        "g": 4,
+        "w": 0,
+        "l": 4,
+        "kp_w": 0,
+        "kp_l": 4,
+        "upsets": 0,
+        "upset_losses": 0,
+        "beat": 0,
+        "short": 4,
+        "margin_vs": -6.6,
+        "pts_over": 0,
+        "pts_under": 4,
+        "pts_vs": -9.3,
+        "pts_n": 4,
+        "tot_over": 0,
+        "tot_under": 4,
+        "ats_w": 1,
+        "ats_l": 3,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Duquesne",
+            "at": "@",
+            "score": "53-79",
+            "won": false,
+            "proj": -16.8,
+            "margin": -26,
+            "line": 17.5
+          },
+          {
+            "date": "2026-11-23",
+            "opp": "North Carolina A&T",
+            "at": "vs.",
+            "score": "60-62",
+            "won": false,
+            "proj": -1.7,
+            "margin": -2,
+            "line": 2.5
+          },
+          {
+            "date": "2026-11-20",
+            "opp": "The Citadel",
+            "at": "@",
+            "score": "63-79",
+            "won": false,
+            "proj": -4.6,
+            "margin": -16,
+            "line": 2.5
+          },
+          {
+            "date": "2026-11-15",
+            "opp": "Charleston",
+            "at": "@",
+            "score": "66-90",
+            "won": false,
+            "proj": -18.5,
+            "margin": -24,
+            "line": 18.5
+          }
+        ],
+        "tot_vs": -12.0,
+        "tot_n": 4,
+        "tb_over": 0,
+        "tb_under": 4,
+        "tb_vs": -10.8,
+        "tb_n": 4,
+        "imp_over": 0,
+        "imp_under": 4,
+        "imp_vs": -8.8,
+        "imp_n": 4
       },
       {
         "team": "Detroit Mercy",
@@ -27494,6 +26990,80 @@
         "imp_n": 6
       },
       {
+        "team": "UC San Diego",
+        "g": 4,
+        "w": 2,
+        "l": 2,
+        "kp_w": 3,
+        "kp_l": 1,
+        "upsets": 0,
+        "upset_losses": 1,
+        "beat": 1,
+        "short": 3,
+        "margin_vs": -16.7,
+        "pts_over": 3,
+        "pts_under": 1,
+        "pts_vs": 3.1,
+        "pts_n": 4,
+        "tot_over": 4,
+        "tot_under": 0,
+        "ats_w": 1,
+        "ats_l": 3,
+        "last": "2026-11-28",
+        "games": [
+          {
+            "date": "2026-11-28",
+            "opp": "Loyola Marymount",
+            "at": "vs.",
+            "score": "84-77",
+            "won": true,
+            "proj": 3.3,
+            "margin": 7,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "Seattle",
+            "at": "vs.",
+            "score": "64-90",
+            "won": false,
+            "proj": 1.7,
+            "margin": -26,
+            "line": -0.5
+          },
+          {
+            "date": "2026-11-16",
+            "opp": "Texas Southern",
+            "at": "vs.",
+            "score": "97-92",
+            "won": true,
+            "proj": 19.2,
+            "margin": 5,
+            "line": -19.5
+          },
+          {
+            "date": "2026-11-13",
+            "opp": "Utah St.",
+            "at": "@",
+            "score": "82-120",
+            "won": false,
+            "proj": -9.4,
+            "margin": -38,
+            "line": 12.5
+          }
+        ],
+        "tot_vs": 22.8,
+        "tot_n": 4,
+        "tb_over": 4,
+        "tb_under": 0,
+        "tb_vs": 22.2,
+        "tb_n": 4,
+        "imp_over": 3,
+        "imp_under": 1,
+        "imp_vs": 3.5,
+        "imp_n": 4
+      },
+      {
         "team": "West Georgia",
         "g": 2,
         "w": 0,
@@ -27620,70 +27190,6 @@
         "imp_under": 3,
         "imp_vs": -7.0,
         "imp_n": 4
-      },
-      {
-        "team": "UC San Diego",
-        "g": 3,
-        "w": 1,
-        "l": 2,
-        "kp_w": 2,
-        "kp_l": 1,
-        "upsets": 0,
-        "upset_losses": 1,
-        "beat": 0,
-        "short": 3,
-        "margin_vs": -23.5,
-        "pts_over": 2,
-        "pts_under": 1,
-        "pts_vs": 3.0,
-        "pts_n": 3,
-        "tot_over": 3,
-        "tot_under": 0,
-        "ats_w": 0,
-        "ats_l": 3,
-        "last": "2026-11-22",
-        "games": [
-          {
-            "date": "2026-11-22",
-            "opp": "Seattle",
-            "at": "vs.",
-            "score": "64-90",
-            "won": false,
-            "proj": 1.7,
-            "margin": -26,
-            "line": -0.5
-          },
-          {
-            "date": "2026-11-16",
-            "opp": "Texas Southern",
-            "at": "vs.",
-            "score": "97-92",
-            "won": true,
-            "proj": 19.2,
-            "margin": 5,
-            "line": -19.5
-          },
-          {
-            "date": "2026-11-13",
-            "opp": "Utah St.",
-            "at": "@",
-            "score": "82-120",
-            "won": false,
-            "proj": -9.4,
-            "margin": -38,
-            "line": 12.5
-          }
-        ],
-        "tot_vs": 29.4,
-        "tot_n": 3,
-        "tb_over": 3,
-        "tb_under": 0,
-        "tb_vs": 27.2,
-        "tb_n": 3,
-        "imp_over": 2,
-        "imp_under": 1,
-        "imp_vs": 2.5,
-        "imp_n": 3
       }
     ],
     "categories": [
@@ -27692,14 +27198,14 @@
         "label": "Gap under 2 pts",
         "kind": "spread",
         "all": {
-          "w": 202,
-          "l": 167,
-          "pct": 0.547
+          "w": 204,
+          "l": 168,
+          "pct": 0.548
         },
         "recent": {
-          "w": 31,
-          "l": 24,
-          "pct": 0.564
+          "w": 33,
+          "l": 25,
+          "pct": 0.569
         },
         "status": "green"
       },
@@ -27709,29 +27215,29 @@
         "kind": "spread",
         "all": {
           "w": 126,
-          "l": 136,
-          "pct": 0.481
+          "l": 137,
+          "pct": 0.479
         },
         "recent": {
           "w": 18,
-          "l": 16,
-          "pct": 0.529
+          "l": 17,
+          "pct": 0.514
         },
-        "status": "yellow"
+        "status": "red"
       },
       {
         "key": "comp_pick",
         "label": "Competitive picks",
         "kind": "spread",
         "all": {
-          "w": 44,
-          "l": 46,
-          "pct": 0.489
+          "w": 45,
+          "l": 48,
+          "pct": 0.484
         },
         "recent": {
-          "w": 6,
-          "l": 4,
-          "pct": 0.6
+          "w": 7,
+          "l": 6,
+          "pct": 0.538
         },
         "status": "yellow"
       },
@@ -27756,14 +27262,14 @@
         "label": "Road team",
         "kind": "spread",
         "all": {
-          "w": 246,
-          "l": 197,
+          "w": 248,
+          "l": 199,
           "pct": 0.555
         },
         "recent": {
-          "w": 30,
-          "l": 22,
-          "pct": 0.577
+          "w": 32,
+          "l": 24,
+          "pct": 0.571
         },
         "status": "green"
       },
@@ -27772,14 +27278,14 @@
         "label": "Home team",
         "kind": "spread",
         "all": {
-          "w": 126,
-          "l": 137,
+          "w": 127,
+          "l": 138,
           "pct": 0.479
         },
         "recent": {
-          "w": 21,
-          "l": 22,
-          "pct": 0.488
+          "w": 22,
+          "l": 23,
+          "pct": 0.489
         },
         "status": "red"
       },
@@ -27788,14 +27294,14 @@
         "label": "Underdog",
         "kind": "spread",
         "all": {
-          "w": 275,
-          "l": 219,
-          "pct": 0.557
+          "w": 277,
+          "l": 221,
+          "pct": 0.556
         },
         "recent": {
-          "w": 37,
-          "l": 24,
-          "pct": 0.607
+          "w": 39,
+          "l": 26,
+          "pct": 0.6
         },
         "status": "green"
       },
@@ -27804,14 +27310,14 @@
         "label": "Favorite",
         "kind": "spread",
         "all": {
-          "w": 97,
-          "l": 115,
+          "w": 98,
+          "l": 116,
           "pct": 0.458
         },
         "recent": {
-          "w": 14,
-          "l": 20,
-          "pct": 0.412
+          "w": 15,
+          "l": 21,
+          "pct": 0.417
         },
         "status": "red"
       },
@@ -27821,13 +27327,13 @@
         "kind": "spread",
         "all": {
           "w": 78,
-          "l": 59,
-          "pct": 0.569
+          "l": 60,
+          "pct": 0.565
         },
         "recent": {
           "w": 10,
-          "l": 8,
-          "pct": 0.556
+          "l": 9,
+          "pct": 0.526
         },
         "status": "green"
       },
@@ -27837,13 +27343,13 @@
         "kind": "spread",
         "all": {
           "w": 71,
-          "l": 46,
-          "pct": 0.607
+          "l": 47,
+          "pct": 0.602
         },
         "recent": {
           "w": 19,
-          "l": 8,
-          "pct": 0.704
+          "l": 9,
+          "pct": 0.679
         },
         "status": "green"
       },
@@ -27852,14 +27358,14 @@
         "label": "Short favorite (<10)",
         "kind": "spread",
         "all": {
-          "w": 82,
-          "l": 102,
+          "w": 83,
+          "l": 103,
           "pct": 0.446
         },
         "recent": {
-          "w": 12,
-          "l": 15,
-          "pct": 0.444
+          "w": 13,
+          "l": 16,
+          "pct": 0.448
         },
         "status": "red"
       },
@@ -27868,14 +27374,14 @@
         "label": "Under lean",
         "kind": "total",
         "all": {
-          "w": 170,
-          "l": 158,
-          "pct": 0.518
+          "w": 171,
+          "l": 160,
+          "pct": 0.517
         },
         "recent": {
-          "w": 21,
-          "l": 20,
-          "pct": 0.512
+          "w": 22,
+          "l": 22,
+          "pct": 0.5
         },
         "status": "red"
       },
@@ -27884,14 +27390,14 @@
         "label": "Over lean",
         "kind": "total",
         "all": {
-          "w": 200,
-          "l": 179,
-          "pct": 0.528
+          "w": 201,
+          "l": 181,
+          "pct": 0.526
         },
         "recent": {
-          "w": 26,
-          "l": 28,
-          "pct": 0.481
+          "w": 27,
+          "l": 30,
+          "pct": 0.474
         },
         "status": "yellow"
       },
@@ -27900,14 +27406,14 @@
         "label": "Total gap under 4",
         "kind": "total",
         "all": {
-          "w": 282,
-          "l": 268,
-          "pct": 0.513
+          "w": 283,
+          "l": 271,
+          "pct": 0.511
         },
         "recent": {
-          "w": 34,
-          "l": 40,
-          "pct": 0.459
+          "w": 35,
+          "l": 43,
+          "pct": 0.449
         },
         "status": "red"
       },
@@ -27916,14 +27422,14 @@
         "label": "Total gap 4+",
         "kind": "total",
         "all": {
-          "w": 88,
-          "l": 69,
-          "pct": 0.561
+          "w": 89,
+          "l": 70,
+          "pct": 0.56
         },
         "recent": {
-          "w": 13,
-          "l": 8,
-          "pct": 0.619
+          "w": 14,
+          "l": 9,
+          "pct": 0.609
         },
         "status": "green"
       },
@@ -27933,34 +27439,34 @@
         "kind": "ml",
         "all": {
           "w": 92,
-          "l": 124,
-          "pct": 0.426
+          "l": 127,
+          "pct": 0.42
         },
         "recent": {
           "w": 11,
-          "l": 19,
-          "pct": 0.367
+          "l": 22,
+          "pct": 0.333
         },
         "status": "red",
-        "units_all": -2.29,
-        "units_recent": -0.88
+        "units_all": -5.29,
+        "units_recent": -3.88
       }
     ],
     "team_situations": {
       "back_green": {
         "w": 27,
-        "l": 22,
-        "pct": 0.551
+        "l": 24,
+        "pct": 0.529
       },
       "back_red": {
-        "w": 24,
+        "w": 25,
         "l": 19,
-        "pct": 0.558
+        "pct": 0.568
       },
       "fade_green": {
         "w": 32,
-        "l": 25,
-        "pct": 0.561
+        "l": 27,
+        "pct": 0.542
       },
       "fade_red": {
         "w": 25,
@@ -27969,6 +27475,110 @@
       }
     },
     "recent": [
+      {
+        "date": "2026-11-28",
+        "tip": "10:30 PM",
+        "away": "Creighton",
+        "home": "Louisville",
+        "away_score": 69,
+        "home_score": 96,
+        "book_spread": -5.5,
+        "proj_spread": 0.1,
+        "pick": "Creighton",
+        "ats": "L",
+        "proj_err": 27.1,
+        "book_err": 21.5,
+        "gap": 5.6,
+        "big": false,
+        "book_total": 158.5,
+        "ou_pick": "Under",
+        "tot_res": "L",
+        "tot_actual": 165,
+        "ml_won": false,
+        "ml_price": 195
+      },
+      {
+        "date": "2026-11-28",
+        "tip": "10:00 PM",
+        "away": "Loyola Marymount",
+        "home": "UC San Diego",
+        "away_score": 77,
+        "home_score": 84,
+        "book_spread": -1.5,
+        "proj_spread": -3.3,
+        "pick": "UC San Diego",
+        "ats": "W",
+        "proj_err": 3.7,
+        "book_err": 5.5,
+        "gap": 1.8,
+        "big": false,
+        "book_total": 153.5,
+        "ou_pick": "Over",
+        "tot_res": "W",
+        "tot_actual": 161
+      },
+      {
+        "date": "2026-11-28",
+        "tip": "8:00 PM",
+        "away": "California",
+        "home": "Minnesota",
+        "away_score": 66,
+        "home_score": 54,
+        "book_spread": -6.5,
+        "proj_spread": -9.5,
+        "pick": "Minnesota",
+        "ats": "L",
+        "proj_err": 21.5,
+        "book_err": 18.5,
+        "gap": 3.0,
+        "big": false,
+        "book_total": 143.5,
+        "ou_pick": "Under",
+        "tot_res": "W",
+        "tot_actual": 120,
+        "ml_won": false,
+        "ml_price": -275
+      },
+      {
+        "date": "2026-11-28",
+        "tip": "8:00 PM",
+        "away": "Stonehill",
+        "home": "Notre Dame",
+        "away_score": 51,
+        "home_score": 70,
+        "book_spread": -29.5,
+        "proj_spread": -27.9,
+        "pick": "Stonehill",
+        "ats": "W",
+        "proj_err": 8.899999999999999,
+        "book_err": 10.5,
+        "gap": 1.6,
+        "big": true,
+        "book_total": 148.5,
+        "ou_pick": "Over",
+        "tot_res": "L",
+        "tot_actual": 121
+      },
+      {
+        "date": "2026-11-28",
+        "tip": "7:30 PM",
+        "away": "South Carolina St.",
+        "home": "Duquesne",
+        "away_score": 53,
+        "home_score": 79,
+        "book_spread": -17.5,
+        "proj_spread": -16.8,
+        "pick": "South Carolina St.",
+        "ats": "L",
+        "proj_err": 9.2,
+        "book_err": 8.5,
+        "gap": 0.7,
+        "big": false,
+        "book_total": 141.5,
+        "ou_pick": "Over",
+        "tot_res": "L",
+        "tot_actual": 132
+      },
       {
         "date": "2026-11-28",
         "tip": "7:00 PM",
@@ -28030,6 +27640,28 @@
         "ou_pick": "Over",
         "tot_res": "W",
         "tot_actual": 165
+      },
+      {
+        "date": "2026-11-28",
+        "tip": "7:00 PM",
+        "away": "Bethune Cookman",
+        "home": "San Francisco",
+        "away_score": 74,
+        "home_score": 75,
+        "book_spread": -9.5,
+        "proj_spread": -4.3,
+        "pick": "Bethune Cookman",
+        "ats": "W",
+        "proj_err": 3.3,
+        "book_err": 8.5,
+        "gap": 5.2,
+        "big": false,
+        "book_total": 147.5,
+        "ou_pick": "Under",
+        "tot_res": "L",
+        "tot_actual": 149,
+        "ml_won": false,
+        "ml_price": 390
       },
       {
         "date": "2026-11-28",
@@ -29076,128 +28708,6 @@
         "ou_pick": "Over",
         "tot_res": "L",
         "tot_actual": 131
-      },
-      {
-        "date": "2026-11-28",
-        "tip": "12:00 PM",
-        "away": "St. Thomas",
-        "home": "Princeton",
-        "away_score": 77,
-        "home_score": 76,
-        "book_spread": 2.5,
-        "proj_spread": 1.7,
-        "pick": "Princeton",
-        "ats": "W",
-        "proj_err": 0.7,
-        "book_err": 1.5,
-        "gap": 0.8,
-        "big": false,
-        "book_total": 143.5,
-        "ou_pick": "Over",
-        "tot_res": "W",
-        "tot_actual": 153
-      },
-      {
-        "date": "2026-11-28",
-        "tip": "12:00 PM",
-        "away": "Elon",
-        "home": "N.C. State",
-        "away_score": 72,
-        "home_score": 96,
-        "book_spread": -20.5,
-        "proj_spread": -16.8,
-        "pick": "Elon",
-        "ats": "L",
-        "proj_err": 7.199999999999999,
-        "book_err": 3.5,
-        "gap": 3.7,
-        "big": true,
-        "book_total": 149.5,
-        "ou_pick": "Over",
-        "tot_res": "W",
-        "tot_actual": 168
-      },
-      {
-        "date": "2026-11-28",
-        "tip": "12:00 PM",
-        "away": "Siena",
-        "home": "Seton Hall",
-        "away_score": 89,
-        "home_score": 92,
-        "book_spread": -15.5,
-        "proj_spread": -18.0,
-        "pick": "Seton Hall",
-        "ats": "L",
-        "proj_err": 15.0,
-        "book_err": 12.5,
-        "gap": 2.5,
-        "big": false,
-        "book_total": 157.5,
-        "ou_pick": "Under",
-        "tot_res": "L",
-        "tot_actual": 181
-      },
-      {
-        "date": "2026-11-27",
-        "tip": "11:30 PM",
-        "away": "San Diego St.",
-        "home": "Texas Tech",
-        "away_score": 78,
-        "home_score": 75,
-        "book_spread": -8.5,
-        "proj_spread": -7.1,
-        "pick": "San Diego St.",
-        "ats": "W",
-        "proj_err": 10.1,
-        "book_err": 11.5,
-        "gap": 1.4,
-        "big": false,
-        "book_total": 141.5,
-        "ou_pick": "Over",
-        "tot_res": "W",
-        "tot_actual": 153
-      },
-      {
-        "date": "2026-11-27",
-        "tip": "11:00 PM",
-        "away": "Creighton",
-        "home": "Gonzaga",
-        "away_score": 97,
-        "home_score": 89,
-        "book_spread": -6.5,
-        "proj_spread": -4.3,
-        "pick": "Creighton",
-        "ats": "W",
-        "proj_err": 12.3,
-        "book_err": 14.5,
-        "gap": 2.2,
-        "big": false,
-        "book_total": 160.5,
-        "ou_pick": "Under",
-        "tot_res": "L",
-        "tot_actual": 186,
-        "ml_won": true,
-        "ml_price": 210
-      },
-      {
-        "date": "2026-11-27",
-        "tip": "10:30 PM",
-        "away": "Jacksonville St.",
-        "home": "Nebraska Omaha",
-        "away_score": 69,
-        "home_score": 78,
-        "book_spread": 4.5,
-        "proj_spread": 7.3,
-        "pick": "Jacksonville St.",
-        "ats": "L",
-        "proj_err": 16.3,
-        "book_err": 13.5,
-        "gap": 2.8,
-        "big": false,
-        "book_total": 138.5,
-        "ou_pick": "Over",
-        "tot_res": "W",
-        "tot_actual": 147
       }
     ]
   },

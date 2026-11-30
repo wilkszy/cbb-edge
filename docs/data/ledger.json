@@ -4712,6 +4712,7 @@
  "2969a91168251baffa46c87c548deab4": {
   "away": "California",
   "away_conf": "ACC",
+  "away_score": 66,
   "best_line": {
    "book": "DK",
    "point": -6.5,
@@ -4721,9 +4722,11 @@
   "book_total": 143.5,
   "date": "2026-11-28",
   "diff": 3.0,
+  "final": true,
   "green_plays": null,
   "home": "Minnesota",
   "home_conf": "B10",
+  "home_score": 54,
   "imp_away": 68.5,
   "imp_home": 75.0,
   "kp_home_wp": 0.769,
@@ -13832,6 +13835,7 @@
  "72a6c6f2d7b437d489d489b8850db58a": {
   "away": "Bethune Cookman",
   "away_conf": "SWAC",
+  "away_score": 74,
   "best_line": {
    "book": "DK",
    "point": 9.5,
@@ -13841,9 +13845,11 @@
   "book_total": 147.5,
   "date": "2026-11-28",
   "diff": -5.2,
+  "final": true,
   "green_plays": null,
   "home": "San Francisco",
   "home_conf": "WCC",
+  "home_score": 75,
   "imp_away": 69.0,
   "imp_home": 78.5,
   "kp_home_wp": 0.631,
@@ -16613,6 +16619,7 @@
  "8774d47b06a3896ee110309106803f1a": {
   "away": "Loyola Marymount",
   "away_conf": "WCC",
+  "away_score": 77,
   "best_line": {
    "book": "ESPN",
    "point": -1.5,
@@ -16622,9 +16629,11 @@
   "book_total": 153.5,
   "date": "2026-11-28",
   "diff": 1.8,
+  "final": true,
   "green_plays": null,
   "home": "UC San Diego",
   "home_conf": "BW",
+  "home_score": 84,
   "imp_away": 76.0,
   "imp_home": 77.5,
   "kp_home_wp": 0.599,
@@ -16782,6 +16791,7 @@
  "89d7f45fe31e4356f1089f7590e2f644": {
   "away": "South Carolina St.",
   "away_conf": "MEAC",
+  "away_score": 53,
   "best_line": {
    "book": "DK",
    "point": 17.5,
@@ -16791,9 +16801,11 @@
   "book_total": 141.5,
   "date": "2026-11-28",
   "diff": -0.7,
+  "final": true,
   "green_plays": null,
   "home": "Duquesne",
   "home_conf": "A10",
+  "home_score": 79,
   "imp_away": 62.0,
   "imp_home": 79.5,
   "kp_home_wp": 0.902,
@@ -23390,6 +23402,7 @@
  "c12532f69cb63c9a2e000c7d4d4575b6": {
   "away": "Creighton",
   "away_conf": "BE",
+  "away_score": 69,
   "best_line": {
    "book": "DK",
    "point": 6.5,
@@ -23399,9 +23412,11 @@
   "book_total": 158.5,
   "date": "2026-11-28",
   "diff": -5.6,
+  "final": true,
   "green_plays": null,
   "home": "Louisville",
   "home_conf": "ACC",
+  "home_score": 96,
   "imp_away": 76.5,
   "imp_home": 82.0,
   "kp_home_wp": 0.498,
@@ -29213,6 +29228,7 @@
  "ec961e773c72348f784ad65dd8fd83a3": {
   "away": "Stonehill",
   "away_conf": "NEC",
+  "away_score": 51,
   "best_line": {
    "book": "FD",
    "point": 30.5,
@@ -29222,9 +29238,11 @@
   "book_total": 148.5,
   "date": "2026-11-28",
   "diff": -1.6,
+  "final": true,
   "green_plays": null,
   "home": "Notre Dame",
   "home_conf": "ACC",
+  "home_score": 70,
   "imp_away": 59.5,
   "imp_home": 89.0,
   "kp_home_wp": 0.984,
