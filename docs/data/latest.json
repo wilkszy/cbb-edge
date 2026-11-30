@@ -89,10 +89,12 @@
       "conf_prob": 0.659,
       "conf_greens": [
         "road",
-        "dog"
+        "dog",
+        "mid_vs_power"
       ],
       "conf_reds": [],
-      "confidence": "High"
+      "confidence": "High",
+      "opened_spread": -44.5
     },
     {
       "id": "2b9cd2893cf06949a060f703e3140449",
@@ -175,10 +177,12 @@
       "conf_prob": 0.6,
       "conf_greens": [
         "road",
-        "dog"
+        "dog",
+        "mid_vs_power"
       ],
       "conf_reds": [],
-      "confidence": "High"
+      "confidence": "High",
+      "opened_spread": -22.5
     },
     {
       "id": "df75043872cd9d20f56e20cacfd59e74",
@@ -263,7 +267,8 @@
         "dog"
       ],
       "conf_reds": [],
-      "confidence": "High"
+      "confidence": "High",
+      "opened_spread": -25.0
     },
     {
       "id": "788e2ba6b5ef53f7a297b920428aaca6",
@@ -350,7 +355,8 @@
         "home",
         "fav"
       ],
-      "confidence": "No chance"
+      "confidence": "No chance",
+      "opened_spread": -20.5
     },
     {
       "id": "fe77401df2610da2136c5e1a837dc2ab",
@@ -436,9 +442,11 @@
       ],
       "conf_reds": [
         "mid_gap",
-        "fav"
+        "fav",
+        "short_fav"
       ],
-      "confidence": "No chance"
+      "confidence": "No chance",
+      "opened_spread": 4.5
     },
     {
       "id": "256b28f7784c208baa4c72a2106bd28b",
@@ -509,7 +517,8 @@
         "mid_spread"
       ],
       "conf_reds": [],
-      "confidence": "Medium"
+      "confidence": "Medium",
+      "opened_spread": -10.5
     },
     {
       "id": "d8b63220581133b0c2e5100de69a08dd",
@@ -578,9 +587,11 @@
       ],
       "conf_reds": [
         "home",
-        "fav"
+        "fav",
+        "short_fav"
       ],
-      "confidence": "No chance"
+      "confidence": "No chance",
+      "opened_spread": -7.5
     },
     {
       "id": "9aba0e174f8844bf2de031a45bf452cf",
@@ -651,7 +662,8 @@
         "mid_spread"
       ],
       "conf_reds": [],
-      "confidence": "Medium"
+      "confidence": "Medium",
+      "opened_spread": -13.5
     },
     {
       "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
@@ -721,7 +733,8 @@
         "dog"
       ],
       "conf_reds": [],
-      "confidence": "Medium"
+      "confidence": "Medium",
+      "opened_spread": -3.5
     },
     {
       "id": "449e6258a29d67b2e63f36cf07a15cd9",
@@ -790,9 +803,11 @@
       ],
       "conf_reds": [
         "home",
-        "fav"
+        "fav",
+        "short_fav"
       ],
-      "confidence": "No chance"
+      "confidence": "No chance",
+      "opened_spread": -7.5
     }
   ],
   "top5": [
@@ -28138,6 +28153,22 @@
         "status": "green"
       },
       {
+        "key": "mid_vs_power",
+        "label": "Mid-major dog vs power",
+        "kind": "spread",
+        "all": {
+          "w": 85,
+          "l": 63,
+          "pct": 0.574
+        },
+        "recent": {
+          "w": 8,
+          "l": 4,
+          "pct": 0.667
+        },
+        "status": "green"
+      },
+      {
         "key": "neutral_dog",
         "label": "Neutral-site underdog",
         "kind": "spread",
@@ -28281,19 +28312,31 @@
         "pct": 0.646
       },
       "Medium": {
-        "w": 79,
-        "l": 68,
-        "pct": 0.537
+        "w": 81,
+        "l": 70,
+        "pct": 0.536
       },
       "Low": {
-        "w": 32,
-        "l": 28,
-        "pct": 0.533
+        "w": 30,
+        "l": 26,
+        "pct": 0.536
       },
       "No chance": {
         "w": 142,
         "l": 146,
         "pct": 0.493
+      }
+    },
+    "line_moves": {
+      "toward": {
+        "w": 14,
+        "l": 9,
+        "pct": 0.609
+      },
+      "against": {
+        "w": 12,
+        "l": 19,
+        "pct": 0.387
       }
     },
     "confidence_live": {

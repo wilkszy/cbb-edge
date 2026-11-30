@@ -308,6 +308,7 @@ def team_trends(graded: list) -> list:
 
 
 BE = 0.524
+POWER = {"ACC", "B10", "B12", "SEC", "BE"}
 CATS = [
     # key, label, bet kind, membership on a graded row
     ("small_gap", "Gap under 2 pts", "spread", lambda r: r["gap"] < 2),
@@ -319,6 +320,10 @@ CATS = [
     ("dog", "Underdog", "spread", lambda r: (r["pick"] == r["home"]) == (r["book_spread"] > 0)),
     ("fav", "Favorite", "spread", lambda r: (r["pick"] == r["home"]) != (r["book_spread"] > 0)),
     ("mid_spread", "Spread 10 to 20", "spread", lambda r: 10 <= abs(r["book_spread"]) <= 20),
+    ("mid_vs_power", "Mid-major dog vs power", "spread",
+     lambda r: (r["pick"] == r["home"]) == (r["book_spread"] > 0)
+     and (r["home_conf"] if r["pick"] == r["home"] else r["away_conf"]) not in POWER
+     and (r["away_conf"] if r["pick"] == r["home"] else r["home_conf"]) in POWER),
     ("neutral_dog", "Neutral-site underdog", "spread",
      lambda r: bool(r.get("neutral")) and (r["pick"] == r["home"]) == (r["book_spread"] > 0)),
     ("short_fav", "Short favorite (<10)", "spread",
@@ -446,6 +451,23 @@ def confidence_replay(graded: list, min_prior: int = 150) -> dict:
     return out
 
 
+def line_move(r):
+    """Points the line moved toward (+) or away from (−) the value side between open and lock."""
+    if r.get("opened_spread") is None:
+        return None
+    d = r["book_spread"] - r["opened_spread"]
+    return -d if r["pick"] == r["home"] else d
+
+
+def line_move_record(graded: list) -> dict:
+    out = {}
+    for k, f in (("toward", lambda m: m >= 1), ("against", lambda m: m <= -1)):
+        xs = [r for r in graded if line_move(r) is not None and f(line_move(r))]
+        w = sum(r["ats"] == "W" for r in xs); l = sum(r["ats"] == "L" for r in xs)
+        out[k] = {"w": w, "l": l, "pct": round(w / (w + l), 3) if w + l else None}
+    return out
+
+
 def confidence_live(graded: list) -> dict:
     """Record of the tier actually shown at lock time (from Nov 30 on)."""
     out = {t: {"w": 0, "l": 0} for t in TIERS}
@@ -480,6 +502,7 @@ def summarize(ledger: dict) -> dict:
         "categories": category_trends(graded),
         "team_situations": team_situations(graded),
         "confidence_replay": confidence_replay(graded),
+        "line_moves": line_move_record(graded),
         "confidence_live": confidence_live(graded),
         "recent": [{k: r.get(k) for k in ("date", "tip", "away", "home", "away_score", "home_score",
                                            "book_spread", "proj_spread", "pick", "ats", "proj_err",

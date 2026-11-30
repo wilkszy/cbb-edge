@@ -366,6 +366,7 @@ function card(g, i, mode){
     <div class="line">${detail}</div>
     <div class="line">Best line: ${bestLine(g)}</div>
     ${redFlag(g.pick, g.pick === g.home ? g.away : g.home)}
+    ${lineMoveNote(g)}
     ${droppedNote(g, mode === "ml" ? "Moneyline" : "Spread")}
     ${catChips(g, mode === "ml" ? "ml" : "spread")}
     ${kpLine(g, mode === "ml" ? "ml" : "spread")}
@@ -603,6 +604,8 @@ function memberCats(g, kind){
   if (Math.abs(g.book_spread) >= 10 && Math.abs(g.book_spread) <= 20) out.push("mid_spread");
   if (ph !== (g.book_spread > 0) && Math.abs(g.book_spread) < 10) out.push("short_fav");
   if (g.neutral && ph === (g.book_spread > 0)) out.push("neutral_dog");
+  const POWER = ["ACC","B10","B12","SEC","BE"], mine = ph ? g.home_conf : g.away_conf, theirs = ph ? g.away_conf : g.home_conf;
+  if (ph === (g.book_spread > 0) && !POWER.includes(mine) && POWER.includes(theirs)) out.push("mid_vs_power");
   return out;
 }
 const catText = c => c.kind === "ml"
@@ -658,13 +661,23 @@ function renderHighConf(){
     (hs.length ? `<div class="cards">${hs.map((g, i) => card(g, i, "spread")).join("")}</div>` : '<div class="empty">No High-confidence spreads today.</div>');
 }
 
+
+function lineMoveNote(g){
+  if (g.opened_spread == null) return "";
+  const d = g.book_spread - g.opened_spread, m = g.pick === g.home ? -d : d;
+  const LM = (DATA.track && DATA.track.line_moves) || {}; const rec = k => LM[k] && LM[k].w + LM[k].l ? ` (${LM[k].w}-${LM[k].l} so far)` : "";
+  if (m <= -1) return `<div class="line" style="color:#ff8a8f">📉 Line moved against this pick: ${fmt(g.opened_spread)} → ${fmt(g.book_spread)} (home)${rec("against")}</div>`;
+  if (m >= 1) return `<div class="line" style="color:#6fe3a5">📈 Line moved toward this pick: ${fmt(g.opened_spread)} → ${fmt(g.book_spread)} (home)${rec("toward")}</div>`;
+  return "";
+}
+
 function renderTop5(){
   const T = DATA.top5 || [];
   const priceTxt = p => p == null ? "assume -110" : (p > 0 ? "+" : "") + p;
   document.getElementById("top5Cards").innerHTML = T.length ? T.map((c, i) => `<div class="card">
     <div class="rank">#${i + 1} · ${esc(c.tip)} · <span class="tag" style="margin-left:0">${esc(c.type)}</span></div>
     <div class="big">${(c.prob * 100).toFixed(0)}%<small>to hit · break-even ${(c.be * 100).toFixed(0)}%</small></div>
-    ${(g => g && g.pick === c.side ? `<div>${confBadge(g)}</div>` : "")(games.find(x => x.id === c.game))}
+    ${(g => g && g.pick === c.side ? `<div>${confBadge(g)}</div>${lineMoveNote(g)}` : "")(games.find(x => x.id === c.game))}
     <div class="side">${esc(c.side)}${c.line != null ? (c.type === "Spread" ? " " + fmt(c.line) : " " + c.line) : ""} <span style="font-weight:500;color:var(--ink2)">(${priceTxt(c.price)}${c.book && c.book !== "median" && c.book !== "implied" ? " " + esc(c.book) : ""})</span></div>
     <div class="line">${esc(c.why)}</div>
     ${(g => {

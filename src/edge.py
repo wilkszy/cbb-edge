@@ -367,6 +367,7 @@ def top_plays(games, trend=None):
 
 # ------------------------------------------------------------ Green cards ---
 CAT_STATUS: dict = {}
+POWER = {"ACC", "B10", "B12", "SEC", "BE"}
 
 
 def member_cats(g, kind):
@@ -386,6 +387,10 @@ def member_cats(g, kind):
     out.append("home" if ph else "road")
     out.append("dog" if ph == (g["book_spread"] > 0) else "fav")
     if 10 <= abs(g["book_spread"]) <= 20: out.append("mid_spread")
+    if ph != (g["book_spread"] > 0) and abs(g["book_spread"]) < 10: out.append("short_fav")
+    if g.get("neutral") and ph == (g["book_spread"] > 0): out.append("neutral_dog")
+    mine, theirs = (g["home_conf"], g["away_conf"]) if ph else (g["away_conf"], g["home_conf"])
+    if ph == (g["book_spread"] > 0) and mine not in POWER and theirs in POWER: out.append("mid_vs_power")
     return out
 
 
@@ -629,6 +634,10 @@ def main():
     from track import update_track
     freeze_picks(payload)
     payload["track"] = update_track(payload["games"], now, DOCS / "data" / "ledger.json")
+    _led = json.loads((DOCS / "data" / "ledger.json").read_text())
+    for g in payload["games"]:
+        if g["id"] in _led:
+            g["opened_spread"] = _led[g["id"]].get("opened_spread")
     payload["team_info"] = {n: {"rank": v["rank"], "luck": v.get("luck"), "record": v.get("record"),
                                 "conf": v.get("conf"), "adj_em": v.get("adj_em")} for n, v in kp.items()}
     (DOCS / "data" / f"{payload['slate_date']}.json").write_text(json.dumps(payload, indent=2))
