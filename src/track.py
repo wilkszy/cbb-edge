@@ -20,7 +20,8 @@ LOCK_FIELDS = ["home", "away", "home_conf", "away_conf", "tip", "tip_iso", "neut
                "book_spread", "proj_spread", "diff", "pick", "kp_home_wp", "mkt_home_wp",
                "ml_home", "ml_away", "ml_edge", "best_line",
                "book_total", "proj_total", "tot_diff", "ou_pick", "model_home_wp", "ml_min_edge",
-               "proj_home_pts", "proj_away_pts", "imp_home", "imp_away", "top_play", "top_plays", "top5_dropped", "green_plays"]
+               "proj_home_pts", "proj_away_pts", "imp_home", "imp_away", "top_play", "top_plays", "top5_dropped", "green_plays",
+               "confidence", "conf_prob"]
 BUCKETS = [("Under 2", 0, 2), ("2 to 3", 2, 3), ("3 to 5", 3, 5), ("5+", 5, 999)]
 
 
@@ -401,6 +402,62 @@ def team_situations(graded: list) -> dict:
     return out
 
 
+import math as _m
+
+
+def pick_prob(r):
+    """Shrunk model cover probability for the value side, from the median book spread."""
+    ph = r["pick"] == r["home"]; m = -r["proj_spread"]
+    e = (m + r["book_spread"]) if ph else (-m - r["book_spread"])
+    return 0.5 + 0.5 * (0.5 * (1 + _m.erf(e / (12.0 * _m.sqrt(2)))) - 0.5)
+
+
+def confidence_tier(p, greens, reds):
+    """Confidence meter (rule chosen Nov 30 by no-hindsight backtest).
+    High: prob 56%+ and no red category. Medium: 56%+ with a red category, or 2+ green categories.
+    No chance: any red category and prob under 56%. Low: everything else."""
+    if reds >= 1 and p < 0.56:
+        return "No chance"
+    if p >= 0.56 and reds == 0:
+        return "High"
+    if p >= 0.56 or greens >= 2:
+        return "Medium"
+    return "Low"
+
+
+SPREAD_CATS = [(k, f) for k, _, kind, f in CATS if kind == "spread"]
+TIERS = ("High", "Medium", "Low", "No chance")
+
+
+def confidence_replay(graded: list, min_prior: int = 150) -> dict:
+    """Score every graded game with category cards built only from earlier days."""
+    out = {t: {"w": 0, "l": 0} for t in TIERS}
+    for d in sorted({r["date"] for r in graded}):
+        prior = [r for r in graded if r["date"] < d]
+        if len(prior) < min_prior:
+            continue
+        st = {c["key"]: c["status"] for c in category_trends(prior)}
+        for r in (r for r in graded if r["date"] == d):
+            ks = [k for k, f in SPREAD_CATS if f(r)]
+            t = confidence_tier(pick_prob(r), sum(st.get(k) == "green" for k in ks), sum(st.get(k) == "red" for k in ks))
+            out[t]["w"] += r["ats"] == "W"; out[t]["l"] += r["ats"] == "L"
+    for v in out.values():
+        v["pct"] = round(v["w"] / (v["w"] + v["l"]), 3) if v["w"] + v["l"] else None
+    return out
+
+
+def confidence_live(graded: list) -> dict:
+    """Record of the tier actually shown at lock time (from Nov 30 on)."""
+    out = {t: {"w": 0, "l": 0} for t in TIERS}
+    for r in graded:
+        t = r.get("confidence")
+        if t in out:
+            out[t]["w"] += r["ats"] == "W"; out[t]["l"] += r["ats"] == "L"
+    for v in out.values():
+        v["pct"] = round(v["w"] / (v["w"] + v["l"]), 3) if v["w"] + v["l"] else None
+    return out
+
+
 def summarize(ledger: dict) -> dict:
     graded = []
     for gid, e in ledger.items():
@@ -422,6 +479,8 @@ def summarize(ledger: dict) -> dict:
         "teams": team_trends(graded),
         "categories": category_trends(graded),
         "team_situations": team_situations(graded),
+        "confidence_replay": confidence_replay(graded),
+        "confidence_live": confidence_live(graded),
         "recent": [{k: r.get(k) for k in ("date", "tip", "away", "home", "away_score", "home_score",
                                            "book_spread", "proj_spread", "pick", "ats", "proj_err",
                                            "book_err", "gap", "big", "book_total", "ou_pick")}

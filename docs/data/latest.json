@@ -85,7 +85,14 @@
           "neutral": false,
           "same_game": false
         }
-      ]
+      ],
+      "conf_prob": 0.659,
+      "conf_greens": [
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "High"
     },
     {
       "id": "2b9cd2893cf06949a060f703e3140449",
@@ -164,7 +171,14 @@
           "neutral": false,
           "same_game": false
         }
-      ]
+      ],
+      "conf_prob": 0.6,
+      "conf_greens": [
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "High"
     },
     {
       "id": "df75043872cd9d20f56e20cacfd59e74",
@@ -242,7 +256,14 @@
           "neutral": false,
           "same_game": false
         }
-      ]
+      ],
+      "conf_prob": 0.591,
+      "conf_greens": [
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "High"
     },
     {
       "id": "788e2ba6b5ef53f7a297b920428aaca6",
@@ -321,7 +342,15 @@
           "neutral": false,
           "same_game": false
         }
-      ]
+      ],
+      "conf_prob": 0.549,
+      "conf_greens": [],
+      "conf_reds": [
+        "mid_gap",
+        "home",
+        "fav"
+      ],
+      "confidence": "No chance"
     },
     {
       "id": "fe77401df2610da2136c5e1a837dc2ab",
@@ -400,7 +429,16 @@
           "neutral": false,
           "same_game": false
         }
-      ]
+      ],
+      "conf_prob": 0.538,
+      "conf_greens": [
+        "road"
+      ],
+      "conf_reds": [
+        "mid_gap",
+        "fav"
+      ],
+      "confidence": "No chance"
     },
     {
       "id": "256b28f7784c208baa4c72a2106bd28b",
@@ -462,7 +500,16 @@
       },
       "ml_home": -600,
       "ml_away": 410,
-      "ml_edge": 0.034
+      "ml_edge": 0.034,
+      "conf_prob": 0.531,
+      "conf_greens": [
+        "small_gap",
+        "road",
+        "dog",
+        "mid_spread"
+      ],
+      "conf_reds": [],
+      "confidence": "Medium"
     },
     {
       "id": "d8b63220581133b0c2e5100de69a08dd",
@@ -524,7 +571,16 @@
       },
       "ml_home": -355,
       "ml_away": 280,
-      "ml_edge": -0.002
+      "ml_edge": -0.002,
+      "conf_prob": 0.515,
+      "conf_greens": [
+        "small_gap"
+      ],
+      "conf_reds": [
+        "home",
+        "fav"
+      ],
+      "confidence": "No chance"
     },
     {
       "id": "9aba0e174f8844bf2de031a45bf452cf",
@@ -586,7 +642,16 @@
       },
       "ml_home": -1100,
       "ml_away": 700,
-      "ml_edge": 0.02
+      "ml_edge": 0.02,
+      "conf_prob": 0.508,
+      "conf_greens": [
+        "small_gap",
+        "road",
+        "dog",
+        "mid_spread"
+      ],
+      "conf_reds": [],
+      "confidence": "Medium"
     },
     {
       "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
@@ -648,7 +713,15 @@
       },
       "ml_home": -162,
       "ml_away": 136,
-      "ml_edge": -0.001
+      "ml_edge": -0.001,
+      "conf_prob": 0.505,
+      "conf_greens": [
+        "small_gap",
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "Medium"
     },
     {
       "id": "449e6258a29d67b2e63f36cf07a15cd9",
@@ -710,7 +783,16 @@
       },
       "ml_home": -350,
       "ml_away": 275,
-      "ml_edge": -0.008
+      "ml_edge": -0.008,
+      "conf_prob": 0.505,
+      "conf_greens": [
+        "small_gap"
+      ],
+      "conf_reds": [
+        "home",
+        "fav"
+      ],
+      "confidence": "No chance"
     }
   ],
   "top5": [
@@ -28190,6 +28272,50 @@
         "w": 25,
         "l": 17,
         "pct": 0.595
+      }
+    },
+    "confidence_replay": {
+      "High": {
+        "w": 31,
+        "l": 17,
+        "pct": 0.646
+      },
+      "Medium": {
+        "w": 79,
+        "l": 68,
+        "pct": 0.537
+      },
+      "Low": {
+        "w": 32,
+        "l": 28,
+        "pct": 0.533
+      },
+      "No chance": {
+        "w": 142,
+        "l": 146,
+        "pct": 0.493
+      }
+    },
+    "confidence_live": {
+      "High": {
+        "w": 0,
+        "l": 0,
+        "pct": null
+      },
+      "Medium": {
+        "w": 0,
+        "l": 0,
+        "pct": null
+      },
+      "Low": {
+        "w": 0,
+        "l": 0,
+        "pct": null
+      },
+      "No chance": {
+        "w": 0,
+        "l": 0,
+        "pct": null
       }
     },
     "recent": [

@@ -70,6 +70,7 @@
   .note{color:var(--muted);font-size:12px;margin-top:22px;max-width:900px}
   .neutral{border-color:#3b3b55;color:#b8b8ff}
   .card-y{border-color:#6b5a1f;color:#f0d36b}
+  .conf{font-weight:700}.conf-High{border-color:#1f5c3a;color:#6fe3a5;background:#10241a}.conf-Medium{border-color:#24476b;color:#8cc4ff}.conf-Low{border-color:var(--line);color:var(--ink2)}.conf-No{border-color:#6b2427;color:#ff8a8f}
   .kp-soft{border-color:var(--line);color:var(--muted)}
   .trend-up{border-color:#1f5c3a;color:#6fe3a5}.trend-down{border-color:#6b2427;color:#ff8a8f}
   .luck{border-color:#5e2f4e;color:#f0a0d0}.unluck{border-color:#2c4a5e;color:#8cc4e8}
@@ -95,6 +96,7 @@
   </div>
 
   <section class="view on" id="v-value">
+    <div id="highConf"></div>
     <div id="catStrip"></div>
     <h2>Top 5 plays: most likely to hit</h2>
     <p class="hint">The five spread or moneyline bets with the highest win probability today, at most 2 per game (game and team totals stay on the Over/Under tab). Probabilities come from the KenPom projection, pulled halfway toward the market's 50/50 (moneylines use the 50/50 model/market blend). A play only qualifies if its probability beats the break-even rate for its price; moneylines shorter than −300 are skipped. Team-trend notes on each card show whether the play backs or fades a hot or cold team, with how those spots have done so far.</p>
@@ -130,6 +132,7 @@
         <th data-k="pick">Value side</th>
         <th class="hide-sm" data-k="best">Best line</th>
         <th class="num hide-sm" data-k="ml_edge">ML edge</th>
+        <th data-k="conf_prob">Confidence</th>
       </tr></thead>
       <tbody id="rows"></tbody>
     </table>
@@ -200,6 +203,9 @@
     <div class="tiles" id="trackTiles"></div>
     <h2>Category cards</h2>
     <div style="overflow-x:auto"><table id="catTbl"></table></div>
+    <h2>Confidence meter</h2>
+    <p class="hint">Against-the-spread record of the value side by confidence tier. "Replay" scores every past game using only category cards that existed before that day. "Live" is the tier the dashboard showed at lock time, from Nov 30 on. Break-even is 52.4%.</p>
+    <div style="overflow-x:auto"><table id="confTbl"></table></div>
     <h2>Team-trend situations</h2>
     <p class="hint">Value-side record when it backs or bets against a team with a 🟢 or 🔴 card. Replayed using only the cards that existed before each game, so no hindsight.</p>
     <div style="overflow-x:auto"><table id="sitTbl"></table></div>
@@ -355,6 +361,7 @@ function card(g, i, mode){
   return `<div class="card">
     <div class="rank">#${i + 1} · ${esc(g.tip)}</div>
     <div class="big">${big}</div>
+    <div>${confBadge(g)}</div>
     <div class="side">${esc(g.pick)} ${fmt(g.pickSpread)}</div>
     <div class="line">${detail}</div>
     <div class="line">Best line: ${bestLine(g)}</div>
@@ -389,6 +396,7 @@ function row(g){
     <td class="pick">${esc(g.pick)}</td>
     <td class="hide-sm">${bestLine(g)}</td>
     <td class="num hide-sm">${g.ml_edge == null ? "–" : pct(g.ml_edge)}</td>
+    <td>${confBadge(g)}</td>
   </tr>`;
 }
 
@@ -405,7 +413,7 @@ function renderAll(){
       return sortDir * (x > y ? 1 : x < y ? -1 : 0);
     });
   document.getElementById("rows").innerHTML = rows.length ? rows.map(row).join("")
-    : '<tr><td colspan="8" class="empty">No games match these filters.</td></tr>';
+    : '<tr><td colspan="9" class="empty">No games match these filters.</td></tr>';
 }
 
 function renderConf(){
@@ -418,13 +426,13 @@ function renderConf(){
     const inConf = list.filter(g => g.confGame).length;
     return `<details class="conf"${i < 3 ? " open" : ""}>
       <summary><h3>${esc(c)}</h3><span class="stats">${list.length} game${list.length > 1 ? "s" : ""}${inConf ? ` (${inConf} in-conference)` : ""} · avg gap ${avg.toFixed(1)} · top gap <b>${list[0].absdiff.toFixed(1)}</b></span></summary>
-      <table><colgroup><col class="c1"><col><col class="c3"><col class="c4"><col class="c5"><col class="c6"><col class="c7 hide-sm"></colgroup><thead><tr><th>Tip</th><th>Matchup</th><th class="num">Book (home)</th><th class="num">KenPom proj</th><th class="num">Spread gap</th><th>Value side</th><th class="num hide-sm">ML edge</th></tr></thead>
+      <table><colgroup><col class="c1"><col><col class="c3"><col class="c4"><col class="c5"><col class="c6"><col class="c7 hide-sm"><col style="width:120px"></colgroup><thead><tr><th>Tip</th><th>Matchup</th><th class="num">Book (home)</th><th class="num">KenPom proj</th><th class="num">Spread gap</th><th>Value side</th><th class="num hide-sm">ML edge</th><th>Confidence</th></tr></thead>
       <tbody>${list.map(g => `<tr>
         <td class="tip">${esc(g.tip)}</td>
         <td class="match"><div>${matchup(g)}${g.confGame ? '<span class="tag">Conf</span>' : ""}</div></td>
         <td class="num">${fmt(g.book_spread)}</td><td class="num">${fmt(g.proj_spread)}</td>
         <td class="num">${edgeCell(g)}</td><td class="pick">${esc(g.pick)}</td>
-        <td class="num hide-sm">${g.ml_edge == null ? "–" : pct(g.ml_edge)}</td></tr>`).join("")}</tbody></table>
+        <td class="num hide-sm">${g.ml_edge == null ? "–" : pct(g.ml_edge)}</td><td>${confBadge(g)}</td></tr>`).join("")}</tbody></table>
     </details>`;
   }).join("");
 }
@@ -615,6 +623,11 @@ function renderCatStrip(){
   const row = st => C.filter(c => c.status === st).map(c => `${catChip(c)}<span class="books" style="display:inline;margin-right:12px">${catText(c)}</span>`).join("");
   const html = ["green","yellow","red"].map(st => row(st) ? `<div style="margin:4px 0">${row(st)}</div>` : "").join("");
   document.getElementById("catStrip").innerHTML = html ? `<h2>Category cards</h2><p class="hint">🟢 trending: season 54%+ and last 3 days at or above break-even (52.4%). 🟡 flipping: one above break-even, one below. 🔴 losing: both below. Moneylines use units. Each pick card shows the cards for the categories it belongs to.</p>${html}` : "";
+  const CT = document.getElementById("confTbl");
+  if (CT) { const rp_ = (DATA.track && DATA.track.confidence_replay) || {}, lv = (DATA.track && DATA.track.confidence_live) || {};
+    const f = r => r && r.w + r.l ? `${r.w}-${r.l} (${(r.pct*100).toFixed(1)}%)` : "–";
+    CT.innerHTML = `<thead><tr><th>Tier</th><th class="num">Replay</th><th class="num">Live (from Nov 30)</th></tr></thead><tbody>` +
+      ["High","Medium","Low","No chance"].map(t => `<tr><td>${confBadge({confidence: t, conf_prob: 0})}</td><td class="num">${f(rp_[t])}</td><td class="num">${f(lv[t])}</td></tr>`).join("") + "</tbody>"; }
   const ST = document.getElementById("sitTbl"), sv = SIT();
   if (ST) ST.innerHTML = `<thead><tr><th>Situation</th><th class="num">Against the spread</th></tr></thead><tbody>` +
     [["fade_green","Betting against a 🟢 hot team"],["back_green","Backing a 🟢 hot team"],["back_red","Backing a 🔴 cold team"],["fade_red","Betting against a 🔴 cold team"]]
@@ -626,12 +639,32 @@ function renderCatStrip(){
       <td class="num">${c.kind === "ml" ? `${c.recent.w}-${c.recent.l}, ${c.units_recent}u` : `${c.recent.w}-${c.recent.l}${c.recent.pct != null ? ` (${(c.recent.pct*100).toFixed(1)}%)` : ""}`}</td></tr>`).join("") + "</tbody>" : "";
 }
 
+
+const CONF_ICON = {"High": "▲▲▲", "Medium": "▲▲", "Low": "▲", "No chance": "✕"};
+function confBadge(g){
+  if (!g || !g.confidence) return "";
+  const C = CATS(); const nm = k => (C[k] || {}).label || k;
+  const tip = `Confidence ${g.confidence}: model cover probability ${(g.conf_prob * 100).toFixed(0)}%` +
+    (g.conf_greens && g.conf_greens.length ? ` · green: ${g.conf_greens.map(nm).join(", ")}` : "") +
+    (g.conf_reds && g.conf_reds.length ? ` · red: ${g.conf_reds.map(nm).join(", ")}` : "") +
+    ` · High = 56%+ and no red category; No chance = a red category and under 56%.`;
+  return `<span class="tag conf conf-${g.confidence.split(" ")[0]}" style="margin-left:0" title="${esc(tip)}">${CONF_ICON[g.confidence]} ${esc(g.confidence)}</span>`;
+}
+function renderHighConf(){
+  const hs = games.filter(g => g.confidence === "High").sort((a,b) => b.conf_prob - a.conf_prob);
+  const R = (DATA.track && DATA.track.confidence_replay) || {}; const h = R.High || {};
+  document.getElementById("highConf").innerHTML = `<h2>High confidence today</h2>
+    <p class="hint">Spread value sides rated High: model cover probability 56%+ with no 🔴 category. High picks went ${h.w || 0}-${h.l || 0}${h.pct ? ` (${(h.pct*100).toFixed(1)}%)` : ""} in a no-hindsight replay. Every spread and moneyline card shows its rating.</p>` +
+    (hs.length ? `<div class="cards">${hs.map((g, i) => card(g, i, "spread")).join("")}</div>` : '<div class="empty">No High-confidence spreads today.</div>');
+}
+
 function renderTop5(){
   const T = DATA.top5 || [];
   const priceTxt = p => p == null ? "assume -110" : (p > 0 ? "+" : "") + p;
   document.getElementById("top5Cards").innerHTML = T.length ? T.map((c, i) => `<div class="card">
     <div class="rank">#${i + 1} · ${esc(c.tip)} · <span class="tag" style="margin-left:0">${esc(c.type)}</span></div>
     <div class="big">${(c.prob * 100).toFixed(0)}%<small>to hit · break-even ${(c.be * 100).toFixed(0)}%</small></div>
+    ${(g => g && g.pick === c.side ? `<div>${confBadge(g)}</div>` : "")(games.find(x => x.id === c.game))}
     <div class="side">${esc(c.side)}${c.line != null ? (c.type === "Spread" ? " " + fmt(c.line) : " " + c.line) : ""} <span style="font-weight:500;color:var(--ink2)">(${priceTxt(c.price)}${c.book && c.book !== "median" && c.book !== "implied" ? " " + esc(c.book) : ""})</span></div>
     <div class="line">${esc(c.why)}</div>
     ${(g => {
@@ -731,7 +764,7 @@ function renderGreen(){
 
 function init(){
   if(!DATA){ document.querySelector(".wrap").insertAdjacentHTML("beforeend", '<div class="empty">No data yet. The first daily run will fill this in.</div>'); return; }
-  prep(); header(); renderCatStrip(); renderTop5(); renderValue(); renderAll(); renderConf(); renderOU(); renderTT(); renderTeams(); renderTrack();
+  prep(); header(); renderHighConf(); renderCatStrip(); renderTop5(); renderValue(); renderAll(); renderConf(); renderOU(); renderTT(); renderTeams(); renderTrack();
   document.getElementById("note").innerHTML =
     `How it works: projections use public KenPom ratings (AdjO, AdjD, AdjT) with the standard tempo-adjusted formula and ` +
     `${DATA.hca} pts home-court advantage. They are not KenPom's official game predictions. Book line is the median home spread across listed books. ` +

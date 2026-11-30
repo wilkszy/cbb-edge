@@ -538,6 +538,14 @@ def build(kp: dict, odds: list, now: datetime) -> dict:
                 (model_wp - mkt_wp) if pick_home else (mkt_wp - model_wp), 3),
         })
     games.sort(key=lambda g: abs(g["diff"]), reverse=True)
+    from track import pick_prob, confidence_tier
+    for g in games:
+        ks = member_cats(g, "spread")
+        p = pick_prob(g)
+        g["conf_prob"] = round(p, 3)
+        g["conf_greens"] = [k for k in ks if CAT_STATUS.get(k) == "green"]
+        g["conf_reds"] = [k for k in ks if CAT_STATUS.get(k) == "red"]
+        g["confidence"] = confidence_tier(p, len(g["conf_greens"]), len(g["conf_reds"]))
     upcoming = [g for g in games if datetime.fromisoformat(g["tip_iso"]) > now]
     top5, dropped = top_plays(upcoming, TREND)
     greens = []   # Green cards tab retired Nov 24 (41-51); history stays in Track record
