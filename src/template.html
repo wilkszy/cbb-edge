@@ -593,6 +593,7 @@ function memberCats(g, kind){
   if (kind === "total") {
     const out = [g.ou_pick === "Under" ? "under" : "over"];
     if (g.tot_diff != null) out.push(Math.abs(g.tot_diff) < 4 ? "tot_small" : "tot_big");
+    if (g.ou_pick === "Over" && g.book_spread != null && Math.abs(g.book_spread) >= 20) out.push("blowout_over");
     return out;
   }
   const gap = Math.abs(g.diff), big = Math.abs(g.book_spread) > BIG, ph = g.pick === g.home;

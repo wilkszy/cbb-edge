@@ -378,6 +378,8 @@ def member_cats(g, kind):
         out = ["under" if g.get("ou_pick") == "Under" else "over"]
         if g.get("tot_diff") is not None:
             out.append("tot_small" if abs(g["tot_diff"]) < 4 else "tot_big")
+        if g.get("ou_pick") == "Over" and g.get("book_spread") is not None and abs(g["book_spread"]) >= 20:
+            out.append("blowout_over")
         return out
     gap, big, ph = abs(g["diff"]), abs(g["book_spread"]) > 20, g["pick"] == g["home"]
     out = []

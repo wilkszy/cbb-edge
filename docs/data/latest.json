@@ -31467,6 +31467,22 @@
         "status": "green"
       },
       {
+        "key": "blowout_over",
+        "label": "Over lean, spread 20+",
+        "kind": "total",
+        "all": {
+          "w": 24,
+          "l": 36,
+          "pct": 0.4
+        },
+        "recent": {
+          "w": 3,
+          "l": 4,
+          "pct": 0.429
+        },
+        "status": "red"
+      },
+      {
         "key": "ml",
         "label": "Moneyline value",
         "kind": "ml",

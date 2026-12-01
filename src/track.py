@@ -332,6 +332,8 @@ CATS = [
     ("over", "Over lean", "total", lambda r: r.get("ou_pick") == "Over"),
     ("tot_small", "Total gap under 4", "total", lambda r: "tot" in r and r["tot"]["gap"] < 4),
     ("tot_big", "Total gap 4+", "total", lambda r: "tot" in r and r["tot"]["gap"] >= 4),
+    ("blowout_over", "Over lean, spread 20+", "total",
+     lambda r: r.get("ou_pick") == "Over" and abs(r["book_spread"]) >= 20),
     ("ml", "Moneyline value", "ml", lambda r: "ml" in r),
 ]
 
