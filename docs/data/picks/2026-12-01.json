@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 1, 2026 10:28 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "San Diego",
+   "line": null,
+   "price": -225,
+   "book": "median",
+   "prob": 0.701,
+   "be": 0.692,
+   "why": "Model 70% vs. market 66%",
+   "game": "a9496b6a6ab4c16821a17a7740b46e85",
+   "matchup": "Hawaii @ San Diego",
+   "tip": "9:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Alcorn St.",
+   "line": 43.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.651,
+   "be": 0.535,
+   "why": "KenPom +33.3 vs. line +43.5",
+   "game": "2ffe3257cb4d006d7b80aca263dcbedf",
+   "matchup": "Alcorn St. @ Iowa St.",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Wagner",
+   "line": 34.5,
+   "price": -110,
+   "book": "ESPN",
+   "prob": 0.64,
+   "be": 0.524,
+   "why": "KenPom +25.2 vs. line +34.5",
+   "game": "94156a132d851e5be25401a16de60263",
+   "matchup": "Wagner @ Marquette",
+   "tip": "7:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Jacksonville St.",
+   "line": null,
+   "price": -162,
+   "book": "median",
+   "prob": 0.634,
+   "be": 0.618,
+   "why": "Model 63% vs. market 60%",
+   "game": "927a5a0cdf61f34a6c315350a7d0a534",
+   "matchup": "Little Rock @ Jacksonville St.",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Mississippi Valley St.",
+   "line": 40.5,
+   "price": -110,
+   "book": "ESPN",
+   "prob": 0.618,
+   "be": 0.524,
+   "why": "KenPom +32.9 vs. line +40.5",
+   "game": "653323096c9c830aceaab69a8544a210",
+   "matchup": "Mississippi Valley St. @ Michigan",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
