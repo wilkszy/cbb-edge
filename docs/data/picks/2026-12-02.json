@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 2, 2026 9:25 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Delaware",
+   "line": null,
+   "price": -275,
+   "book": "median",
+   "prob": 0.741,
+   "be": 0.733,
+   "why": "Model 74% vs. market 70%",
+   "game": "a88adc4133d4b970a3f4204dd388a8e7",
+   "matchup": "Bucknell @ Delaware",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Manhattan",
+   "line": null,
+   "price": -198,
+   "book": "median",
+   "prob": 0.68,
+   "be": 0.664,
+   "why": "Model 68% vs. market 64%",
+   "game": "ede5e9b82fd414576185d27d58022d35",
+   "matchup": "Saint Peter's @ Manhattan",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Arkansas Pine Bluff",
+   "line": 44.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.66,
+   "be": 0.535,
+   "why": "KenPom +33.5 vs. line +44.5",
+   "game": "9ccc03026b48141f15323e992e49cd75",
+   "matchup": "Arkansas Pine Bluff @ Saint Louis",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "High Point",
+   "line": null,
+   "price": -175,
+   "book": "median",
+   "prob": 0.639,
+   "be": 0.636,
+   "why": "Model 64% vs. market 60%",
+   "game": "5846bfa8bdc8537f95d434dece96e9db",
+   "matchup": "George Mason @ High Point",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Chicago St.",
+   "line": 28.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.611,
+   "be": 0.535,
+   "why": "KenPom +21.4 vs. line +28.5",
+   "game": "0fcde0500d94b558d9ab2fb09820952e",
+   "matchup": "Chicago St. @ Murray St.",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
