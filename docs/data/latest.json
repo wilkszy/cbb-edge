@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-02",
-  "generated": "Dec 2, 2026 9:25 AM ET",
+  "generated": "Dec 2, 2026 11:50 AM ET",
   "kenpom_through": "Tuesday, December 1",
   "hca": 3.2,
   "margin_sd": 13.0,
@@ -8,6 +8,73 @@
   "wp_blend": 0.5,
   "ml_min_edge": 0.03,
   "games": [
+    {
+      "id": "d88a1f306442f3c0cc642cf7f277786a",
+      "tip": "11:03 AM",
+      "tip_iso": "2026-12-02T16:03:21+00:00",
+      "home": "Army",
+      "away": "UMBC",
+      "home_raw": "Army Knights",
+      "away_raw": "UMBC Retrievers",
+      "home_rank": 330,
+      "away_rank": 327,
+      "home_conf": "PL",
+      "away_conf": "AE",
+      "neutral": false,
+      "book_spread": 8.5,
+      "books": {
+        "ESPN": 8.5,
+        "DK": 8.5,
+        "BR": 7.5,
+        "FD": 9.5
+      },
+      "proj_spread": -2.9,
+      "proj_score": "UMBC 72, Army 75",
+      "poss": 69.5,
+      "diff": 11.4,
+      "pick": "Army",
+      "best_line": {
+        "point": 9.5,
+        "price": -125,
+        "book": "FD"
+      },
+      "kp_home_wp": 0.588,
+      "mkt_home_wp": 0.192,
+      "model_home_wp": 0.39,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.044,
+      "away_luck": 0.068,
+      "proj_total": 146.3,
+      "proj_home_pts": 74.6,
+      "proj_away_pts": 71.7,
+      "imp_home": 65.0,
+      "imp_away": 73.5,
+      "book_total": 138.5,
+      "totals_books": {
+        "ESPN": 139.5,
+        "DK": 139.5,
+        "BR": 137.5,
+        "FD": 137.5
+      },
+      "tot_diff": 7.8,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 137.5,
+        "price": -118,
+        "book": "BR"
+      },
+      "ml_home": 400.0,
+      "ml_away": -637.5,
+      "ml_edge": 0.198,
+      "conf_prob": 0.664,
+      "conf_greens": [
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "High",
+      "opened_spread": -2.5
+    },
     {
       "id": "9ccc03026b48141f15323e992e49cd75",
       "tip": "8:00 PM",
@@ -21,23 +88,23 @@
       "home_conf": "A10",
       "away_conf": "SWAC",
       "neutral": false,
-      "book_spread": -44.5,
+      "book_spread": -42.5,
       "books": {
-        "ESPN": -44.5,
-        "DK": -44.5,
-        "MGM": -44.5,
-        "FD": -44.5,
+        "ESPN": -42.5,
+        "DK": -43.5,
+        "MGM": -43.5,
+        "FD": -42.5,
         "BR": -42.5
       },
       "proj_spread": -33.5,
       "proj_score": "Arkansas Pine Bluff 65, Saint Louis 98",
       "poss": 74.7,
-      "diff": -11.0,
+      "diff": -9.0,
       "pick": "Arkansas Pine Bluff",
       "best_line": {
-        "point": 44.5,
-        "price": -115,
-        "book": "ESPN"
+        "point": 43.5,
+        "price": -116,
+        "book": "DK"
       },
       "kp_home_wp": 0.995,
       "mkt_home_wp": 0.971,
@@ -49,29 +116,28 @@
       "proj_total": 162.7,
       "proj_home_pts": 98.1,
       "proj_away_pts": 64.6,
-      "imp_home": 104.5,
-      "imp_away": 60.0,
-      "book_total": 164.5,
+      "imp_home": 102.0,
+      "imp_away": 59.5,
+      "book_total": 161.5,
       "totals_books": {
-        "ESPN": 164.5,
-        "DK": 164.5,
-        "MGM": 164.5,
-        "FD": 163.5,
-        "BR": 163.5
+        "ESPN": 161.5,
+        "DK": 160.5,
+        "MGM": 161.5,
+        "FD": 161.5,
+        "BR": 162.5
       },
-      "tot_diff": -1.8,
-      "ou_pick": "Under",
+      "tot_diff": 1.2,
+      "ou_pick": "Over",
       "ou_best": {
-        "point": 164.5,
-        "price": -110,
-        "book": "ESPN"
+        "point": 160.5,
+        "price": -116,
+        "book": "DK"
       },
       "ml_home": -10000,
       "ml_away": 3300,
       "ml_edge": -0.012,
-      "conf_prob": 0.66,
+      "conf_prob": 0.637,
       "conf_greens": [
-        "big_pick",
         "road",
         "dog"
       ],
@@ -97,94 +163,6 @@
       "opened_spread": -44.5
     },
     {
-      "id": "0fcde0500d94b558d9ab2fb09820952e",
-      "tip": "8:00 PM",
-      "tip_iso": "2026-12-03T01:00:00+00:00",
-      "home": "Murray St.",
-      "away": "Chicago St.",
-      "home_raw": "Murray St Racers",
-      "away_raw": "Chicago St Cougars",
-      "home_rank": 77,
-      "away_rank": 318,
-      "home_conf": "MVC",
-      "away_conf": "NEC",
-      "neutral": false,
-      "book_spread": -28.5,
-      "books": {
-        "ESPN": -28.5,
-        "DK": -28.5,
-        "MGM": -28.5,
-        "FD": -28.5,
-        "BR": -27.5
-      },
-      "proj_spread": -21.4,
-      "proj_score": "Chicago St. 64, Murray St. 85",
-      "poss": 70.1,
-      "diff": -7.1,
-      "pick": "Chicago St.",
-      "best_line": {
-        "point": 28.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.95,
-      "mkt_home_wp": 0.973,
-      "model_home_wp": 0.962,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.008,
-      "away_luck": 0.019,
-      "proj_total": 149.4,
-      "proj_home_pts": 85.4,
-      "proj_away_pts": 64.0,
-      "imp_home": 89.5,
-      "imp_away": 61.0,
-      "book_total": 150.5,
-      "totals_books": {
-        "ESPN": 150.5,
-        "DK": 150.5,
-        "MGM": 150.5,
-        "FD": 149.5,
-        "BR": 150.5
-      },
-      "tot_diff": -1.1,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 150.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "ml_home": -30000,
-      "ml_away": 3500,
-      "ml_edge": 0.012,
-      "conf_prob": 0.611,
-      "conf_greens": [
-        "big_pick",
-        "road",
-        "dog"
-      ],
-      "conf_reds": [],
-      "confidence": "High",
-      "top_plays": [
-        {
-          "type": "Spread",
-          "side": "Chicago St.",
-          "line": 28.5,
-          "price": -115,
-          "book": "ESPN",
-          "prob": 0.611,
-          "be": 0.535,
-          "why": "KenPom +21.4 vs. line +28.5",
-          "game": "0fcde0500d94b558d9ab2fb09820952e",
-          "matchup": "Chicago St. @ Murray St.",
-          "tip": "8:00 PM",
-          "neutral": false,
-          "same_game": false
-        }
-      ],
-      "opened_spread": -28.5
-    },
-    {
       "id": "4971ffdbb67c046fdc7350b3d25a2b6d",
       "tip": "7:00 PM",
       "tip_iso": "2026-12-03T00:00:00+00:00",
@@ -197,21 +175,21 @@
       "home_conf": "BE",
       "away_conf": "SWAC",
       "neutral": false,
-      "book_spread": -35.5,
+      "book_spread": -36.5,
       "books": {
-        "ESPN": -35.5,
-        "DK": -35.5,
-        "MGM": -35.5,
+        "ESPN": -36.5,
+        "DK": -36.5,
+        "MGM": -36.5,
         "FD": -35.5,
-        "BR": -35.5
+        "BR": -36.5
       },
       "proj_spread": -28.6,
       "proj_score": "Texas Southern 65, Xavier 93",
       "poss": 76.5,
-      "diff": -6.9,
+      "diff": -7.9,
       "pick": "Texas Southern",
       "best_line": {
-        "point": 35.5,
+        "point": 36.5,
         "price": -110,
         "book": "ESPN"
       },
@@ -226,31 +204,29 @@
       "proj_home_pts": 93.3,
       "proj_away_pts": 64.7,
       "imp_home": 98.0,
-      "imp_away": 62.5,
-      "book_total": 160.5,
+      "imp_away": 61.5,
+      "book_total": 159.5,
       "totals_books": {
-        "ESPN": 160.5,
-        "DK": 160.5,
-        "MGM": 160.5,
-        "FD": 160.5,
-        "BR": 160.5
+        "ESPN": 159.5,
+        "DK": 158.5,
+        "MGM": 159.5,
+        "FD": 159.5,
+        "BR": 159.5
       },
-      "tot_diff": -2.5,
+      "tot_diff": -1.5,
       "ou_pick": "Under",
       "ou_best": {
-        "point": 160.5,
-        "price": -115,
+        "point": 159.5,
+        "price": -110,
         "book": "ESPN"
       },
       "ml_home": -10000,
       "ml_away": 3300,
       "ml_edge": -0.007,
-      "conf_prob": 0.609,
+      "conf_prob": 0.622,
       "conf_greens": [
-        "big_pick",
         "road",
-        "dog",
-        "mid_vs_power"
+        "dog"
       ],
       "conf_reds": [],
       "confidence": "High",
@@ -302,9 +278,9 @@
       "book_total": 142.5,
       "totals_books": {
         "FD": 142.5,
-        "DK": 143.5,
-        "ESPN": 143.5,
-        "MGM": 142.5,
+        "DK": 142.5,
+        "ESPN": 142.5,
+        "MGM": 143.5,
         "BR": 142.5
       },
       "tot_diff": 2.6,
@@ -319,10 +295,8 @@
       "ml_edge": -0.002,
       "conf_prob": 0.607,
       "conf_greens": [
-        "big_pick",
         "road",
-        "dog",
-        "mid_vs_power"
+        "dog"
       ],
       "conf_reds": [],
       "confidence": "High",
@@ -356,11 +330,11 @@
       "pick": "American",
       "best_line": {
         "point": 18.5,
-        "price": -115,
+        "price": -120,
         "book": "ESPN"
       },
       "kp_home_wp": 0.828,
-      "mkt_home_wp": 0.931,
+      "mkt_home_wp": 0.929,
       "model_home_wp": 0.879,
       "ml_min_edge": 0.03,
       "neutral_src": null,
@@ -373,33 +347,188 @@
       "imp_away": 62.5,
       "book_total": 143.5,
       "totals_books": {
-        "ESPN": 143.5,
+        "ESPN": 144.5,
         "DK": 143.5,
         "MGM": 143.5,
-        "FD": 144.5,
-        "BR": 144.5
+        "FD": 143.5,
+        "BR": 143.5
       },
       "tot_diff": 1.8,
       "ou_pick": "Over",
       "ou_best": {
         "point": 143.5,
-        "price": -105,
-        "book": "ESPN"
+        "price": -115,
+        "book": "DK"
       },
-      "ml_home": -3335,
-      "ml_away": 1280,
+      "ml_home": -3000,
+      "ml_away": 1200,
       "ml_edge": 0.051,
       "conf_prob": 0.599,
       "conf_greens": [
         "road",
         "dog",
-        "mid_vs_power"
+        "mid_spread"
       ],
+      "conf_reds": [],
+      "confidence": "High",
+      "opened_spread": -18.5
+    },
+    {
+      "id": "0fcde0500d94b558d9ab2fb09820952e",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-03T01:00:00+00:00",
+      "home": "Murray St.",
+      "away": "Chicago St.",
+      "home_raw": "Murray St Racers",
+      "away_raw": "Chicago St Cougars",
+      "home_rank": 77,
+      "away_rank": 318,
+      "home_conf": "MVC",
+      "away_conf": "NEC",
+      "neutral": false,
+      "book_spread": -27.5,
+      "books": {
+        "ESPN": -28.5,
+        "DK": -27.5,
+        "MGM": -28.5,
+        "FD": -27.5,
+        "BR": -27.5
+      },
+      "proj_spread": -21.4,
+      "proj_score": "Chicago St. 64, Murray St. 85",
+      "poss": 70.1,
+      "diff": -6.1,
+      "pick": "Chicago St.",
+      "best_line": {
+        "point": 28.5,
+        "price": -120,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.95,
+      "mkt_home_wp": 0.973,
+      "model_home_wp": 0.962,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.008,
+      "away_luck": 0.019,
+      "proj_total": 149.4,
+      "proj_home_pts": 85.4,
+      "proj_away_pts": 64.0,
+      "imp_home": 89.0,
+      "imp_away": 61.5,
+      "book_total": 150.5,
+      "totals_books": {
+        "ESPN": 150.5,
+        "DK": 150.5,
+        "MGM": 150.5,
+        "FD": 149.5,
+        "BR": 150.5
+      },
+      "tot_diff": -1.1,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 150.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": -30000,
+      "ml_away": 3500,
+      "ml_edge": 0.012,
+      "conf_prob": 0.597,
+      "conf_greens": [
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "High",
+      "top_plays": [
+        {
+          "type": "Spread",
+          "side": "Chicago St.",
+          "line": 28.5,
+          "price": -115,
+          "book": "ESPN",
+          "prob": 0.611,
+          "be": 0.535,
+          "why": "KenPom +21.4 vs. line +28.5",
+          "game": "0fcde0500d94b558d9ab2fb09820952e",
+          "matchup": "Chicago St. @ Murray St.",
+          "tip": "8:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ],
+      "opened_spread": -28.5
+    },
+    {
+      "id": "b2964a40c3da5b5249820ce8f6797cff",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-03T01:00:00+00:00",
+      "home": "Texas St.",
+      "away": "Louisiana Tech",
+      "home_raw": "Texas State Bobcats",
+      "away_raw": "Louisiana Tech Bulldogs",
+      "home_rank": 67,
+      "away_rank": 204,
+      "home_conf": "P12",
+      "away_conf": "SB",
+      "neutral": false,
+      "book_spread": -9.5,
+      "books": {
+        "FD": -9.5,
+        "DK": -9.5,
+        "ESPN": -9.5,
+        "MGM": -9.5,
+        "BR": -9.5
+      },
+      "proj_spread": -15.1,
+      "proj_score": "Louisiana Tech 63, Texas St. 78",
+      "poss": 65.0,
+      "diff": 5.6,
+      "pick": "Texas St.",
+      "best_line": {
+        "point": -9.5,
+        "price": -120,
+        "book": "FD"
+      },
+      "kp_home_wp": 0.877,
+      "mkt_home_wp": 0.813,
+      "model_home_wp": 0.845,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.014,
+      "away_luck": 0.038,
+      "proj_total": 141.1,
+      "proj_home_pts": 78.1,
+      "proj_away_pts": 63.0,
+      "imp_home": 74.5,
+      "imp_away": 65.0,
+      "book_total": 139.5,
+      "totals_books": {
+        "FD": 139.5,
+        "DK": 139.5,
+        "ESPN": 139.5,
+        "MGM": 139.5,
+        "BR": 139.5
+      },
+      "tot_diff": 1.6,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 139.5,
+        "price": -115,
+        "book": "FD"
+      },
+      "ml_home": -550,
+      "ml_away": 420,
+      "ml_edge": 0.032,
+      "conf_prob": 0.59,
+      "conf_greens": [],
       "conf_reds": [
-        "comp_pick"
+        "fav",
+        "short_fav"
       ],
       "confidence": "Medium",
-      "opened_spread": -18.5
+      "opened_spread": -10.5
     },
     {
       "id": "3acd5ec39419a358617ff6c83ffd146d",
@@ -433,8 +562,8 @@
         "book": "FD"
       },
       "kp_home_wp": 0.385,
-      "mkt_home_wp": 0.509,
-      "model_home_wp": 0.447,
+      "mkt_home_wp": 0.51,
+      "model_home_wp": 0.448,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.015,
@@ -461,16 +590,14 @@
       },
       "ml_home": -115,
       "ml_away": -105,
-      "ml_edge": 0.062,
+      "ml_edge": 0.063,
       "conf_prob": 0.585,
       "conf_greens": [
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "comp_pick"
-      ],
-      "confidence": "Medium",
+      "conf_reds": [],
+      "confidence": "High",
       "opened_spread": -1.5
     },
     {
@@ -538,12 +665,10 @@
       "conf_greens": [
         "road",
         "dog",
-        "mid_vs_power"
+        "mid_spread"
       ],
-      "conf_reds": [
-        "comp_pick"
-      ],
-      "confidence": "Medium",
+      "conf_reds": [],
+      "confidence": "High",
       "opened_spread": -19.5
     },
     {
@@ -578,8 +703,8 @@
         "book": "FD"
       },
       "kp_home_wp": 0.394,
-      "mkt_home_wp": 0.513,
-      "model_home_wp": 0.454,
+      "mkt_home_wp": 0.51,
+      "model_home_wp": 0.452,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.078,
@@ -593,9 +718,9 @@
       "totals_books": {
         "FD": 152.5,
         "DK": 152.5,
-        "ESPN": 151.5,
+        "ESPN": 152.5,
         "MGM": 152.5,
-        "BR": 151.5
+        "BR": 152.5
       },
       "tot_diff": -0.2,
       "ou_pick": "Under",
@@ -604,164 +729,104 @@
         "price": -105,
         "book": "FD"
       },
-      "ml_home": -118,
-      "ml_away": -102,
-      "ml_edge": 0.06,
+      "ml_home": -115,
+      "ml_away": -105,
+      "ml_edge": 0.058,
       "conf_prob": 0.581,
       "conf_greens": [
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "comp_pick"
-      ],
-      "confidence": "Medium",
+      "conf_reds": [],
+      "confidence": "High",
       "opened_spread": -1.5
     },
     {
-      "id": "b2964a40c3da5b5249820ce8f6797cff",
-      "tip": "8:00 PM",
-      "tip_iso": "2026-12-03T01:00:00+00:00",
-      "home": "Texas St.",
-      "away": "Louisiana Tech",
-      "home_raw": "Texas State Bobcats",
-      "away_raw": "Louisiana Tech Bulldogs",
-      "home_rank": 67,
-      "away_rank": 204,
-      "home_conf": "P12",
-      "away_conf": "SB",
+      "id": "a88adc4133d4b970a3f4204dd388a8e7",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Delaware",
+      "away": "Bucknell",
+      "home_raw": "Delaware Blue Hens",
+      "away_raw": "Bucknell Bison",
+      "home_rank": 218,
+      "away_rank": 333,
+      "home_conf": "CUSA",
+      "away_conf": "PL",
       "neutral": false,
-      "book_spread": -10.5,
+      "book_spread": -5.5,
       "books": {
-        "FD": -10.5,
-        "DK": -10.5,
-        "ESPN": -10.5,
-        "MGM": -10.5,
-        "BR": -10.5
+        "ESPN": -5.5,
+        "DK": -5.5,
+        "MGM": -5.5,
+        "BR": -6.5,
+        "FD": -5.5
       },
-      "proj_spread": -15.1,
-      "proj_score": "Louisiana Tech 63, Texas St. 78",
-      "poss": 65.0,
-      "diff": 4.6,
-      "pick": "Texas St.",
+      "proj_spread": -10.0,
+      "proj_score": "Bucknell 63, Delaware 73",
+      "poss": 64.6,
+      "diff": 4.5,
+      "pick": "Delaware",
       "best_line": {
-        "point": -10.5,
-        "price": -120,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.877,
-      "mkt_home_wp": 0.837,
-      "model_home_wp": 0.857,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.014,
-      "away_luck": 0.038,
-      "proj_total": 141.1,
-      "proj_home_pts": 78.1,
-      "proj_away_pts": 63.0,
-      "imp_home": 75.0,
-      "imp_away": 64.5,
-      "book_total": 139.5,
-      "totals_books": {
-        "FD": 139.5,
-        "DK": 139.5,
-        "ESPN": 139.5,
-        "MGM": 139.5,
-        "BR": 139.5
-      },
-      "tot_diff": 1.6,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 139.5,
-        "price": -115,
-        "book": "FD"
-      },
-      "ml_home": -700,
-      "ml_away": 500,
-      "ml_edge": 0.02,
-      "conf_prob": 0.575,
-      "conf_greens": [],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home",
-        "fav"
-      ],
-      "confidence": "Medium",
-      "opened_spread": -10.5
-    },
-    {
-      "id": "bd9b3a82467c5f4d4ad71f10c55f788c",
-      "tip": "6:31 PM",
-      "tip_iso": "2026-12-02T23:31:00+00:00",
-      "home": "Stony Brook",
-      "away": "Maryland Eastern Shore",
-      "home_raw": "Stony Brook Seawolves",
-      "away_raw": "Maryland-Eastern Shore Hawks",
-      "home_rank": 213,
-      "away_rank": 360,
-      "home_conf": "CAA",
-      "away_conf": "MEAC",
-      "neutral": false,
-      "book_spread": -18.5,
-      "books": {
-        "ESPN": -18.5,
-        "DK": -18.5,
-        "MGM": -18.5,
-        "BR": -18.5,
-        "FD": -18.5
-      },
-      "proj_spread": -14.1,
-      "proj_score": "Maryland Eastern Shore 58, Stony Brook 72",
-      "poss": 63.2,
-      "diff": -4.4,
-      "pick": "Maryland Eastern Shore",
-      "best_line": {
-        "point": 18.5,
+        "point": -5.5,
         "price": -110,
         "book": "ESPN"
       },
-      "kp_home_wp": 0.86,
-      "mkt_home_wp": 0.933,
-      "model_home_wp": 0.897,
+      "kp_home_wp": 0.779,
+      "mkt_home_wp": 0.684,
+      "model_home_wp": 0.732,
       "ml_min_edge": 0.03,
       "neutral_src": null,
-      "home_luck": 0.085,
-      "away_luck": -0.036,
-      "proj_total": 130.7,
-      "proj_home_pts": 72.4,
-      "proj_away_pts": 58.3,
-      "imp_home": 74.5,
-      "imp_away": 56.0,
-      "book_total": 130.5,
+      "home_luck": 0.038,
+      "away_luck": 0.008,
+      "proj_total": 136.8,
+      "proj_home_pts": 73.4,
+      "proj_away_pts": 63.4,
+      "imp_home": 72.0,
+      "imp_away": 66.5,
+      "book_total": 138.5,
       "totals_books": {
-        "ESPN": 130.5,
-        "DK": 130.5,
-        "MGM": 130.5,
-        "BR": 130.5,
-        "FD": 130.5
+        "ESPN": 138.5,
+        "DK": 138.5,
+        "MGM": 138.5,
+        "BR": 139.5,
+        "FD": 139.5
       },
-      "tot_diff": 0.2,
-      "ou_pick": "Over",
+      "tot_diff": -1.7,
+      "ou_pick": "Under",
       "ou_best": {
-        "point": 130.5,
-        "price": -105,
-        "book": "ESPN"
+        "point": 139.5,
+        "price": -113,
+        "book": "BR"
       },
-      "ml_home": -3500,
-      "ml_away": 1300,
-      "ml_edge": 0.036,
-      "conf_prob": 0.572,
-      "conf_greens": [
-        "road",
-        "dog"
-      ],
+      "ml_home": -250,
+      "ml_away": 200,
+      "ml_edge": 0.048,
+      "conf_prob": 0.573,
+      "conf_greens": [],
       "conf_reds": [
-        "mid_gap",
-        "comp_pick"
+        "fav",
+        "short_fav"
       ],
       "confidence": "Medium",
-      "opened_spread": -18.5
+      "top_plays": [
+        {
+          "type": "Moneyline",
+          "side": "Delaware",
+          "line": null,
+          "price": -275,
+          "book": "median",
+          "prob": 0.741,
+          "be": 0.733,
+          "why": "Model 74% vs. market 70%",
+          "game": "a88adc4133d4b970a3f4204dd388a8e7",
+          "matchup": "Bucknell @ Delaware",
+          "tip": "7:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ],
+      "opened_spread": -6.5
     },
     {
       "id": "3b72be1a28004e8b48b2a4f50ebe5d7a",
@@ -825,15 +890,84 @@
       "ml_away": 775,
       "ml_edge": 0.012,
       "conf_prob": 0.572,
-      "conf_greens": [],
+      "conf_greens": [
+        "mid_spread"
+      ],
       "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home",
         "fav"
       ],
       "confidence": "Medium",
       "opened_spread": -13.5
+    },
+    {
+      "id": "61b5939257ad361b67d57a8cdb49c231",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Dayton",
+      "away": "Loyola MD",
+      "home_raw": "Dayton Flyers",
+      "away_raw": "Loyola (MD) Greyhounds",
+      "home_rank": 112,
+      "away_rank": 352,
+      "home_conf": "A10",
+      "away_conf": "PL",
+      "neutral": false,
+      "book_spread": -23.5,
+      "books": {
+        "ESPN": -23.5,
+        "DK": -22.5,
+        "MGM": -23.5,
+        "BR": -23.5,
+        "FD": -23.5
+      },
+      "proj_spread": -19.2,
+      "proj_score": "Loyola MD 59, Dayton 78",
+      "poss": 66.2,
+      "diff": -4.3,
+      "pick": "Loyola MD",
+      "best_line": {
+        "point": 23.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.93,
+      "mkt_home_wp": 0.962,
+      "model_home_wp": 0.946,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.039,
+      "away_luck": -0.081,
+      "proj_total": 136.8,
+      "proj_home_pts": 78.0,
+      "proj_away_pts": 58.8,
+      "imp_home": 81.5,
+      "imp_away": 58.0,
+      "book_total": 139.5,
+      "totals_books": {
+        "ESPN": 140.5,
+        "DK": 140.5,
+        "MGM": 139.5,
+        "BR": 139.5,
+        "FD": 139.5
+      },
+      "tot_diff": -2.7,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 140.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": -9500.0,
+      "ml_away": 2350.0,
+      "ml_edge": 0.016,
+      "conf_prob": 0.57,
+      "conf_greens": [
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "High",
+      "opened_spread": -22.5
     },
     {
       "id": "71a2a535dcef24543ec9ee4c52cb97c5",
@@ -867,7 +1001,7 @@
         "book": "FD"
       },
       "kp_home_wp": 0.521,
-      "mkt_home_wp": 0.386,
+      "mkt_home_wp": 0.388,
       "model_home_wp": 0.454,
       "ml_min_edge": 0.03,
       "neutral_src": null,
@@ -895,17 +1029,13 @@
       },
       "ml_home": 145,
       "ml_away": -175,
-      "ml_edge": 0.067,
+      "ml_edge": 0.066,
       "conf_prob": 0.568,
       "conf_greens": [
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home"
-      ],
-      "confidence": "Medium",
+      "conf_reds": [],
+      "confidence": "High",
       "opened_spread": 3.5
     },
     {
@@ -940,7 +1070,7 @@
         "book": "FD"
       },
       "kp_home_wp": 0.487,
-      "mkt_home_wp": 0.373,
+      "mkt_home_wp": 0.374,
       "model_home_wp": 0.43,
       "ml_min_edge": 0.03,
       "neutral_src": null,
@@ -949,37 +1079,120 @@
       "proj_total": 142.2,
       "proj_home_pts": 70.9,
       "proj_away_pts": 71.3,
-      "imp_home": 71.0,
-      "imp_away": 75.5,
-      "book_total": 146.5,
+      "imp_home": 70.5,
+      "imp_away": 75.0,
+      "book_total": 145.5,
       "totals_books": {
-        "FD": 146.5,
-        "ESPN": 146.5,
+        "FD": 145.5,
+        "ESPN": 145.5,
         "DK": 145.5,
         "MGM": 145.5,
         "BR": 146.5
       },
-      "tot_diff": -4.3,
+      "tot_diff": -3.3,
       "ou_pick": "Under",
       "ou_best": {
         "point": 146.5,
-        "price": -110,
-        "book": "FD"
+        "price": -114,
+        "book": "BR"
       },
-      "ml_home": 154,
+      "ml_home": 155,
       "ml_away": -190,
       "ml_edge": 0.057,
       "conf_prob": 0.567,
       "conf_greens": [
         "dog"
       ],
+      "conf_reds": [],
+      "confidence": "High",
+      "opened_spread": 4.5
+    },
+    {
+      "id": "ede5e9b82fd414576185d27d58022d35",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Manhattan",
+      "away": "Saint Peter's",
+      "home_raw": "Manhattan Jaspers",
+      "away_raw": "Saint Peter's Peacocks",
+      "home_rank": 315,
+      "away_rank": 351,
+      "home_conf": "MC",
+      "away_conf": "MC",
+      "neutral": false,
+      "book_spread": -3.5,
+      "books": {
+        "FD": -4.5,
+        "ESPN": -3.5,
+        "DK": -3.5,
+        "MGM": -4.5,
+        "BR": -3.5
+      },
+      "proj_spread": -7.6,
+      "proj_score": "Saint Peter's 57, Manhattan 65",
+      "poss": 62.4,
+      "diff": 4.1,
+      "pick": "Manhattan",
+      "best_line": {
+        "point": -3.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.72,
+      "mkt_home_wp": 0.618,
+      "model_home_wp": 0.669,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.02,
+      "away_luck": -0.077,
+      "proj_total": 121.6,
+      "proj_home_pts": 64.6,
+      "proj_away_pts": 57.0,
+      "imp_home": 66.0,
+      "imp_away": 62.5,
+      "book_total": 128.5,
+      "totals_books": {
+        "FD": 128.5,
+        "ESPN": 128.5,
+        "DK": 129.5,
+        "MGM": 129.5,
+        "BR": 128.5
+      },
+      "tot_diff": -6.9,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 129.5,
+        "price": -111,
+        "book": "DK"
+      },
+      "ml_home": -182,
+      "ml_away": 150,
+      "ml_edge": 0.051,
+      "conf_prob": 0.567,
+      "conf_greens": [],
       "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home"
+        "fav",
+        "short_fav"
       ],
       "confidence": "Medium",
-      "opened_spread": 4.5
+      "top_plays": [
+        {
+          "type": "Moneyline",
+          "side": "Manhattan",
+          "line": null,
+          "price": -198,
+          "book": "median",
+          "prob": 0.68,
+          "be": 0.664,
+          "why": "Model 68% vs. market 64%",
+          "game": "ede5e9b82fd414576185d27d58022d35",
+          "matchup": "Saint Peter's @ Manhattan",
+          "tip": "7:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ],
+      "opened_spread": -4.5
     },
     {
       "id": "b3b2791fca30b2e6a6a69b33b530e35f",
@@ -998,7 +1211,7 @@
       "books": {
         "FD": -25.5,
         "DK": -25.5,
-        "ESPN": -24.5,
+        "ESPN": -25.5,
         "MGM": -25.5,
         "BR": -25.5
       },
@@ -1044,179 +1257,83 @@
       "ml_edge": 0.007,
       "conf_prob": 0.565,
       "conf_greens": [
-        "big_pick",
-        "road",
-        "dog",
-        "mid_vs_power"
-      ],
-      "conf_reds": [
-        "mid_gap"
-      ],
-      "confidence": "Medium",
-      "opened_spread": -25.5
-    },
-    {
-      "id": "a88adc4133d4b970a3f4204dd388a8e7",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Delaware",
-      "away": "Bucknell",
-      "home_raw": "Delaware Blue Hens",
-      "away_raw": "Bucknell Bison",
-      "home_rank": 218,
-      "away_rank": 333,
-      "home_conf": "CUSA",
-      "away_conf": "PL",
-      "neutral": false,
-      "book_spread": -6.5,
-      "books": {
-        "ESPN": -5.5,
-        "DK": -6.5,
-        "MGM": -6.5,
-        "BR": -6.5,
-        "FD": -6.5
-      },
-      "proj_spread": -10.0,
-      "proj_score": "Bucknell 63, Delaware 73",
-      "poss": 64.6,
-      "diff": 3.5,
-      "pick": "Delaware",
-      "best_line": {
-        "point": -5.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.779,
-      "mkt_home_wp": 0.703,
-      "model_home_wp": 0.741,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.038,
-      "away_luck": 0.008,
-      "proj_total": 136.8,
-      "proj_home_pts": 73.4,
-      "proj_away_pts": 63.4,
-      "imp_home": 73.0,
-      "imp_away": 66.5,
-      "book_total": 139.5,
-      "totals_books": {
-        "ESPN": 139.5,
-        "DK": 139.5,
-        "MGM": 139.5,
-        "BR": 139.5,
-        "FD": 139.5
-      },
-      "tot_diff": -2.7,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 139.5,
-        "price": -105,
-        "book": "ESPN"
-      },
-      "ml_home": -275,
-      "ml_away": 220,
-      "ml_edge": 0.038,
-      "conf_prob": 0.557,
-      "conf_greens": [],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home",
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "top_plays": [
-        {
-          "type": "Moneyline",
-          "side": "Delaware",
-          "line": null,
-          "price": -275,
-          "book": "median",
-          "prob": 0.741,
-          "be": 0.733,
-          "why": "Model 74% vs. market 70%",
-          "game": "a88adc4133d4b970a3f4204dd388a8e7",
-          "matchup": "Bucknell @ Delaware",
-          "tip": "7:00 PM",
-          "neutral": false,
-          "same_game": false
-        }
-      ],
-      "opened_spread": -6.5
-    },
-    {
-      "id": "df3ea97ab4f665f8877cebb37e057e9e",
-      "tip": "12:00 PM",
-      "tip_iso": "2026-12-02T17:00:00+00:00",
-      "home": "Memphis",
-      "away": "Jackson St.",
-      "home_raw": "Memphis Tigers",
-      "away_raw": "Jackson St Tigers",
-      "home_rank": 55,
-      "away_rank": 311,
-      "home_conf": "Amer",
-      "away_conf": "SWAC",
-      "neutral": false,
-      "book_spread": -27.5,
-      "books": {
-        "ESPN": -27.5,
-        "DK": -27.5,
-        "BR": -27.5,
-        "MGM": -27.5,
-        "FD": -27.5
-      },
-      "proj_spread": -24.2,
-      "proj_score": "Jackson St. 69, Memphis 93",
-      "poss": 74.4,
-      "diff": -3.3,
-      "pick": "Jackson St.",
-      "best_line": {
-        "point": 27.5,
-        "price": -105,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.969,
-      "mkt_home_wp": 0.972,
-      "model_home_wp": 0.97,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.148,
-      "away_luck": 0.128,
-      "proj_total": 162.4,
-      "proj_home_pts": 93.3,
-      "proj_away_pts": 69.1,
-      "imp_home": 94.0,
-      "imp_away": 66.5,
-      "book_total": 160.5,
-      "totals_books": {
-        "ESPN": 160.5,
-        "DK": 160.5,
-        "BR": 160.5,
-        "MGM": 160.5,
-        "FD": 160.5
-      },
-      "tot_diff": 1.9,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 160.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "ml_home": -20000,
-      "ml_away": 3500,
-      "ml_edge": 0.002,
-      "conf_prob": 0.554,
-      "conf_greens": [
-        "big_pick",
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap"
+      "conf_reds": [],
+      "confidence": "High",
+      "opened_spread": -25.5
+    },
+    {
+      "id": "bd9b3a82467c5f4d4ad71f10c55f788c",
+      "tip": "6:31 PM",
+      "tip_iso": "2026-12-02T23:31:00+00:00",
+      "home": "Stony Brook",
+      "away": "Maryland Eastern Shore",
+      "home_raw": "Stony Brook Seawolves",
+      "away_raw": "Maryland-Eastern Shore Hawks",
+      "home_rank": 213,
+      "away_rank": 360,
+      "home_conf": "CAA",
+      "away_conf": "MEAC",
+      "neutral": false,
+      "book_spread": -17.5,
+      "books": {
+        "ESPN": -17.5,
+        "DK": -17.5,
+        "MGM": -17.5,
+        "BR": -17.5,
+        "FD": -17.5
+      },
+      "proj_spread": -14.1,
+      "proj_score": "Maryland Eastern Shore 58, Stony Brook 72",
+      "poss": 63.2,
+      "diff": -3.4,
+      "pick": "Maryland Eastern Shore",
+      "best_line": {
+        "point": 17.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.86,
+      "mkt_home_wp": 0.923,
+      "model_home_wp": 0.892,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.085,
+      "away_luck": -0.036,
+      "proj_total": 130.7,
+      "proj_home_pts": 72.4,
+      "proj_away_pts": 58.3,
+      "imp_home": 74.0,
+      "imp_away": 56.5,
+      "book_total": 130.5,
+      "totals_books": {
+        "ESPN": 130.5,
+        "DK": 130.5,
+        "MGM": 130.5,
+        "BR": 129.5,
+        "FD": 130.5
+      },
+      "tot_diff": 0.2,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 129.5,
+        "price": -115,
+        "book": "BR"
+      },
+      "ml_home": -2800,
+      "ml_away": 1100,
+      "ml_edge": 0.031,
+      "conf_prob": 0.556,
+      "conf_greens": [
+        "road",
+        "dog",
+        "mid_spread"
       ],
-      "confidence": "No chance",
-      "opened_spread": -27.5
+      "conf_reds": [],
+      "confidence": "Medium",
+      "opened_spread": -18.5
     },
     {
       "id": "dff2d965dcd6eaf286ec34a1be7bb4ec",
@@ -1246,12 +1363,12 @@
       "pick": "New Hampshire",
       "best_line": {
         "point": 5.5,
-        "price": -105,
+        "price": -110,
         "book": "ESPN"
       },
       "kp_home_wp": 0.432,
-      "mkt_home_wp": 0.346,
-      "model_home_wp": 0.389,
+      "mkt_home_wp": 0.344,
+      "model_home_wp": 0.388,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.064,
@@ -1278,91 +1395,85 @@
       },
       "ml_home": 180,
       "ml_away": -218,
-      "ml_edge": 0.043,
+      "ml_edge": 0.044,
       "conf_prob": 0.554,
       "conf_greens": [
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home"
-      ],
-      "confidence": "No chance",
+      "conf_reds": [],
+      "confidence": "Low",
       "opened_spread": 5.5
     },
     {
-      "id": "61b5939257ad361b67d57a8cdb49c231",
+      "id": "ee847772b19f78893a19acaebdfd4906",
       "tip": "7:00 PM",
       "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Dayton",
-      "away": "Loyola MD",
-      "home_raw": "Dayton Flyers",
-      "away_raw": "Loyola (MD) Greyhounds",
-      "home_rank": 112,
-      "away_rank": 352,
-      "home_conf": "A10",
-      "away_conf": "PL",
+      "home": "Lamar",
+      "away": "Louisiana Monroe",
+      "home_raw": "Lamar Cardinals",
+      "away_raw": "UL Monroe Warhawks",
+      "home_rank": 161,
+      "away_rank": 335,
+      "home_conf": "Slnd",
+      "away_conf": "SB",
       "neutral": false,
-      "book_spread": -22.5,
+      "book_spread": -17.5,
       "books": {
-        "ESPN": -22.5,
-        "DK": -22.5,
-        "MGM": -22.5,
-        "BR": -23.5,
-        "FD": -22.5
+        "ESPN": -17.5,
+        "DK": -17.5,
+        "MGM": -17.5,
+        "FD": -17.5,
+        "BR": -16.5
       },
-      "proj_spread": -19.2,
-      "proj_score": "Loyola MD 59, Dayton 78",
-      "poss": 66.2,
+      "proj_spread": -14.2,
+      "proj_score": "Louisiana Monroe 71, Lamar 85",
+      "poss": 71.7,
       "diff": -3.3,
-      "pick": "Loyola MD",
+      "pick": "Louisiana Monroe",
       "best_line": {
-        "point": 23.5,
-        "price": -109,
-        "book": "BR"
-      },
-      "kp_home_wp": 0.93,
-      "mkt_home_wp": 0.961,
-      "model_home_wp": 0.945,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.039,
-      "away_luck": -0.081,
-      "proj_total": 136.8,
-      "proj_home_pts": 78.0,
-      "proj_away_pts": 58.8,
-      "imp_home": 81.0,
-      "imp_away": 58.5,
-      "book_total": 139.5,
-      "totals_books": {
-        "ESPN": 139.5,
-        "DK": 139.5,
-        "MGM": 139.5,
-        "BR": 139.5,
-        "FD": 139.5
-      },
-      "tot_diff": -2.7,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 139.5,
+        "point": 17.5,
         "price": -115,
         "book": "ESPN"
       },
-      "ml_home": -9500.0,
-      "ml_away": 2250.0,
-      "ml_edge": 0.015,
+      "kp_home_wp": 0.863,
+      "mkt_home_wp": 0.917,
+      "model_home_wp": 0.89,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.26,
+      "away_luck": -0.046,
+      "proj_total": 156.4,
+      "proj_home_pts": 85.3,
+      "proj_away_pts": 71.1,
+      "imp_home": 90.0,
+      "imp_away": 72.5,
+      "book_total": 162.5,
+      "totals_books": {
+        "ESPN": 162.5,
+        "DK": 162.5,
+        "MGM": 162.5,
+        "FD": 161.5,
+        "BR": 161.5
+      },
+      "tot_diff": -6.1,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 162.5,
+        "price": -120,
+        "book": "ESPN"
+      },
+      "ml_home": -2100,
+      "ml_away": 1100,
+      "ml_edge": 0.027,
       "conf_prob": 0.554,
       "conf_greens": [
-        "big_pick",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
-      "conf_reds": [
-        "mid_gap"
-      ],
-      "confidence": "No chance",
-      "opened_spread": -22.5
+      "conf_reds": [],
+      "confidence": "Medium",
+      "opened_spread": -16.5
     },
     {
       "id": "f13f259e5da189c34f3cce02c303fdc2",
@@ -1409,7 +1520,7 @@
       "imp_away": 78.5,
       "book_total": 158.5,
       "totals_books": {
-        "ESPN": 158.5,
+        "ESPN": 157.5,
         "DK": 158.5,
         "MGM": 158.5,
         "BR": 158.5,
@@ -1420,7 +1531,7 @@
       "ou_best": {
         "point": 158.5,
         "price": -115,
-        "book": "ESPN"
+        "book": "DK"
       },
       "ml_home": -113,
       "ml_away": -106,
@@ -1430,102 +1541,9 @@
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick"
-      ],
-      "confidence": "No chance",
+      "conf_reds": [],
+      "confidence": "Medium",
       "opened_spread": -1.5
-    },
-    {
-      "id": "ede5e9b82fd414576185d27d58022d35",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Manhattan",
-      "away": "Saint Peter's",
-      "home_raw": "Manhattan Jaspers",
-      "away_raw": "Saint Peter's Peacocks",
-      "home_rank": 315,
-      "away_rank": 351,
-      "home_conf": "MC",
-      "away_conf": "MC",
-      "neutral": false,
-      "book_spread": -4.5,
-      "books": {
-        "FD": -4.5,
-        "ESPN": -4.5,
-        "DK": -4.5,
-        "MGM": -4.5,
-        "BR": -4.5
-      },
-      "proj_spread": -7.6,
-      "proj_score": "Saint Peter's 57, Manhattan 65",
-      "poss": 62.4,
-      "diff": 3.1,
-      "pick": "Manhattan",
-      "best_line": {
-        "point": -4.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.72,
-      "mkt_home_wp": 0.64,
-      "model_home_wp": 0.68,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.02,
-      "away_luck": -0.077,
-      "proj_total": 121.6,
-      "proj_home_pts": 64.6,
-      "proj_away_pts": 57.0,
-      "imp_home": 66.5,
-      "imp_away": 62.0,
-      "book_total": 128.5,
-      "totals_books": {
-        "FD": 128.5,
-        "ESPN": 128.5,
-        "DK": 129.5,
-        "MGM": 129.5,
-        "BR": 128.5
-      },
-      "tot_diff": -6.9,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 129.5,
-        "price": -113,
-        "book": "DK"
-      },
-      "ml_home": -198,
-      "ml_away": 165,
-      "ml_edge": 0.04,
-      "conf_prob": 0.551,
-      "conf_greens": [],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home",
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "top_plays": [
-        {
-          "type": "Moneyline",
-          "side": "Manhattan",
-          "line": null,
-          "price": -198,
-          "book": "median",
-          "prob": 0.68,
-          "be": 0.664,
-          "why": "Model 68% vs. market 64%",
-          "game": "ede5e9b82fd414576185d27d58022d35",
-          "matchup": "Saint Peter's @ Manhattan",
-          "tip": "7:00 PM",
-          "neutral": false,
-          "same_game": false
-        }
-      ],
-      "opened_spread": -4.5
     },
     {
       "id": "dd384d568ec7a3b3d2346ee81b5077af",
@@ -1555,12 +1573,12 @@
       "pick": "Houston Christian",
       "best_line": {
         "point": 1.5,
-        "price": -120,
+        "price": -115,
         "book": "ESPN"
       },
       "kp_home_wp": 0.452,
-      "mkt_home_wp": 0.523,
-      "model_home_wp": 0.488,
+      "mkt_home_wp": 0.526,
+      "model_home_wp": 0.489,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.046,
@@ -1568,36 +1586,33 @@
       "proj_total": 133.0,
       "proj_home_pts": 65.7,
       "proj_away_pts": 67.3,
-      "imp_home": 65.5,
-      "imp_away": 64.0,
-      "book_total": 129.5,
+      "imp_home": 66.0,
+      "imp_away": 64.5,
+      "book_total": 130.5,
       "totals_books": {
         "ESPN": 129.5,
         "DK": 129.5,
         "MGM": 130.5,
-        "FD": 128.5,
+        "FD": 130.5,
         "BR": 130.5
       },
-      "tot_diff": 3.5,
+      "tot_diff": 2.5,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 128.5,
+        "point": 129.5,
         "price": -115,
-        "book": "FD"
+        "book": "ESPN"
       },
       "ml_home": -120,
       "ml_away": 100,
-      "ml_edge": 0.036,
+      "ml_edge": 0.037,
       "conf_prob": 0.551,
       "conf_greens": [
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick"
-      ],
-      "confidence": "No chance",
+      "conf_reds": [],
+      "confidence": "Medium",
       "opened_spread": -1.5
     },
     {
@@ -1619,7 +1634,7 @@
         "DK": -18.5,
         "MGM": -18.5,
         "FD": -18.5,
-        "BR": -18.5
+        "BR": -17.5
       },
       "proj_spread": -21.5,
       "proj_score": "West Florida 68, South Florida 90",
@@ -1627,13 +1642,13 @@
       "diff": 3.0,
       "pick": "South Florida",
       "best_line": {
-        "point": -18.5,
+        "point": -17.5,
         "price": -110,
-        "book": "ESPN"
+        "book": "BR"
       },
       "kp_home_wp": 0.951,
-      "mkt_home_wp": 0.93,
-      "model_home_wp": 0.94,
+      "mkt_home_wp": 0.924,
+      "model_home_wp": 0.938,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.111,
@@ -1658,180 +1673,88 @@
         "price": -110,
         "book": "ESPN"
       },
-      "ml_home": -3335,
+      "ml_home": -2500,
       "ml_away": 1200,
-      "ml_edge": 0.011,
+      "ml_edge": 0.013,
       "conf_prob": 0.549,
-      "conf_greens": [],
+      "conf_greens": [
+        "mid_spread"
+      ],
       "conf_reds": [
-        "mid_gap",
-        "comp_pick",
-        "home",
         "fav"
       ],
       "confidence": "No chance",
       "opened_spread": -18.5
     },
     {
-      "id": "5846bfa8bdc8537f95d434dece96e9db",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "High Point",
-      "away": "George Mason",
-      "home_raw": "High Point Panthers",
-      "away_raw": "George Mason Patriots",
-      "home_rank": 63,
-      "away_rank": 92,
-      "home_conf": "BSth",
-      "away_conf": "A10",
+      "id": "00c2b680896ce5300f62dfb56da08ae3",
+      "tip": "8:00 PM",
+      "tip_iso": "2026-12-03T01:00:00+00:00",
+      "home": "Eastern Illinois",
+      "away": "Illinois St.",
+      "home_raw": "Eastern Illinois Panthers",
+      "away_raw": "Illinois St Redbirds",
+      "home_rank": 357,
+      "away_rank": 104,
+      "home_conf": "OVC",
+      "away_conf": "MVC",
       "neutral": false,
-      "book_spread": -3.5,
+      "book_spread": 18.5,
       "books": {
-        "ESPN": -3.5,
-        "DK": -3.5,
-        "MGM": -3.5,
-        "BR": -3.5,
-        "FD": -3.5
+        "FD": 18.5,
+        "DK": 18.5,
+        "ESPN": 18.5,
+        "MGM": 17.5,
+        "BR": 17.5
       },
-      "proj_spread": -5.9,
-      "proj_score": "George Mason 67, High Point 73",
-      "poss": 66.9,
-      "diff": 2.4,
-      "pick": "High Point",
+      "proj_spread": 15.6,
+      "proj_score": "Illinois St. 80, Eastern Illinois 65",
+      "poss": 64.8,
+      "diff": 2.9,
+      "pick": "Eastern Illinois",
       "best_line": {
-        "point": -3.5,
+        "point": 18.5,
+        "price": -120,
+        "book": "FD"
+      },
+      "kp_home_wp": 0.115,
+      "mkt_home_wp": 0.073,
+      "model_home_wp": 0.094,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.059,
+      "away_luck": -0.189,
+      "proj_total": 145.0,
+      "proj_home_pts": 64.7,
+      "proj_away_pts": 80.3,
+      "imp_home": 61.0,
+      "imp_away": 79.5,
+      "book_total": 140.5,
+      "totals_books": {
+        "FD": 139.5,
+        "DK": 140.5,
+        "ESPN": 140.5,
+        "MGM": 139.5,
+        "BR": 140.5
+      },
+      "tot_diff": 4.5,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 139.5,
         "price": -110,
-        "book": "ESPN"
+        "book": "FD"
       },
-      "kp_home_wp": 0.674,
-      "mkt_home_wp": 0.604,
-      "model_home_wp": 0.639,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.031,
-      "away_luck": -0.058,
-      "proj_total": 140.2,
-      "proj_home_pts": 73.0,
-      "proj_away_pts": 67.2,
-      "imp_home": 74.5,
-      "imp_away": 71.0,
-      "book_total": 145.5,
-      "totals_books": {
-        "ESPN": 145.5,
-        "DK": 145.5,
-        "MGM": 145.5,
-        "BR": 145.5,
-        "FD": 145.5
-      },
-      "tot_diff": -5.3,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 145.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "ml_home": -175,
-      "ml_away": 142,
-      "ml_edge": 0.035,
-      "conf_prob": 0.54,
-      "conf_greens": [],
-      "conf_reds": [
-        "mid_gap",
-        "home",
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "top_plays": [
-        {
-          "type": "Moneyline",
-          "side": "High Point",
-          "line": null,
-          "price": -175,
-          "book": "median",
-          "prob": 0.639,
-          "be": 0.636,
-          "why": "Model 64% vs. market 60%",
-          "game": "5846bfa8bdc8537f95d434dece96e9db",
-          "matchup": "George Mason @ High Point",
-          "tip": "7:00 PM",
-          "neutral": false,
-          "same_game": false
-        }
-      ],
-      "opened_spread": -3.5
-    },
-    {
-      "id": "ee847772b19f78893a19acaebdfd4906",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Lamar",
-      "away": "Louisiana Monroe",
-      "home_raw": "Lamar Cardinals",
-      "away_raw": "UL Monroe Warhawks",
-      "home_rank": 161,
-      "away_rank": 335,
-      "home_conf": "Slnd",
-      "away_conf": "SB",
-      "neutral": false,
-      "book_spread": -16.5,
-      "books": {
-        "ESPN": -16.5,
-        "DK": -16.5,
-        "MGM": -16.5,
-        "FD": -16.5,
-        "BR": -15.5
-      },
-      "proj_spread": -14.2,
-      "proj_score": "Louisiana Monroe 71, Lamar 85",
-      "poss": 71.7,
-      "diff": -2.3,
-      "pick": "Louisiana Monroe",
-      "best_line": {
-        "point": 16.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.863,
-      "mkt_home_wp": 0.909,
-      "model_home_wp": 0.886,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.26,
-      "away_luck": -0.046,
-      "proj_total": 156.4,
-      "proj_home_pts": 85.3,
-      "proj_away_pts": 71.1,
-      "imp_home": 89.5,
-      "imp_away": 73.0,
-      "book_total": 162.5,
-      "totals_books": {
-        "ESPN": 162.5,
-        "DK": 163.5,
-        "MGM": 162.5,
-        "FD": 162.5,
-        "BR": 161.5
-      },
-      "tot_diff": -6.1,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 163.5,
-        "price": -112,
-        "book": "DK"
-      },
-      "ml_home": -2000,
-      "ml_away": 950,
-      "ml_edge": 0.023,
-      "conf_prob": 0.538,
+      "ml_home": 1200,
+      "ml_away": -3000,
+      "ml_edge": 0.021,
+      "conf_prob": 0.548,
       "conf_greens": [
-        "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
-      "conf_reds": [
-        "mid_gap"
-      ],
-      "confidence": "No chance",
-      "opened_spread": -16.5
+      "conf_reds": [],
+      "confidence": "Medium",
+      "opened_spread": 17.5
     },
     {
       "id": "e1a30cd5b553a0af53f3049fb4a5234e",
@@ -1851,7 +1774,7 @@
         "ESPN": -1.5,
         "DK": -1.5,
         "MGM": -1.5,
-        "BR": -0.5,
+        "BR": -1.5,
         "FD": -1.5
       },
       "proj_spread": 0.8,
@@ -1865,8 +1788,8 @@
         "book": "ESPN"
       },
       "kp_home_wp": 0.476,
-      "mkt_home_wp": 0.518,
-      "model_home_wp": 0.497,
+      "mkt_home_wp": 0.525,
+      "model_home_wp": 0.501,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.006,
@@ -1874,35 +1797,33 @@
       "proj_total": 134.4,
       "proj_home_pts": 66.8,
       "proj_away_pts": 67.6,
-      "imp_home": 66.5,
-      "imp_away": 65.0,
-      "book_total": 131.5,
+      "imp_home": 67.0,
+      "imp_away": 65.5,
+      "book_total": 132.5,
       "totals_books": {
-        "ESPN": 131.5,
-        "DK": 131.5,
-        "MGM": 131.5,
-        "BR": 130.5,
+        "ESPN": 132.5,
+        "DK": 132.5,
+        "MGM": 132.5,
+        "BR": 131.5,
         "FD": 132.5
       },
-      "tot_diff": 2.9,
+      "tot_diff": 1.9,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 130.5,
-        "price": -107,
+        "point": 131.5,
+        "price": -106,
         "book": "BR"
       },
       "ml_home": -120,
       "ml_away": 100,
-      "ml_edge": 0.021,
+      "ml_edge": 0.024,
       "conf_prob": 0.538,
       "conf_greens": [
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap"
-      ],
-      "confidence": "No chance",
+      "conf_reds": [],
+      "confidence": "Medium",
       "opened_spread": -1.5
     },
     {
@@ -1971,10 +1892,8 @@
         "road",
         "dog"
       ],
-      "conf_reds": [
-        "mid_gap"
-      ],
-      "confidence": "No chance",
+      "conf_reds": [],
+      "confidence": "Medium",
       "opened_spread": -1.5
     },
     {
@@ -1994,7 +1913,7 @@
       "books": {
         "FD": -12.5,
         "DK": -12.5,
-        "ESPN": -13.5,
+        "ESPN": -12.5,
         "MGM": -12.5,
         "BR": -12.5
       },
@@ -2004,13 +1923,13 @@
       "diff": -1.9,
       "pick": "Ball St.",
       "best_line": {
-        "point": 13.5,
-        "price": -115,
-        "book": "ESPN"
+        "point": 12.5,
+        "price": -108,
+        "book": "FD"
       },
       "kp_home_wp": 0.792,
-      "mkt_home_wp": 0.867,
-      "model_home_wp": 0.829,
+      "mkt_home_wp": 0.862,
+      "model_home_wp": 0.827,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.124,
@@ -2023,8 +1942,8 @@
       "book_total": 137.5,
       "totals_books": {
         "FD": 137.5,
-        "DK": 136.5,
-        "ESPN": 136.5,
+        "DK": 137.5,
+        "ESPN": 137.5,
         "MGM": 137.5,
         "BR": 137.5
       },
@@ -2035,88 +1954,19 @@
         "price": -105,
         "book": "FD"
       },
-      "ml_home": -950,
-      "ml_away": 625,
-      "ml_edge": 0.038,
+      "ml_home": -910,
+      "ml_away": 600,
+      "ml_edge": 0.035,
       "conf_prob": 0.531,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -12.5
-    },
-    {
-      "id": "00c2b680896ce5300f62dfb56da08ae3",
-      "tip": "8:00 PM",
-      "tip_iso": "2026-12-03T01:00:00+00:00",
-      "home": "Eastern Illinois",
-      "away": "Illinois St.",
-      "home_raw": "Eastern Illinois Panthers",
-      "away_raw": "Illinois St Redbirds",
-      "home_rank": 357,
-      "away_rank": 104,
-      "home_conf": "OVC",
-      "away_conf": "MVC",
-      "neutral": false,
-      "book_spread": 17.5,
-      "books": {
-        "FD": 18.5,
-        "DK": 17.5,
-        "ESPN": 18.5,
-        "MGM": 17.5,
-        "BR": 17.5
-      },
-      "proj_spread": 15.6,
-      "proj_score": "Illinois St. 80, Eastern Illinois 65",
-      "poss": 64.8,
-      "diff": 1.9,
-      "pick": "Eastern Illinois",
-      "best_line": {
-        "point": 18.5,
-        "price": -120,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.115,
-      "mkt_home_wp": 0.074,
-      "model_home_wp": 0.094,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.059,
-      "away_luck": -0.189,
-      "proj_total": 145.0,
-      "proj_home_pts": 64.7,
-      "proj_away_pts": 80.3,
-      "imp_home": 61.5,
-      "imp_away": 79.0,
-      "book_total": 140.5,
-      "totals_books": {
-        "FD": 140.5,
-        "DK": 140.5,
-        "ESPN": 141.5,
-        "MGM": 140.5,
-        "BR": 140.5
-      },
-      "tot_diff": 4.5,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 140.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": 1200,
-      "ml_away": -3000,
-      "ml_edge": 0.021,
-      "conf_prob": 0.531,
-      "conf_greens": [
-        "dog"
-      ],
-      "conf_reds": [
-        "home"
-      ],
-      "confidence": "No chance",
-      "opened_spread": 17.5
     },
     {
       "id": "31c1e98a02f489f37ce6a70685e5e085",
@@ -2150,8 +2000,8 @@
         "book": "ESPN"
       },
       "kp_home_wp": 0.68,
-      "mkt_home_wp": 0.649,
-      "model_home_wp": 0.664,
+      "mkt_home_wp": 0.65,
+      "model_home_wp": 0.665,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.166,
@@ -2163,31 +2013,105 @@
       "imp_away": 76.0,
       "book_total": 156.5,
       "totals_books": {
-        "ESPN": 154.5,
+        "ESPN": 156.5,
         "DK": 156.5,
         "MGM": 156.5,
-        "BR": 155.5,
+        "BR": 156.5,
         "FD": 156.5
       },
       "tot_diff": 4.0,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 154.5,
+        "point": 156.5,
         "price": -115,
         "book": "ESPN"
       },
       "ml_home": -210,
-      "ml_away": 170,
+      "ml_away": 175,
       "ml_edge": 0.015,
       "conf_prob": 0.527,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
       "confidence": "No chance",
       "opened_spread": -4.5
+    },
+    {
+      "id": "d1397f6836338d80ac362c9e85b28c8e",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "USC Upstate",
+      "away": "Georgia Southern",
+      "home_raw": "South Carolina Upstate Spartans",
+      "away_raw": "Georgia Southern Eagles",
+      "home_rank": 354,
+      "away_rank": 271,
+      "home_conf": "BSth",
+      "away_conf": "SB",
+      "neutral": false,
+      "book_spread": 3.5,
+      "books": {
+        "ESPN": 3.5,
+        "DK": 3.5,
+        "MGM": 3.5,
+        "FD": 4.5,
+        "BR": 4.5
+      },
+      "proj_spread": 5.1,
+      "proj_score": "Georgia Southern 79, USC Upstate 74",
+      "poss": 71.4,
+      "diff": -1.6,
+      "pick": "Georgia Southern",
+      "best_line": {
+        "point": -3.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.347,
+      "mkt_home_wp": 0.372,
+      "model_home_wp": 0.36,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.004,
+      "away_luck": -0.006,
+      "proj_total": 152.1,
+      "proj_home_pts": 73.5,
+      "proj_away_pts": 78.6,
+      "imp_home": 76.0,
+      "imp_away": 79.5,
+      "book_total": 155.5,
+      "totals_books": {
+        "ESPN": 156.5,
+        "DK": 155.5,
+        "MGM": 155.5,
+        "FD": 155.5,
+        "BR": 156.5
+      },
+      "tot_diff": -3.4,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 156.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": 154,
+      "ml_away": -190,
+      "ml_edge": 0.013,
+      "conf_prob": 0.527,
+      "conf_greens": [
+        "small_gap",
+        "road"
+      ],
+      "conf_reds": [
+        "fav",
+        "short_fav"
+      ],
+      "confidence": "No chance",
+      "opened_spread": 4.5
     },
     {
       "id": "c7c88c00f1e94265471ff291a2c303b3",
@@ -2217,12 +2141,12 @@
       "pick": "Winthrop",
       "best_line": {
         "point": -1.5,
-        "price": -105,
+        "price": -110,
         "book": "ESPN"
       },
       "kp_home_wp": 0.408,
-      "mkt_home_wp": 0.468,
-      "model_home_wp": 0.438,
+      "mkt_home_wp": 0.47,
+      "model_home_wp": 0.439,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.019,
@@ -2230,28 +2154,29 @@
       "proj_total": 161.3,
       "proj_home_pts": 79.1,
       "proj_away_pts": 82.2,
-      "imp_home": 79.5,
-      "imp_away": 81.0,
-      "book_total": 160.5,
+      "imp_home": 78.0,
+      "imp_away": 79.5,
+      "book_total": 157.5,
       "totals_books": {
-        "ESPN": 160.5,
-        "DK": 160.5,
-        "MGM": 160.5,
-        "FD": 161.5,
-        "BR": 160.5
+        "ESPN": 157.5,
+        "DK": 157.5,
+        "MGM": 157.5,
+        "FD": 158.5,
+        "BR": 158.5
       },
-      "tot_diff": 0.8,
+      "tot_diff": 3.8,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 160.5,
-        "price": -110,
+        "point": 157.5,
+        "price": -105,
         "book": "ESPN"
       },
       "ml_home": 102,
-      "ml_away": -122,
-      "ml_edge": 0.03,
+      "ml_away": -125,
+      "ml_edge": 0.031,
       "conf_prob": 0.525,
       "conf_greens": [
+        "small_gap",
         "road"
       ],
       "conf_reds": [
@@ -2260,6 +2185,95 @@
       ],
       "confidence": "No chance",
       "opened_spread": 1.5
+    },
+    {
+      "id": "5846bfa8bdc8537f95d434dece96e9db",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "High Point",
+      "away": "George Mason",
+      "home_raw": "High Point Panthers",
+      "away_raw": "George Mason Patriots",
+      "home_rank": 63,
+      "away_rank": 92,
+      "home_conf": "BSth",
+      "away_conf": "A10",
+      "neutral": false,
+      "book_spread": -4.5,
+      "books": {
+        "ESPN": -4.5,
+        "DK": -4.5,
+        "MGM": -4.5,
+        "BR": -3.5,
+        "FD": -4.5
+      },
+      "proj_spread": -5.9,
+      "proj_score": "George Mason 67, High Point 73",
+      "poss": 66.9,
+      "diff": 1.4,
+      "pick": "High Point",
+      "best_line": {
+        "point": -3.5,
+        "price": -113,
+        "book": "BR"
+      },
+      "kp_home_wp": 0.674,
+      "mkt_home_wp": 0.625,
+      "model_home_wp": 0.649,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.031,
+      "away_luck": -0.058,
+      "proj_total": 140.2,
+      "proj_home_pts": 73.0,
+      "proj_away_pts": 67.2,
+      "imp_home": 75.0,
+      "imp_away": 70.5,
+      "book_total": 145.5,
+      "totals_books": {
+        "ESPN": 145.5,
+        "DK": 144.5,
+        "MGM": 145.5,
+        "BR": 145.5,
+        "FD": 145.5
+      },
+      "tot_diff": -5.3,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 145.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": -190,
+      "ml_away": 155,
+      "ml_edge": 0.024,
+      "conf_prob": 0.523,
+      "conf_greens": [
+        "small_gap"
+      ],
+      "conf_reds": [
+        "fav",
+        "short_fav"
+      ],
+      "confidence": "No chance",
+      "top_plays": [
+        {
+          "type": "Moneyline",
+          "side": "High Point",
+          "line": null,
+          "price": -175,
+          "book": "median",
+          "prob": 0.639,
+          "be": 0.636,
+          "why": "Model 64% vs. market 60%",
+          "game": "5846bfa8bdc8537f95d434dece96e9db",
+          "matchup": "George Mason @ High Point",
+          "tip": "7:00 PM",
+          "neutral": false,
+          "same_game": false
+        }
+      ],
+      "opened_spread": -3.5
     },
     {
       "id": "31277fb3307563a7e2da97160dacf3c0",
@@ -2277,7 +2291,7 @@
       "book_spread": 5.5,
       "books": {
         "DK": 5.5,
-        "FD": 6.5,
+        "FD": 5.5,
         "ESPN": 5.5,
         "MGM": 5.5,
         "BR": 5.5
@@ -2289,12 +2303,12 @@
       "pick": "Vanderbilt",
       "best_line": {
         "point": -5.5,
-        "price": -115,
+        "price": -111,
         "book": "DK"
       },
       "kp_home_wp": 0.298,
-      "mkt_home_wp": 0.316,
-      "model_home_wp": 0.307,
+      "mkt_home_wp": 0.327,
+      "model_home_wp": 0.312,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.034,
@@ -2308,7 +2322,7 @@
       "totals_books": {
         "DK": 152.5,
         "FD": 152.5,
-        "ESPN": 151.5,
+        "ESPN": 152.5,
         "MGM": 151.5,
         "BR": 152.5
       },
@@ -2319,11 +2333,12 @@
         "price": -115,
         "book": "DK"
       },
-      "ml_home": 205,
-      "ml_away": -250,
-      "ml_edge": 0.009,
+      "ml_home": 195,
+      "ml_away": -240,
+      "ml_edge": 0.015,
       "conf_prob": 0.523,
       "conf_greens": [
+        "small_gap",
         "road"
       ],
       "conf_reds": [
@@ -2382,7 +2397,7 @@
         "DK": 155.5,
         "ESPN": 155.5,
         "MGM": 155.5,
-        "BR": 153.5
+        "BR": 154.5
       },
       "tot_diff": -0.1,
       "ou_pick": "Under",
@@ -2395,9 +2410,10 @@
       "ml_away": 176,
       "ml_edge": 0.011,
       "conf_prob": 0.523,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
@@ -2421,7 +2437,7 @@
       "books": {
         "DK": -13.5,
         "FD": -13.5,
-        "ESPN": -13.5,
+        "ESPN": -14.5,
         "MGM": -14.5,
         "BR": -13.5
       },
@@ -2433,11 +2449,11 @@
       "best_line": {
         "point": 14.5,
         "price": -115,
-        "book": "MGM"
+        "book": "ESPN"
       },
       "kp_home_wp": 0.823,
-      "mkt_home_wp": 0.879,
-      "model_home_wp": 0.851,
+      "mkt_home_wp": 0.88,
+      "model_home_wp": 0.852,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.062,
@@ -2462,17 +2478,90 @@
         "price": -111,
         "book": "DK"
       },
-      "ml_home": -1115,
-      "ml_away": 675,
+      "ml_home": -1200,
+      "ml_away": 725,
       "ml_edge": 0.028,
       "conf_prob": 0.523,
       "conf_greens": [
+        "small_gap",
+        "road",
+        "dog",
+        "mid_spread"
+      ],
+      "conf_reds": [],
+      "confidence": "Medium",
+      "opened_spread": -13.5
+    },
+    {
+      "id": "df3ea97ab4f665f8877cebb37e057e9e",
+      "tip": "12:00 PM",
+      "tip_iso": "2026-12-02T17:00:00+00:00",
+      "home": "Memphis",
+      "away": "Jackson St.",
+      "home_raw": "Memphis Tigers",
+      "away_raw": "Jackson St Tigers",
+      "home_rank": 55,
+      "away_rank": 311,
+      "home_conf": "Amer",
+      "away_conf": "SWAC",
+      "neutral": false,
+      "book_spread": -25.5,
+      "books": {
+        "ESPN": -25.5,
+        "DK": -25.5,
+        "BR": -25.5,
+        "MGM": -25.5,
+        "FD": -25.5
+      },
+      "proj_spread": -24.2,
+      "proj_score": "Jackson St. 69, Memphis 93",
+      "poss": 74.4,
+      "diff": -1.3,
+      "pick": "Jackson St.",
+      "best_line": {
+        "point": 25.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.969,
+      "mkt_home_wp": 0.963,
+      "model_home_wp": 0.966,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.148,
+      "away_luck": 0.128,
+      "proj_total": 162.4,
+      "proj_home_pts": 93.3,
+      "proj_away_pts": 69.1,
+      "imp_home": 93.0,
+      "imp_away": 67.5,
+      "book_total": 160.5,
+      "totals_books": {
+        "ESPN": 160.5,
+        "DK": 161.5,
+        "BR": 160.5,
+        "MGM": 160.5,
+        "FD": 160.5
+      },
+      "tot_diff": 1.9,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 160.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "ml_home": -15000.0,
+      "ml_away": 2450.0,
+      "ml_edge": -0.003,
+      "conf_prob": 0.522,
+      "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
       "conf_reds": [],
       "confidence": "Medium",
-      "opened_spread": -13.5
+      "opened_spread": -27.5
     },
     {
       "id": "b907929fdd00ef3bb1cc03617b96f91b",
@@ -2506,8 +2595,8 @@
         "book": "ESPN"
       },
       "kp_home_wp": 0.785,
-      "mkt_home_wp": 0.835,
-      "model_home_wp": 0.81,
+      "mkt_home_wp": 0.84,
+      "model_home_wp": 0.812,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.004,
@@ -2532,13 +2621,15 @@
         "price": -110,
         "book": "ESPN"
       },
-      "ml_home": -670,
-      "ml_away": 475,
-      "ml_edge": 0.025,
+      "ml_home": -700,
+      "ml_away": 500,
+      "ml_edge": 0.028,
       "conf_prob": 0.522,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
@@ -2576,7 +2667,7 @@
         "book": "DK"
       },
       "kp_home_wp": 0.844,
-      "mkt_home_wp": 0.892,
+      "mkt_home_wp": 0.891,
       "model_home_wp": 0.868,
       "ml_min_edge": 0.03,
       "neutral_src": null,
@@ -2593,7 +2684,7 @@
         "ESPN": 151.5,
         "FD": 151.5,
         "MGM": 151.5,
-        "BR": 152.5
+        "BR": 151.5
       },
       "tot_diff": 0.6,
       "ou_pick": "Over",
@@ -2604,11 +2695,13 @@
       },
       "ml_home": -1400,
       "ml_away": 800,
-      "ml_edge": 0.024,
+      "ml_edge": 0.023,
       "conf_prob": 0.522,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
@@ -2646,8 +2739,8 @@
         "book": "FD"
       },
       "kp_home_wp": 0.541,
-      "mkt_home_wp": 0.554,
-      "model_home_wp": 0.547,
+      "mkt_home_wp": 0.556,
+      "model_home_wp": 0.548,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.16,
@@ -2674,9 +2767,10 @@
       },
       "ml_home": -138,
       "ml_away": 115,
-      "ml_edge": 0.006,
+      "ml_edge": 0.007,
       "conf_prob": 0.52,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
@@ -2700,10 +2794,10 @@
       "book_spread": -7.5,
       "books": {
         "DK": -7.5,
-        "FD": -8.5,
+        "FD": -7.5,
         "ESPN": -7.5,
         "MGM": -7.5,
-        "BR": -8.5
+        "BR": -7.5
       },
       "proj_spread": -6.3,
       "proj_score": "Minnesota 63, Michigan St. 70",
@@ -2711,13 +2805,13 @@
       "diff": -1.2,
       "pick": "Minnesota",
       "best_line": {
-        "point": 8.5,
-        "price": -115,
-        "book": "FD"
+        "point": 7.5,
+        "price": -105,
+        "book": "DK"
       },
       "kp_home_wp": 0.686,
-      "mkt_home_wp": 0.756,
-      "model_home_wp": 0.721,
+      "mkt_home_wp": 0.747,
+      "model_home_wp": 0.717,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.065,
@@ -2742,11 +2836,12 @@
         "price": -111,
         "book": "DK"
       },
-      "ml_home": -380,
-      "ml_away": 290,
-      "ml_edge": 0.035,
+      "ml_home": -360,
+      "ml_away": 275,
+      "ml_edge": 0.031,
       "conf_prob": 0.52,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
@@ -2800,8 +2895,8 @@
       "book_total": 155.5,
       "totals_books": {
         "FD": 155.5,
-        "ESPN": 154.5,
-        "DK": 155.5,
+        "ESPN": 155.5,
+        "DK": 154.5,
         "MGM": 155.5,
         "BR": 155.5
       },
@@ -2810,89 +2905,21 @@
       "ou_best": {
         "point": 154.5,
         "price": -115,
-        "book": "ESPN"
+        "book": "DK"
       },
       "ml_home": -850,
       "ml_away": 570,
       "ml_edge": 0.023,
       "conf_prob": 0.52,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -12.5
-    },
-    {
-      "id": "fdb89ea5bfff1603e946a37a0b78e10d",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Northeastern",
-      "away": "Holy Cross",
-      "home_raw": "Northeastern Huskies",
-      "away_raw": "Holy Cross Crusaders",
-      "home_rank": 242,
-      "away_rank": 359,
-      "home_conf": "CAA",
-      "away_conf": "PL",
-      "neutral": false,
-      "book_spread": -15.5,
-      "books": {
-        "ESPN": -14.5,
-        "DK": -15.5,
-        "MGM": -15.5,
-        "FD": -14.5,
-        "BR": -15.5
-      },
-      "proj_spread": -14.4,
-      "proj_score": "Holy Cross 69, Northeastern 83",
-      "poss": 72.7,
-      "diff": -1.1,
-      "pick": "Holy Cross",
-      "best_line": {
-        "point": 15.5,
-        "price": -115,
-        "book": "DK"
-      },
-      "kp_home_wp": 0.866,
-      "mkt_home_wp": 0.9,
-      "model_home_wp": 0.883,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.021,
-      "away_luck": -0.047,
-      "proj_total": 152.2,
-      "proj_home_pts": 83.3,
-      "proj_away_pts": 68.9,
-      "imp_home": 84.5,
-      "imp_away": 69.0,
-      "book_total": 153.5,
-      "totals_books": {
-        "ESPN": 153.5,
-        "DK": 153.5,
-        "MGM": 153.5,
-        "FD": 153.5,
-        "BR": 152.5
-      },
-      "tot_diff": -1.3,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 153.5,
-        "price": -110,
-        "book": "ESPN"
-      },
-      "ml_home": -1450,
-      "ml_away": 850,
-      "ml_edge": 0.017,
-      "conf_prob": 0.518,
-      "conf_greens": [
-        "road",
-        "dog"
-      ],
-      "conf_reds": [],
-      "confidence": "Medium",
-      "opened_spread": -15.5
     },
     {
       "id": "3f1432580a190c0ca5fa76fb2b8e0200",
@@ -2935,20 +2962,20 @@
       "proj_total": 160.0,
       "proj_home_pts": 83.3,
       "proj_away_pts": 76.7,
-      "imp_home": 82.0,
-      "imp_away": 76.5,
-      "book_total": 158.5,
+      "imp_home": 82.5,
+      "imp_away": 77.0,
+      "book_total": 159.5,
       "totals_books": {
-        "FD": 158.5,
+        "FD": 159.5,
         "ESPN": 159.5,
-        "DK": 158.5,
-        "MGM": 158.5,
-        "BR": 158.5
+        "DK": 159.5,
+        "MGM": 159.5,
+        "BR": 159.5
       },
-      "tot_diff": 1.5,
+      "tot_diff": 0.5,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 158.5,
+        "point": 159.5,
         "price": -110,
         "book": "FD"
       },
@@ -2956,9 +2983,10 @@
       "ml_away": 195,
       "ml_edge": 0.009,
       "conf_prob": 0.518,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
@@ -2996,8 +3024,8 @@
         "book": "DK"
       },
       "kp_home_wp": 0.747,
-      "mkt_home_wp": 0.741,
-      "model_home_wp": 0.744,
+      "mkt_home_wp": 0.738,
+      "model_home_wp": 0.743,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.04,
@@ -3024,11 +3052,12 @@
       },
       "ml_home": -340,
       "ml_away": 270,
-      "ml_edge": 0.003,
+      "ml_edge": 0.004,
       "conf_prob": 0.518,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
@@ -3067,8 +3096,8 @@
         "book": "FD"
       },
       "kp_home_wp": 0.81,
-      "mkt_home_wp": 0.857,
-      "model_home_wp": 0.834,
+      "mkt_home_wp": 0.855,
+      "model_home_wp": 0.832,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.095,
@@ -3084,22 +3113,24 @@
         "DK": 160.5,
         "ESPN": 160.5,
         "MGM": 160.5,
-        "BR": 160.5
+        "BR": 159.5
       },
       "tot_diff": 6.1,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 160.5,
+        "point": 159.5,
         "price": -115,
-        "book": "FD"
+        "book": "BR"
       },
-      "ml_home": -900,
-      "ml_away": 575,
-      "ml_edge": 0.023,
+      "ml_home": -820,
+      "ml_away": 550,
+      "ml_edge": 0.022,
       "conf_prob": 0.518,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
@@ -3120,9 +3151,9 @@
       "neutral": false,
       "book_spread": -3.5,
       "books": {
-        "FD": -2.5,
-        "DK": -3.5,
-        "ESPN": -3.5,
+        "FD": -3.5,
+        "DK": -4.5,
+        "ESPN": -4.5,
         "MGM": -3.5,
         "BR": -3.5
       },
@@ -3132,13 +3163,13 @@
       "diff": 0.9,
       "pick": "Kent St.",
       "best_line": {
-        "point": -2.5,
-        "price": -120,
+        "point": -3.5,
+        "price": -110,
         "book": "FD"
       },
       "kp_home_wp": 0.631,
-      "mkt_home_wp": 0.581,
-      "model_home_wp": 0.606,
+      "mkt_home_wp": 0.611,
+      "model_home_wp": 0.621,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.129,
@@ -3163,13 +3194,14 @@
         "price": -113,
         "book": "DK"
       },
-      "ml_home": -155,
-      "ml_away": 125,
-      "ml_edge": 0.025,
+      "ml_home": -180,
+      "ml_away": 145,
+      "ml_edge": 0.01,
       "conf_prob": 0.515,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
@@ -3193,9 +3225,9 @@
       "books": {
         "ESPN": -1.5,
         "DK": -1.5,
-        "MGM": 1.5,
+        "MGM": -1.5,
         "FD": -1.5,
-        "BR": -0.5
+        "BR": -1.5
       },
       "proj_spread": -2.4,
       "proj_score": "Campbell 76, Longwood 79",
@@ -3203,13 +3235,13 @@
       "diff": 0.9,
       "pick": "Longwood",
       "best_line": {
-        "point": 1.5,
-        "price": -118,
-        "book": "MGM"
+        "point": -1.5,
+        "price": 100,
+        "book": "ESPN"
       },
       "kp_home_wp": 0.572,
-      "mkt_home_wp": 0.505,
-      "model_home_wp": 0.539,
+      "mkt_home_wp": 0.513,
+      "model_home_wp": 0.543,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.02,
@@ -3217,30 +3249,31 @@
       "proj_total": 154.9,
       "proj_home_pts": 78.6,
       "proj_away_pts": 76.3,
-      "imp_home": 78.0,
-      "imp_away": 76.5,
-      "book_total": 154.5,
+      "imp_home": 77.5,
+      "imp_away": 76.0,
+      "book_total": 153.5,
       "totals_books": {
         "ESPN": 154.5,
         "DK": 154.5,
-        "MGM": 154.5,
+        "MGM": 153.5,
         "FD": 153.5,
         "BR": 153.5
       },
-      "tot_diff": 0.4,
+      "tot_diff": 1.4,
       "ou_pick": "Over",
       "ou_best": {
         "point": 153.5,
         "price": -115,
-        "book": "FD"
+        "book": "MGM"
       },
-      "ml_home": -112,
-      "ml_away": -108,
-      "ml_edge": 0.033,
+      "ml_home": -115,
+      "ml_away": -104,
+      "ml_edge": 0.029,
       "conf_prob": 0.515,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
@@ -3264,7 +3297,7 @@
       "books": {
         "FD": -4.5,
         "DK": -5.5,
-        "ESPN": -5.5,
+        "ESPN": -4.5,
         "MGM": -5.5,
         "BR": -5.5
       },
@@ -3279,8 +3312,8 @@
         "book": "DK"
       },
       "kp_home_wp": 0.639,
-      "mkt_home_wp": 0.667,
-      "model_home_wp": 0.653,
+      "mkt_home_wp": 0.661,
+      "model_home_wp": 0.65,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.035,
@@ -3306,17 +3339,88 @@
         "book": "FD"
       },
       "ml_home": -225,
-      "ml_away": 190,
-      "ml_edge": 0.014,
+      "ml_away": 185,
+      "ml_edge": 0.011,
       "conf_prob": 0.515,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog",
-        "mid_vs_power"
+        "dog"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -5.5
+    },
+    {
+      "id": "313873fe11a1d53d5bd7012191be870b",
+      "tip": "9:15 PM",
+      "tip_iso": "2026-12-03T02:15:00+00:00",
+      "home": "Miami FL",
+      "away": "Alabama",
+      "home_raw": "Miami Hurricanes",
+      "away_raw": "Alabama Crimson Tide",
+      "home_rank": 16,
+      "away_rank": 30,
+      "home_conf": "ACC",
+      "away_conf": "SEC",
+      "neutral": false,
+      "book_spread": -5.5,
+      "books": {
+        "DK": -5.5,
+        "FD": -6.5,
+        "ESPN": -5.5,
+        "BR": -5.5
+      },
+      "proj_spread": -6.4,
+      "proj_score": "Alabama 80, Miami FL 87",
+      "poss": 76.3,
+      "diff": 0.9,
+      "pick": "Miami FL",
+      "best_line": {
+        "point": -5.5,
+        "price": -111,
+        "book": "DK"
+      },
+      "kp_home_wp": 0.69,
+      "mkt_home_wp": 0.682,
+      "model_home_wp": 0.686,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.056,
+      "away_luck": -0.033,
+      "proj_total": 167.1,
+      "proj_home_pts": 86.8,
+      "proj_away_pts": 80.3,
+      "imp_home": 87.5,
+      "imp_away": 82.0,
+      "book_total": 169.5,
+      "totals_books": {
+        "DK": 169.5,
+        "FD": 169.5,
+        "ESPN": 169.5,
+        "BR": 169.5,
+        "MGM": 168.5
+      },
+      "tot_diff": -2.4,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 169.5,
+        "price": -115,
+        "book": "DK"
+      },
+      "ml_home": -250,
+      "ml_away": 200,
+      "ml_edge": 0.004,
+      "conf_prob": 0.515,
+      "conf_greens": [
+        "small_gap"
+      ],
+      "conf_reds": [
+        "fav",
+        "short_fav"
+      ],
+      "confidence": "No chance",
+      "opened_spread": -6.5
     },
     {
       "id": "20caafb28642d5facde418736bf29eee",
@@ -3350,8 +3454,8 @@
         "book": "DK"
       },
       "kp_home_wp": 0.829,
-      "mkt_home_wp": 0.846,
-      "model_home_wp": 0.838,
+      "mkt_home_wp": 0.841,
+      "model_home_wp": 0.835,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.004,
@@ -3373,20 +3477,93 @@
       "ou_pick": "Under",
       "ou_best": {
         "point": 156.5,
-        "price": -113,
+        "price": -109,
         "book": "DK"
       },
-      "ml_home": -750,
-      "ml_away": 525,
-      "ml_edge": -0.008,
+      "ml_home": -700,
+      "ml_away": 500,
+      "ml_edge": -0.006,
       "conf_prob": 0.515,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap",
+        "mid_spread"
+      ],
       "conf_reds": [
-        "home",
         "fav"
       ],
       "confidence": "No chance",
       "opened_spread": -11.5
+    },
+    {
+      "id": "cfc0f1d190a30be50c8e16e61194e395",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Indiana St.",
+      "away": "SIUE",
+      "home_raw": "Indiana St Sycamores",
+      "away_raw": "SIU-Edwardsville Cougars",
+      "home_rank": 250,
+      "away_rank": 277,
+      "home_conf": "MVC",
+      "away_conf": "OVC",
+      "neutral": false,
+      "book_spread": -5.5,
+      "books": {
+        "FD": -4.5,
+        "ESPN": -5.5,
+        "DK": -5.5,
+        "MGM": -5.5,
+        "BR": -4.5
+      },
+      "proj_spread": -4.7,
+      "proj_score": "SIUE 67, Indiana St. 72",
+      "poss": 66.4,
+      "diff": -0.8,
+      "pick": "SIUE",
+      "best_line": {
+        "point": 5.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.642,
+      "mkt_home_wp": 0.65,
+      "model_home_wp": 0.646,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.157,
+      "away_luck": -0.133,
+      "proj_total": 138.4,
+      "proj_home_pts": 71.6,
+      "proj_away_pts": 66.8,
+      "imp_home": 71.5,
+      "imp_away": 66.0,
+      "book_total": 137.5,
+      "totals_books": {
+        "FD": 138.5,
+        "ESPN": 137.5,
+        "DK": 137.5,
+        "MGM": 137.5,
+        "BR": 137.5
+      },
+      "tot_diff": 0.9,
+      "ou_pick": "Over",
+      "ou_best": {
+        "point": 137.5,
+        "price": -110,
+        "book": "ESPN"
+      },
+      "ml_home": -210,
+      "ml_away": 175,
+      "ml_edge": 0.004,
+      "conf_prob": 0.513,
+      "conf_greens": [
+        "small_gap",
+        "road",
+        "dog"
+      ],
+      "conf_reds": [],
+      "confidence": "Medium",
+      "opened_spread": -4.5
     },
     {
       "id": "9296e15dcfe98d3cb7d3e894564d45fc",
@@ -3407,7 +3584,7 @@
         "DK": -6.5,
         "ESPN": -6.5,
         "MGM": -6.5,
-        "BR": -5.5
+        "BR": -6.5
       },
       "proj_spread": -5.7,
       "proj_score": "Northern Kentucky 71, Oakland 77",
@@ -3420,8 +3597,8 @@
         "book": "FD"
       },
       "kp_home_wp": 0.668,
-      "mkt_home_wp": 0.694,
-      "model_home_wp": 0.681,
+      "mkt_home_wp": 0.701,
+      "model_home_wp": 0.685,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.025,
@@ -3446,87 +3623,18 @@
         "price": -110,
         "book": "FD"
       },
-      "ml_home": -270,
+      "ml_home": -275,
       "ml_away": 220,
-      "ml_edge": 0.013,
+      "ml_edge": 0.016,
       "conf_prob": 0.513,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -6.5
-    },
-    {
-      "id": "d845347b8ec51713726e8f590e777646",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Ohio",
-      "away": "Toledo",
-      "home_raw": "Ohio Bobcats",
-      "away_raw": "Toledo Rockets",
-      "home_rank": 159,
-      "away_rank": 154,
-      "home_conf": "MAC",
-      "away_conf": "MAC",
-      "neutral": false,
-      "book_spread": -3.5,
-      "books": {
-        "FD": -3.5,
-        "DK": -2.5,
-        "ESPN": -2.5,
-        "MGM": -3.5,
-        "BR": -3.5
-      },
-      "proj_spread": -2.8,
-      "proj_score": "Toledo 77, Ohio 80",
-      "poss": 70.8,
-      "diff": -0.7,
-      "pick": "Toledo",
-      "best_line": {
-        "point": 3.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.585,
-      "mkt_home_wp": 0.593,
-      "model_home_wp": 0.589,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.138,
-      "away_luck": 0.021,
-      "proj_total": 156.9,
-      "proj_home_pts": 79.8,
-      "proj_away_pts": 77.1,
-      "imp_home": 81.5,
-      "imp_away": 78.0,
-      "book_total": 159.5,
-      "totals_books": {
-        "FD": 159.5,
-        "DK": 159.5,
-        "ESPN": 160.5,
-        "MGM": 159.5,
-        "BR": 159.5
-      },
-      "tot_diff": -2.6,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 160.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "ml_home": -160,
-      "ml_away": 135,
-      "ml_edge": 0.004,
-      "conf_prob": 0.512,
-      "conf_greens": [
-        "road",
-        "dog"
-      ],
-      "conf_reds": [],
-      "confidence": "Medium",
-      "opened_spread": -3.5
     },
     {
       "id": "8ec7138a8be130e3cbf0dc167bdceb75",
@@ -3556,12 +3664,12 @@
       "pick": "Buffalo",
       "best_line": {
         "point": 7.5,
-        "price": -105,
+        "price": -114,
         "book": "FD"
       },
       "kp_home_wp": 0.703,
-      "mkt_home_wp": 0.742,
-      "model_home_wp": 0.723,
+      "mkt_home_wp": 0.737,
+      "model_home_wp": 0.72,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.037,
@@ -3576,7 +3684,6 @@
         "FD": 147.5,
         "DK": 148.5,
         "ESPN": 147.5,
-        "MGM": 147.5,
         "BR": 147.5
       },
       "tot_diff": -1.6,
@@ -3586,159 +3693,18 @@
         "price": -115,
         "book": "DK"
       },
-      "ml_home": -345,
-      "ml_away": 275,
-      "ml_edge": 0.02,
+      "ml_home": -340,
+      "ml_away": 270,
+      "ml_edge": 0.017,
       "conf_prob": 0.51,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -7.5
-    },
-    {
-      "id": "d1397f6836338d80ac362c9e85b28c8e",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "USC Upstate",
-      "away": "Georgia Southern",
-      "home_raw": "South Carolina Upstate Spartans",
-      "away_raw": "Georgia Southern Eagles",
-      "home_rank": 354,
-      "away_rank": 271,
-      "home_conf": "BSth",
-      "away_conf": "SB",
-      "neutral": false,
-      "book_spread": 4.5,
-      "books": {
-        "ESPN": 4.5,
-        "DK": 4.5,
-        "MGM": 4.5,
-        "FD": 4.5,
-        "BR": 4.5
-      },
-      "proj_spread": 5.1,
-      "proj_score": "Georgia Southern 79, USC Upstate 74",
-      "poss": 71.4,
-      "diff": -0.6,
-      "pick": "Georgia Southern",
-      "best_line": {
-        "point": -4.5,
-        "price": -110,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.347,
-      "mkt_home_wp": 0.36,
-      "model_home_wp": 0.354,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.004,
-      "away_luck": -0.006,
-      "proj_total": 152.1,
-      "proj_home_pts": 73.5,
-      "proj_away_pts": 78.6,
-      "imp_home": 74.5,
-      "imp_away": 79.0,
-      "book_total": 153.5,
-      "totals_books": {
-        "ESPN": 154.5,
-        "DK": 154.5,
-        "MGM": 153.5,
-        "FD": 153.5,
-        "BR": 153.5
-      },
-      "tot_diff": -1.4,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 154.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "ml_home": 165,
-      "ml_away": -200,
-      "ml_edge": 0.007,
-      "conf_prob": 0.51,
-      "conf_greens": [
-        "road"
-      ],
-      "conf_reds": [
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "opened_spread": 4.5
-    },
-    {
-      "id": "6dc78ff8cc0da7ff4ed0f912601182e7",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Illinois Chicago",
-      "away": "Valparaiso",
-      "home_raw": "UIC Flames",
-      "away_raw": "Valparaiso Beacons",
-      "home_rank": 135,
-      "away_rank": 144,
-      "home_conf": "MVC",
-      "away_conf": "MVC",
-      "neutral": false,
-      "book_spread": -4.5,
-      "books": {
-        "FD": -4.5,
-        "DK": -4.5,
-        "ESPN": -5.5,
-        "MGM": -4.5,
-        "BR": -4.5
-      },
-      "proj_spread": -3.9,
-      "proj_score": "Valparaiso 68, Illinois Chicago 72",
-      "poss": 65.0,
-      "diff": -0.6,
-      "pick": "Valparaiso",
-      "best_line": {
-        "point": 5.5,
-        "price": -120,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.619,
-      "mkt_home_wp": 0.639,
-      "model_home_wp": 0.629,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.011,
-      "away_luck": 0.074,
-      "proj_total": 140.3,
-      "proj_home_pts": 72.1,
-      "proj_away_pts": 68.2,
-      "imp_home": 73.0,
-      "imp_away": 68.5,
-      "book_total": 141.5,
-      "totals_books": {
-        "FD": 141.5,
-        "DK": 141.5,
-        "ESPN": 141.5,
-        "MGM": 141.5,
-        "BR": 140.5
-      },
-      "tot_diff": -1.2,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 141.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": -198,
-      "ml_away": 164,
-      "ml_edge": 0.01,
-      "conf_prob": 0.51,
-      "conf_greens": [
-        "road",
-        "dog"
-      ],
-      "conf_reds": [],
-      "confidence": "Medium",
-      "opened_spread": -4.5
     },
     {
       "id": "3df6ca1b311fd2979f6503990efc3fb7",
@@ -3772,8 +3738,8 @@
         "book": "ESPN"
       },
       "kp_home_wp": 0.733,
-      "mkt_home_wp": 0.747,
-      "model_home_wp": 0.74,
+      "mkt_home_wp": 0.741,
+      "model_home_wp": 0.737,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.09,
@@ -3781,30 +3747,31 @@
       "proj_total": 159.7,
       "proj_home_pts": 83.9,
       "proj_away_pts": 75.8,
-      "imp_home": 82.5,
-      "imp_away": 75.0,
-      "book_total": 157.5,
+      "imp_home": 83.0,
+      "imp_away": 75.5,
+      "book_total": 158.5,
       "totals_books": {
-        "ESPN": 157.5,
-        "DK": 157.5,
-        "MGM": 157.5,
+        "ESPN": 158.5,
+        "DK": 158.5,
+        "MGM": 158.5,
         "FD": 157.5,
         "BR": 157.5
       },
-      "tot_diff": 2.2,
+      "tot_diff": 1.2,
       "ou_pick": "Over",
       "ou_best": {
         "point": 157.5,
-        "price": -115,
-        "book": "ESPN"
+        "price": -110,
+        "book": "FD"
       },
-      "ml_home": -360,
-      "ml_away": 285,
-      "ml_edge": -0.007,
+      "ml_home": -340,
+      "ml_away": 270,
+      "ml_edge": -0.004,
       "conf_prob": 0.51,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
@@ -3839,12 +3806,12 @@
       "pick": "Austin Peay",
       "best_line": {
         "point": 14.5,
-        "price": -106,
+        "price": -115,
         "book": "FD"
       },
       "kp_home_wp": 0.857,
-      "mkt_home_wp": 0.886,
-      "model_home_wp": 0.872,
+      "mkt_home_wp": 0.884,
+      "model_home_wp": 0.871,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.054,
@@ -3852,30 +3819,32 @@
       "proj_total": 143.3,
       "proj_home_pts": 78.6,
       "proj_away_pts": 64.7,
-      "imp_home": 81.0,
-      "imp_away": 66.5,
-      "book_total": 147.5,
+      "imp_home": 81.5,
+      "imp_away": 67.0,
+      "book_total": 148.5,
       "totals_books": {
-        "FD": 147.5,
-        "DK": 147.5,
-        "ESPN": 147.5,
-        "MGM": 147.5,
+        "FD": 148.5,
+        "DK": 148.5,
+        "ESPN": 148.5,
+        "MGM": 148.5,
         "BR": 148.5
       },
-      "tot_diff": -4.2,
+      "tot_diff": -5.2,
       "ou_pick": "Under",
       "ou_best": {
         "point": 148.5,
-        "price": -117,
-        "book": "BR"
+        "price": -110,
+        "book": "FD"
       },
       "ml_home": -1250,
       "ml_away": 725,
-      "ml_edge": 0.015,
+      "ml_edge": 0.013,
       "conf_prob": 0.51,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
@@ -3897,10 +3866,10 @@
       "book_spread": -1.5,
       "books": {
         "FD": -1.5,
-        "DK": -2.5,
+        "DK": -1.5,
         "ESPN": -1.5,
-        "MGM": -1.5,
-        "BR": -2.5
+        "MGM": -2.5,
+        "BR": -1.5
       },
       "proj_spread": -1.0,
       "proj_score": "Tulane 76, Southern Miss 77",
@@ -3909,12 +3878,12 @@
       "pick": "Tulane",
       "best_line": {
         "point": 2.5,
-        "price": -113,
-        "book": "DK"
+        "price": -118,
+        "book": "MGM"
       },
       "kp_home_wp": 0.53,
-      "mkt_home_wp": 0.544,
-      "model_home_wp": 0.537,
+      "mkt_home_wp": 0.542,
+      "model_home_wp": 0.536,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.143,
@@ -3922,28 +3891,29 @@
       "proj_total": 153.0,
       "proj_home_pts": 77.0,
       "proj_away_pts": 76.0,
-      "imp_home": 76.5,
-      "imp_away": 75.0,
-      "book_total": 151.5,
+      "imp_home": 76.0,
+      "imp_away": 74.5,
+      "book_total": 150.5,
       "totals_books": {
-        "FD": 151.5,
-        "DK": 151.5,
-        "ESPN": 151.5,
-        "MGM": 151.5,
-        "BR": 151.5
+        "FD": 149.5,
+        "DK": 150.5,
+        "ESPN": 150.5,
+        "MGM": 150.5,
+        "BR": 149.5
       },
-      "tot_diff": 1.5,
+      "tot_diff": 2.5,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 151.5,
+        "point": 149.5,
         "price": -115,
         "book": "FD"
       },
-      "ml_home": -135,
+      "ml_home": -134,
       "ml_away": 110,
-      "ml_edge": 0.007,
+      "ml_edge": 0.006,
       "conf_prob": 0.508,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
@@ -3952,73 +3922,76 @@
       "opened_spread": -1.5
     },
     {
-      "id": "d88a1f306442f3c0cc642cf7f277786a",
-      "tip": "11:00 AM",
-      "tip_iso": "2026-12-02T16:00:00+00:00",
-      "home": "Army",
-      "away": "UMBC",
-      "home_raw": "Army Knights",
-      "away_raw": "UMBC Retrievers",
-      "home_rank": 330,
-      "away_rank": 327,
-      "home_conf": "PL",
-      "away_conf": "AE",
+      "id": "6dc78ff8cc0da7ff4ed0f912601182e7",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Illinois Chicago",
+      "away": "Valparaiso",
+      "home_raw": "UIC Flames",
+      "away_raw": "Valparaiso Beacons",
+      "home_rank": 135,
+      "away_rank": 144,
+      "home_conf": "MVC",
+      "away_conf": "MVC",
       "neutral": false,
-      "book_spread": -2.5,
+      "book_spread": -3.5,
       "books": {
-        "ESPN": -2.5,
-        "DK": -2.5,
-        "BR": -3.5,
-        "FD": -2.5
+        "FD": -3.5,
+        "DK": -3.5,
+        "ESPN": -3.5,
+        "MGM": -4.5,
+        "BR": -3.5
       },
-      "proj_spread": -2.9,
-      "proj_score": "UMBC 72, Army 75",
-      "poss": 69.5,
+      "proj_spread": -3.9,
+      "proj_score": "Valparaiso 68, Illinois Chicago 72",
+      "poss": 65.0,
       "diff": 0.4,
-      "pick": "Army",
+      "pick": "Illinois Chicago",
       "best_line": {
-        "point": -2.5,
-        "price": -110,
-        "book": "ESPN"
+        "point": -3.5,
+        "price": -120,
+        "book": "FD"
       },
-      "kp_home_wp": 0.588,
-      "mkt_home_wp": 0.574,
-      "model_home_wp": 0.581,
+      "kp_home_wp": 0.619,
+      "mkt_home_wp": 0.616,
+      "model_home_wp": 0.618,
       "ml_min_edge": 0.03,
       "neutral_src": null,
-      "home_luck": 0.044,
-      "away_luck": 0.068,
-      "proj_total": 146.3,
-      "proj_home_pts": 74.6,
-      "proj_away_pts": 71.7,
-      "imp_home": 74.0,
-      "imp_away": 71.5,
-      "book_total": 145.5,
+      "home_luck": -0.011,
+      "away_luck": 0.074,
+      "proj_total": 140.3,
+      "proj_home_pts": 72.1,
+      "proj_away_pts": 68.2,
+      "imp_home": 72.0,
+      "imp_away": 68.5,
+      "book_total": 140.5,
       "totals_books": {
-        "ESPN": 146.5,
-        "DK": 145.5,
-        "BR": 145.5,
-        "FD": 145.5
+        "FD": 141.5,
+        "DK": 140.5,
+        "ESPN": 141.5,
+        "MGM": 140.5,
+        "BR": 140.5
       },
-      "tot_diff": 0.8,
-      "ou_pick": "Over",
+      "tot_diff": -0.2,
+      "ou_pick": "Under",
       "ou_best": {
-        "point": 145.5,
+        "point": 141.5,
         "price": -110,
-        "book": "DK"
+        "book": "FD"
       },
-      "ml_home": -141.0,
-      "ml_away": 120.0,
-      "ml_edge": 0.007,
+      "ml_home": -185,
+      "ml_away": 150,
+      "ml_edge": 0.001,
       "conf_prob": 0.507,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
       "confidence": "No chance",
-      "opened_spread": -2.5
+      "opened_spread": -4.5
     },
     {
       "id": "58a732181e67d5b8c7f3e3b84ed9d67e",
@@ -4048,11 +4021,11 @@
       "pick": "Kentucky",
       "best_line": {
         "point": 13.5,
-        "price": -111,
+        "price": -116,
         "book": "DK"
       },
       "kp_home_wp": 0.842,
-      "mkt_home_wp": 0.878,
+      "mkt_home_wp": 0.877,
       "model_home_wp": 0.86,
       "ml_min_edge": 0.03,
       "neutral_src": null,
@@ -4061,30 +4034,32 @@
       "proj_total": 154.2,
       "proj_home_pts": 83.6,
       "proj_away_pts": 70.6,
-      "imp_home": 83.5,
-      "imp_away": 70.0,
-      "book_total": 153.5,
+      "imp_home": 84.0,
+      "imp_away": 70.5,
+      "book_total": 154.5,
       "totals_books": {
-        "DK": 153.5,
-        "FD": 153.5,
-        "ESPN": 153.5,
-        "MGM": 153.5,
+        "DK": 154.5,
+        "FD": 154.5,
+        "ESPN": 154.5,
+        "MGM": 154.5,
         "BR": 153.5
       },
-      "tot_diff": 0.7,
-      "ou_pick": "Over",
+      "tot_diff": -0.3,
+      "ou_pick": "Under",
       "ou_best": {
-        "point": 153.5,
-        "price": -108,
+        "point": 154.5,
+        "price": -115,
         "book": "DK"
       },
       "ml_home": -1100,
       "ml_away": 675,
-      "ml_edge": 0.018,
+      "ml_edge": 0.017,
       "conf_prob": 0.507,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
@@ -4118,7 +4093,7 @@
       "pick": "Presbyterian",
       "best_line": {
         "point": 18.5,
-        "price": -110,
+        "price": -105,
         "book": "ESPN"
       },
       "kp_home_wp": 0.919,
@@ -4131,31 +4106,32 @@
       "proj_total": 154.6,
       "proj_home_pts": 86.4,
       "proj_away_pts": 68.2,
-      "imp_home": 86.0,
-      "imp_away": 67.5,
-      "book_total": 153.5,
+      "imp_home": 85.5,
+      "imp_away": 67.0,
+      "book_total": 152.5,
       "totals_books": {
-        "ESPN": 153.5,
-        "DK": 153.5,
-        "MGM": 153.5,
+        "ESPN": 152.5,
+        "DK": 152.5,
+        "MGM": 152.5,
         "FD": 152.5,
         "BR": 152.5
       },
-      "tot_diff": 1.1,
+      "tot_diff": 2.1,
       "ou_pick": "Over",
       "ou_best": {
         "point": 152.5,
-        "price": -110,
-        "book": "FD"
+        "price": -115,
+        "book": "ESPN"
       },
       "ml_home": -3335,
       "ml_away": 1280,
       "ml_edge": 0.005,
       "conf_prob": 0.505,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog",
-        "mid_vs_power"
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
@@ -4207,7 +4183,7 @@
       "totals_books": {
         "FD": 154.5,
         "DK": 154.5,
-        "ESPN": 154.5,
+        "ESPN": 155.5,
         "MGM": 154.5,
         "BR": 153.5
       },
@@ -4223,12 +4199,86 @@
       "ml_edge": 0.019,
       "conf_prob": 0.505,
       "conf_greens": [
+        "small_gap",
         "road",
-        "dog"
+        "dog",
+        "mid_spread"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -13.0
+    },
+    {
+      "id": "d845347b8ec51713726e8f590e777646",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Ohio",
+      "away": "Toledo",
+      "home_raw": "Ohio Bobcats",
+      "away_raw": "Toledo Rockets",
+      "home_rank": 159,
+      "away_rank": 154,
+      "home_conf": "MAC",
+      "away_conf": "MAC",
+      "neutral": false,
+      "book_spread": -2.5,
+      "books": {
+        "FD": -2.5,
+        "DK": -2.5,
+        "ESPN": -1.5,
+        "MGM": -2.5,
+        "BR": -2.5
+      },
+      "proj_spread": -2.8,
+      "proj_score": "Toledo 77, Ohio 80",
+      "poss": 70.8,
+      "diff": 0.3,
+      "pick": "Ohio",
+      "best_line": {
+        "point": -1.5,
+        "price": -125,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.585,
+      "mkt_home_wp": 0.561,
+      "model_home_wp": 0.573,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": 0.138,
+      "away_luck": 0.021,
+      "proj_total": 156.9,
+      "proj_home_pts": 79.8,
+      "proj_away_pts": 77.1,
+      "imp_home": 81.0,
+      "imp_away": 78.5,
+      "book_total": 159.5,
+      "totals_books": {
+        "FD": 159.5,
+        "DK": 159.5,
+        "ESPN": 159.5,
+        "MGM": 159.5,
+        "BR": 159.5
+      },
+      "tot_diff": -2.6,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 159.5,
+        "price": -105,
+        "book": "FD"
+      },
+      "ml_home": -142,
+      "ml_away": 118,
+      "ml_edge": 0.012,
+      "conf_prob": 0.505,
+      "conf_greens": [
+        "small_gap"
+      ],
+      "conf_reds": [
+        "fav",
+        "short_fav"
+      ],
+      "confidence": "No chance",
+      "opened_spread": -3.5
     },
     {
       "id": "b96984fd07b1e7133c9b2e688ed870a0",
@@ -4293,83 +4343,13 @@
       "ml_edge": -0.005,
       "conf_prob": 0.503,
       "conf_greens": [
+        "small_gap",
         "road",
         "dog"
       ],
       "conf_reds": [],
       "confidence": "Medium",
       "opened_spread": -1.5
-    },
-    {
-      "id": "cfc0f1d190a30be50c8e16e61194e395",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-03T00:00:00+00:00",
-      "home": "Indiana St.",
-      "away": "SIUE",
-      "home_raw": "Indiana St Sycamores",
-      "away_raw": "SIU-Edwardsville Cougars",
-      "home_rank": 250,
-      "away_rank": 277,
-      "home_conf": "MVC",
-      "away_conf": "OVC",
-      "neutral": false,
-      "book_spread": -4.5,
-      "books": {
-        "FD": -4.5,
-        "ESPN": -5.5,
-        "DK": -4.5,
-        "MGM": -4.5,
-        "BR": -4.5
-      },
-      "proj_spread": -4.7,
-      "proj_score": "SIUE 67, Indiana St. 72",
-      "poss": 66.4,
-      "diff": 0.2,
-      "pick": "Indiana St.",
-      "best_line": {
-        "point": -4.5,
-        "price": -120,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.642,
-      "mkt_home_wp": 0.646,
-      "model_home_wp": 0.644,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.157,
-      "away_luck": -0.133,
-      "proj_total": 138.4,
-      "proj_home_pts": 71.6,
-      "proj_away_pts": 66.8,
-      "imp_home": 71.5,
-      "imp_away": 67.0,
-      "book_total": 138.5,
-      "totals_books": {
-        "FD": 138.5,
-        "ESPN": 138.5,
-        "DK": 138.5,
-        "MGM": 138.5,
-        "BR": 137.5
-      },
-      "tot_diff": -0.1,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 138.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": -205,
-      "ml_away": 170,
-      "ml_edge": -0.002,
-      "conf_prob": 0.503,
-      "conf_greens": [],
-      "conf_reds": [
-        "home",
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "opened_spread": -4.5
     },
     {
       "id": "8bc9422a52aff7c8b1c861e4132f98bb",
@@ -4390,7 +4370,7 @@
         "ESPN": -2.5,
         "DK": -2.5,
         "MGM": -2.5,
-        "BR": -2.5
+        "BR": -1.5
       },
       "proj_spread": -2.6,
       "proj_score": "Robert Morris 73, IU Indy 75",
@@ -4398,13 +4378,13 @@
       "diff": 0.1,
       "pick": "IU Indy",
       "best_line": {
-        "point": -2.5,
-        "price": -110,
-        "book": "FD"
+        "point": -1.5,
+        "price": -115,
+        "book": "BR"
       },
       "kp_home_wp": 0.579,
-      "mkt_home_wp": 0.567,
-      "model_home_wp": 0.573,
+      "mkt_home_wp": 0.551,
+      "model_home_wp": 0.565,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.006,
@@ -4429,18 +4409,91 @@
         "price": -110,
         "book": "FD"
       },
-      "ml_home": -145,
-      "ml_away": 120,
-      "ml_edge": 0.006,
+      "ml_home": -137,
+      "ml_away": 114,
+      "ml_edge": 0.014,
       "conf_prob": 0.502,
-      "conf_greens": [],
+      "conf_greens": [
+        "small_gap"
+      ],
       "conf_reds": [
-        "home",
         "fav",
         "short_fav"
       ],
       "confidence": "No chance",
       "opened_spread": -2.5
+    },
+    {
+      "id": "fdb89ea5bfff1603e946a37a0b78e10d",
+      "tip": "7:00 PM",
+      "tip_iso": "2026-12-03T00:00:00+00:00",
+      "home": "Northeastern",
+      "away": "Holy Cross",
+      "home_raw": "Northeastern Huskies",
+      "away_raw": "Holy Cross Crusaders",
+      "home_rank": 242,
+      "away_rank": 359,
+      "home_conf": "CAA",
+      "away_conf": "PL",
+      "neutral": false,
+      "book_spread": -14.5,
+      "books": {
+        "ESPN": -14.5,
+        "DK": -14.5,
+        "MGM": -14.5,
+        "FD": -14.5,
+        "BR": -14.5
+      },
+      "proj_spread": -14.4,
+      "proj_score": "Holy Cross 69, Northeastern 83",
+      "poss": 72.7,
+      "diff": -0.1,
+      "pick": "Holy Cross",
+      "best_line": {
+        "point": 14.5,
+        "price": -115,
+        "book": "ESPN"
+      },
+      "kp_home_wp": 0.866,
+      "mkt_home_wp": 0.895,
+      "model_home_wp": 0.881,
+      "ml_min_edge": 0.03,
+      "neutral_src": null,
+      "home_luck": -0.021,
+      "away_luck": -0.047,
+      "proj_total": 152.2,
+      "proj_home_pts": 83.3,
+      "proj_away_pts": 68.9,
+      "imp_home": 84.5,
+      "imp_away": 70.0,
+      "book_total": 154.5,
+      "totals_books": {
+        "ESPN": 156.5,
+        "DK": 154.5,
+        "MGM": 154.5,
+        "FD": 154.5,
+        "BR": 154.5
+      },
+      "tot_diff": -2.3,
+      "ou_pick": "Under",
+      "ou_best": {
+        "point": 156.5,
+        "price": -120,
+        "book": "ESPN"
+      },
+      "ml_home": -1450,
+      "ml_away": 850,
+      "ml_edge": 0.015,
+      "conf_prob": 0.502,
+      "conf_greens": [
+        "small_gap",
+        "road",
+        "dog",
+        "mid_spread"
+      ],
+      "conf_reds": [],
+      "confidence": "Medium",
+      "opened_spread": -15.5
     },
     {
       "id": "bf56194af100779d2ac0434d18dc2440",
@@ -4461,7 +4514,7 @@
         "DK": 1.5,
         "MGM": 1.5,
         "FD": 1.5,
-        "BR": 0.5
+        "BR": 1.5
       },
       "proj_spread": 1.6,
       "proj_score": "Bellarmine 73, Morehead St. 71",
@@ -4469,13 +4522,13 @@
       "diff": -0.1,
       "pick": "Bellarmine",
       "best_line": {
-        "point": -0.5,
-        "price": -127,
-        "book": "BR"
+        "point": -1.5,
+        "price": -105,
+        "book": "ESPN"
       },
       "kp_home_wp": 0.453,
-      "mkt_home_wp": 0.472,
-      "model_home_wp": 0.462,
+      "mkt_home_wp": 0.47,
+      "model_home_wp": 0.461,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.044,
@@ -4500,11 +4553,12 @@
         "price": -115,
         "book": "ESPN"
       },
-      "ml_home": 100,
+      "ml_home": 105,
       "ml_away": -125,
-      "ml_edge": 0.01,
+      "ml_edge": 0.009,
       "conf_prob": 0.502,
       "conf_greens": [
+        "small_gap",
         "road"
       ],
       "conf_reds": [
@@ -4513,75 +4567,6 @@
       ],
       "confidence": "No chance",
       "opened_spread": 1.5
-    },
-    {
-      "id": "313873fe11a1d53d5bd7012191be870b",
-      "tip": "9:15 PM",
-      "tip_iso": "2026-12-03T02:15:00+00:00",
-      "home": "Miami FL",
-      "away": "Alabama",
-      "home_raw": "Miami Hurricanes",
-      "away_raw": "Alabama Crimson Tide",
-      "home_rank": 16,
-      "away_rank": 30,
-      "home_conf": "ACC",
-      "away_conf": "SEC",
-      "neutral": false,
-      "book_spread": -6.5,
-      "books": {
-        "DK": -6.5,
-        "FD": -5.5,
-        "ESPN": -6.5,
-        "BR": -6.5
-      },
-      "proj_spread": -6.4,
-      "proj_score": "Alabama 80, Miami FL 87",
-      "poss": 76.3,
-      "diff": -0.1,
-      "pick": "Alabama",
-      "best_line": {
-        "point": 6.5,
-        "price": -117,
-        "book": "DK"
-      },
-      "kp_home_wp": 0.69,
-      "mkt_home_wp": 0.697,
-      "model_home_wp": 0.693,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.056,
-      "away_luck": -0.033,
-      "proj_total": 167.1,
-      "proj_home_pts": 86.8,
-      "proj_away_pts": 80.3,
-      "imp_home": 88.0,
-      "imp_away": 81.5,
-      "book_total": 169.5,
-      "totals_books": {
-        "DK": 169.5,
-        "FD": 169.5,
-        "ESPN": 169.5,
-        "BR": 170.5,
-        "MGM": 169.5
-      },
-      "tot_diff": -2.4,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 170.5,
-        "price": -112,
-        "book": "BR"
-      },
-      "ml_home": -270,
-      "ml_away": 220,
-      "ml_edge": 0.004,
-      "conf_prob": 0.502,
-      "conf_greens": [
-        "road",
-        "dog"
-      ],
-      "conf_reds": [],
-      "confidence": "Medium",
-      "opened_spread": -6.5
     }
   ],
   "top5": [
