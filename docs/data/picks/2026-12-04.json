@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 4, 2026 5:04 PM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Loyola Marymount",
+   "line": null,
+   "price": -155,
+   "book": "median",
+   "prob": 0.615,
+   "be": 0.608,
+   "why": "Model 62% vs. market 58%",
+   "game": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+   "matchup": "Hawaii @ Loyola Marymount",
+   "tip": "10:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Canisius",
+   "line": null,
+   "price": -148,
+   "book": "median",
+   "prob": 0.599,
+   "be": 0.597,
+   "why": "Model 60% vs. market 57%",
+   "game": "7ffdaf144caf6d5958269a1c24a56d02",
+   "matchup": "Rider @ Canisius",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Bryant",
+   "line": null,
+   "price": -135,
+   "book": "median",
+   "prob": 0.585,
+   "be": 0.574,
+   "why": "Model 58% vs. market 55%",
+   "game": "479a978794881ed9a166807143997ea7",
+   "matchup": "Brown @ Bryant",
+   "tip": "6:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Marist",
+   "line": null,
+   "price": -137,
+   "book": "median",
+   "prob": 0.584,
+   "be": 0.578,
+   "why": "Model 58% vs. market 56%",
+   "game": "1b43b5a4c1db07c2d49bdc90f9b247aa",
+   "matchup": "Sacred Heart @ Marist",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Harvard",
+   "line": 32.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.579,
+   "be": 0.524,
+   "why": "KenPom +27.6 vs. line +32.5",
+   "game": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+   "matchup": "Harvard @ Duke",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
