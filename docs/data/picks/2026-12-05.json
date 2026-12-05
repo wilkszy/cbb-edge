@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 5, 2026 11:29 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Wright St.",
+   "line": null,
+   "price": -225,
+   "book": "median",
+   "prob": 0.714,
+   "be": 0.692,
+   "why": "Model 71% vs. market 66%",
+   "game": "ecf86402b7d4ff4f0464f30627ba5d0c",
+   "matchup": "Wright St. @ Green Bay",
+   "tip": "2:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Northern Illinois",
+   "line": null,
+   "price": -190,
+   "book": "median",
+   "prob": 0.668,
+   "be": 0.655,
+   "why": "Model 67% vs. market 63%",
+   "game": "5fd98adc0ca13650d81729d3eb8882cc",
+   "matchup": "Milwaukee @ Northern Illinois",
+   "tip": "3:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Mercer",
+   "line": null,
+   "price": -200,
+   "book": "median",
+   "prob": 0.668,
+   "be": 0.667,
+   "why": "Model 67% vs. market 64%",
+   "game": "9e89b8ce4f2a373fb200cbe10bc76e82",
+   "matchup": "Wofford @ Mercer",
+   "tip": "4:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Louisville",
+   "line": null,
+   "price": -188,
+   "book": "median",
+   "prob": 0.653,
+   "be": 0.653,
+   "why": "Model 65% vs. market 63%",
+   "game": "7761c18707dc6cc4962a54436157af8c",
+   "matchup": "Louisville @ Michigan",
+   "tip": "12:00 PM",
+   "neutral": true,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Cincinnati",
+   "line": null,
+   "price": -172,
+   "book": "median",
+   "prob": 0.652,
+   "be": 0.632,
+   "why": "Model 65% vs. market 61%",
+   "game": "165fec3bc9327aa6905d70f720c1249e",
+   "matchup": "Xavier @ Cincinnati",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
