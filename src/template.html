@@ -610,8 +610,8 @@ function memberCats(g, kind){
   return out;
 }
 const catText = c => c.kind === "ml"
-  ? `${c.all.w}-${c.all.l}, ${c.units_all > 0 ? "+" : ""}${c.units_all}u · last 3 days ${c.units_recent > 0 ? "+" : ""}${c.units_recent}u`
-  : `${c.all.w}-${c.all.l} (${(c.all.pct * 100).toFixed(0)}%) · last 3 days ${c.recent.w}-${c.recent.l}`;
+  ? `${c.all.w}-${c.all.l}, ${c.units_all > 0 ? "+" : ""}${c.units_all}u · recent ${c.units_recent > 0 ? "+" : ""}${c.units_recent}u`
+  : `${c.all.w}-${c.all.l} (${(c.all.pct * 100).toFixed(0)}%) · recent ${c.recent.w}-${c.recent.l}`;
 function catChip(c){
   const icon = {green: "🟢", yellow: "🟡", red: "🔴"}[c.status];
   const cls = {green: "trend-up", yellow: "card-y", red: "trend-down"}[c.status];
@@ -626,7 +626,7 @@ function renderCatStrip(){
   const C = (DATA.track && DATA.track.categories) || [];
   const row = st => C.filter(c => c.status === st).map(c => `${catChip(c)}<span class="books" style="display:inline;margin-right:12px">${catText(c)}</span>`).join("");
   const html = ["green","yellow","red"].map(st => row(st) ? `<div style="margin:4px 0">${row(st)}</div>` : "").join("");
-  document.getElementById("catStrip").innerHTML = html ? `<h2>Category cards</h2><p class="hint">🟢 trending: season 54%+ and last 3 days at or above break-even (52.4%). 🟡 flipping: one above break-even, one below. 🔴 losing: both below. Moneylines use units. Each pick card shows the cards for the categories it belongs to.</p>${html}` : "";
+  document.getElementById("catStrip").innerHTML = html ? `<h2>Category cards</h2><p class="hint">🟢 trending: season 54%+ and recent games (last 3 days, or the last 5+ games for rarer categories) at or above break-even (52.4%). 🟡 flipping: one above break-even, one below. 🔴 losing: both below. Moneylines use units. Each pick card shows the cards for the categories it belongs to.</p>${html}` : "";
   const CT = document.getElementById("confTbl");
   if (CT) { const rp_ = (DATA.track && DATA.track.confidence_replay) || {}, lv = (DATA.track && DATA.track.confidence_live) || {};
     const f = r => r && r.w + r.l ? `${r.w}-${r.l} (${(r.pct*100).toFixed(1)}%)` : "–";
@@ -637,7 +637,7 @@ function renderCatStrip(){
     [["fade_green","Betting against a 🟢 hot team"],["back_green","Backing a 🟢 hot team"],["back_red","Backing a 🔴 cold team"],["fade_red","Betting against a 🔴 cold team"]]
       .map(([k, lab]) => { const r = sv[k] || {w:0,l:0}; return `<tr><td>${lab}</td><td class="num">${r.w}-${r.l}${r.pct != null ? ` (${(r.pct*100).toFixed(1)}%)` : ""}</td></tr>`; }).join("") + "</tbody>";
   const T = document.getElementById("catTbl");
-  if (T) T.innerHTML = C.length ? `<thead><tr><th>Category</th><th>Card</th><th class="num">Season</th><th class="num">Last 3 days</th></tr></thead><tbody>` +
+  if (T) T.innerHTML = C.length ? `<thead><tr><th>Category</th><th>Card</th><th class="num">Season</th><th class="num">Recent</th></tr></thead><tbody>` +
     C.map(c => `<tr><td>${esc(c.label)}</td><td>${c.status ? catChip(c) : '<span class="books">not enough games / neutral</span>'}</td>
       <td class="num">${c.kind === "ml" ? `${c.all.w}-${c.all.l}, ${c.units_all}u` : `${c.all.w}-${c.all.l}${c.all.pct != null ? ` (${(c.all.pct*100).toFixed(1)}%)` : ""}`}</td>
       <td class="num">${c.kind === "ml" ? `${c.recent.w}-${c.recent.l}, ${c.units_recent}u` : `${c.recent.w}-${c.recent.l}${c.recent.pct != null ? ` (${(c.recent.pct*100).toFixed(1)}%)` : ""}`}</td></tr>`).join("") + "</tbody>" : "";

@@ -38847,11 +38847,11 @@
           "pct": 0.6
         },
         "recent": {
-          "w": 1,
-          "l": 1,
-          "pct": 0.5
+          "w": 7,
+          "l": 3,
+          "pct": 0.7
         },
-        "status": null
+        "status": "green"
       },
       {
         "key": "short_fav",
@@ -38943,11 +38943,11 @@
           "pct": 0.397
         },
         "recent": {
-          "w": 1,
-          "l": 2,
-          "pct": 0.333
+          "w": 3,
+          "l": 5,
+          "pct": 0.375
         },
-        "status": null
+        "status": "red"
       },
       {
         "key": "ml",

@@ -366,11 +366,18 @@ def category_trends(graded: list, recent_days: int = 3) -> list:
         def rec(xs):
             w = sum(res(r) == "W" for r in xs); l = sum(res(r) == "L" for r in xs)
             return {"w": w, "l": l, "pct": round(w / (w + l), 3) if w + l else None}
-        a, rc = rec(rows), rec([r for r in rows if r["date"] in recent])
+        # Recent window: last 3 slate days, reaching further back for sparse
+        # categories until it holds at least 5 graded games.
+        rdays = set(recent)
+        for d in reversed(days[:-recent_days]):
+            if sum(res(r) in ("W", "L") for r in rows if r["date"] in rdays) >= 5:
+                break
+            rdays.add(d)
+        a, rc = rec(rows), rec([r for r in rows if r["date"] in rdays])
         entry = {"key": key, "label": label, "kind": kind, "all": a, "recent": rc, "status": None}
         if kind == "ml":
             u_all = round(sum(r["ml"]["units"] for r in rows), 2)
-            u_rec = round(sum(r["ml"]["units"] for r in rows if r["date"] in recent), 2)
+            u_rec = round(sum(r["ml"]["units"] for r in rows if r["date"] in rdays), 2)
             entry.update(units_all=u_all, units_recent=u_rec)
             if len(rows) >= 20:
                 entry["status"] = ("green" if u_all > 0 and u_rec > 0 else "red" if u_all < 0 and u_rec < 0 else "yellow")
