@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 6, 2026 11:08 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Kansas",
+   "line": null,
+   "price": -250,
+   "book": "median",
+   "prob": 0.717,
+   "be": 0.714,
+   "why": "Model 72% vs. market 69%",
+   "game": "dfc6e3be06b93704ddcf56bec61818f2",
+   "matchup": "Kansas @ Missouri",
+   "tip": "5:00 PM",
+   "neutral": true,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Tulane",
+   "line": null,
+   "price": -205,
+   "book": "median",
+   "prob": 0.685,
+   "be": 0.672,
+   "why": "Model 68% vs. market 65%",
+   "game": "d65fd402a9a5b279cb13ce0d1890813e",
+   "matchup": "Louisiana @ Tulane",
+   "tip": "2:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Le Moyne",
+   "line": 26.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.635,
+   "be": 0.535,
+   "why": "KenPom +17.6 vs. line +26.5",
+   "game": "9143ed0ed24c2e0267b660cffb46333c",
+   "matchup": "Le Moyne @ Clemson",
+   "tip": "1:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Arkansas Pine Bluff",
+   "line": 50.5,
+   "price": -110,
+   "book": "ESPN",
+   "prob": 0.621,
+   "be": 0.524,
+   "why": "KenPom +42.7 vs. line +50.5",
+   "game": "67f5824f8cf577542f7c69584149bbfe",
+   "matchup": "Arkansas Pine Bluff @ Texas A&M",
+   "tip": "4:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Jacksonville St.",
+   "line": null,
+   "price": -137,
+   "book": "median",
+   "prob": 0.603,
+   "be": 0.578,
+   "why": "Model 60% vs. market 56%",
+   "game": "78df9738edeafb9fb76135058219a3dd",
+   "matchup": "Louisiana Tech @ Jacksonville St.",
+   "tip": "4:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
