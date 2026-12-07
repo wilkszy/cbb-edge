@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 7, 2026 9:36 AM ET",
+ "top5": [
+  {
+   "type": "Spread",
+   "side": "Alabama St.",
+   "line": 25.5,
+   "price": -110,
+   "book": "MGM",
+   "prob": 0.63,
+   "be": 0.524,
+   "why": "KenPom +17.0 vs. line +25.5",
+   "game": "ccb45767b884d18d5aae1766d223d6c6",
+   "matchup": "Alabama St. @ Oklahoma",
+   "tip": "9:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Alabama A&M",
+   "line": 26.5,
+   "price": -114,
+   "book": "DK",
+   "prob": 0.628,
+   "be": 0.533,
+   "why": "KenPom +18.2 vs. line +26.5",
+   "game": "2f275c75414426ed5db5720c268f58fc",
+   "matchup": "Alabama A&M @ Mississippi St.",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "North Carolina Central",
+   "line": 29.5,
+   "price": -105,
+   "book": "MGM",
+   "prob": 0.561,
+   "be": 0.512,
+   "why": "KenPom +25.8 vs. line +29.5",
+   "game": "de448c5be050e1d5b535f85ec5e00c58",
+   "matchup": "North Carolina Central @ VCU",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Fairleigh Dickinson",
+   "line": 16.5,
+   "price": -115,
+   "book": "MGM",
+   "prob": 0.556,
+   "be": 0.535,
+   "why": "KenPom +13.1 vs. line +16.5",
+   "game": "de9ed11fb8698d10e806fb10858a5b7e",
+   "matchup": "Fairleigh Dickinson @ Fordham",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Coppin St.",
+   "line": 2.5,
+   "price": -115,
+   "book": "MGM",
+   "prob": 0.545,
+   "be": 0.535,
+   "why": "KenPom -0.2 vs. line +2.5",
+   "game": "cef70db873bd2fe3dfc718fde3063e2c",
+   "matchup": "Mercyhurst @ Coppin St.",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}

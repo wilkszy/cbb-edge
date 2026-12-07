@@ -2,7 +2,6 @@
  "matched": {
   "Alabama A&M Bulldogs": "Alabama A&M",
   "Alabama St Hornets": "Alabama St.",
-  "California Golden Bears": "California",
   "Coppin St Eagles": "Coppin St.",
   "East Texas A&M Lions": "East Texas A&M",
   "Fairleigh Dickinson Knights": "Fairleigh Dickinson",
@@ -28,17 +27,15 @@
   "Seton Hall Pirates": "Seton Hall",
   "Texas A&M-CC Islanders": "Texas A&M Corpus Chris",
   "VCU Rams": "VCU",
-  "Vanderbilt Commodores": "Vanderbilt",
   "William & Mary Tribe": "William & Mary"
  },
  "unmatched": [],
  "collisions": {},
  "espn_unmatched": [
-  "Alice Lloyd Eagles",
-  "Calumet St. Joseph Crimson Wave",
-  "Life University Running Eagles",
-  "Medgar Evers Cougars",
-  "North Carolina Wesleyan Battling Bishops",
-  "William Peace Pacers"
+  "Christendom Crusaders",
+  "Warren Wilson Owls",
+  "Welch Flames",
+  "West Coast Baptist Eagles",
+  "York (NY) Cardinals"
  ]
 }
