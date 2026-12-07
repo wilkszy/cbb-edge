@@ -607,6 +607,7 @@ function memberCats(g, kind){
   if (g.neutral && ph === (g.book_spread > 0)) out.push("neutral_dog");
   const POWER = ["ACC","B10","B12","SEC","BE"], mine = ph ? g.home_conf : g.away_conf, theirs = ph ? g.away_conf : g.home_conf;
   if (ph === (g.book_spread > 0) && !POWER.includes(mine) && POWER.includes(theirs)) out.push("mid_vs_power");
+  if (ph === (g.book_spread > 0) && POWER.includes(mine) && POWER.includes(theirs)) out.push("power_dog");
   return out;
 }
 const catText = c => c.kind === "ml"

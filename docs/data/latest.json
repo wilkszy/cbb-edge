@@ -34810,6 +34810,22 @@
         "status": "yellow"
       },
       {
+        "key": "power_dog",
+        "label": "Power dog vs power",
+        "kind": "spread",
+        "all": {
+          "w": 49,
+          "l": 31,
+          "pct": 0.613
+        },
+        "recent": {
+          "w": 3,
+          "l": 6,
+          "pct": 0.333
+        },
+        "status": "yellow"
+      },
+      {
         "key": "neutral_dog",
         "label": "Neutral-site underdog",
         "kind": "spread",
@@ -34969,14 +34985,14 @@
         "pct": 0.59
       },
       "Medium": {
-        "w": 130,
-        "l": 111,
-        "pct": 0.539
+        "w": 132,
+        "l": 112,
+        "pct": 0.541
       },
       "Low": {
-        "w": 52,
-        "l": 49,
-        "pct": 0.515
+        "w": 50,
+        "l": 48,
+        "pct": 0.51
       },
       "No chance": {
         "w": 213,

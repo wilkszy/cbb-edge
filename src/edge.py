@@ -393,6 +393,7 @@ def member_cats(g, kind):
     if g.get("neutral") and ph == (g["book_spread"] > 0): out.append("neutral_dog")
     mine, theirs = (g["home_conf"], g["away_conf"]) if ph else (g["away_conf"], g["home_conf"])
     if ph == (g["book_spread"] > 0) and mine not in POWER and theirs in POWER: out.append("mid_vs_power")
+    if ph == (g["book_spread"] > 0) and mine in POWER and theirs in POWER: out.append("power_dog")
     return out
 
 

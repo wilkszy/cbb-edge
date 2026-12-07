@@ -324,6 +324,9 @@ CATS = [
      lambda r: (r["pick"] == r["home"]) == (r["book_spread"] > 0)
      and (r["home_conf"] if r["pick"] == r["home"] else r["away_conf"]) not in POWER
      and (r["away_conf"] if r["pick"] == r["home"] else r["home_conf"]) in POWER),
+    ("power_dog", "Power dog vs power", "spread",
+     lambda r: (r["pick"] == r["home"]) == (r["book_spread"] > 0)
+     and r["home_conf"] in POWER and r["away_conf"] in POWER),
     ("neutral_dog", "Neutral-site underdog", "spread",
      lambda r: bool(r.get("neutral")) and (r["pick"] == r["home"]) == (r["book_spread"] > 0)),
     ("short_fav", "Short favorite (<10)", "spread",
