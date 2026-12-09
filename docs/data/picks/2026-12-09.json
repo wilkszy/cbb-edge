@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 9, 2026 12:16 PM ET",
+ "top5": [
+  {
+   "type": "Spread",
+   "side": "Arkansas Pine Bluff",
+   "line": 45.5,
+   "price": -110,
+   "book": "ESPN",
+   "prob": 0.662,
+   "be": 0.524,
+   "why": "KenPom +34.3 vs. line +45.5",
+   "game": "18ac1039371187d227f88f53df0c7c8a",
+   "matchup": "Arkansas Pine Bluff @ Murray St.",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Incarnate Word",
+   "line": 38.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.637,
+   "be": 0.535,
+   "why": "KenPom +29.5 vs. line +38.5",
+   "game": "fcf40d2c3dffaa4dfaba9ca2b95426d7",
+   "matchup": "Incarnate Word @ Gonzaga",
+   "tip": "9:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Michigan St.",
+   "line": null,
+   "price": -170,
+   "book": "median",
+   "prob": 0.637,
+   "be": 0.63,
+   "why": "Model 64% vs. market 60%",
+   "game": "1d1a86f17f311d84f066a3e209ac4ad0",
+   "matchup": "Michigan St. @ Maryland",
+   "tip": "8:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "New Hampshire",
+   "line": 32.5,
+   "price": -105,
+   "book": "MGM",
+   "prob": 0.632,
+   "be": 0.512,
+   "why": "KenPom +23.9 vs. line +32.5",
+   "game": "a3cd7d099362bf32eb13ccae6d879c56",
+   "matchup": "New Hampshire @ Marquette",
+   "tip": "7:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Prairie View A&M",
+   "line": 19.5,
+   "price": -118,
+   "book": "BR",
+   "prob": 0.621,
+   "be": 0.541,
+   "why": "KenPom +11.7 vs. line +19.5",
+   "game": "02b2be35c196061bc7ec65789387c003",
+   "matchup": "Prairie View A&M @ Pepperdine",
+   "tip": "9:30 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
