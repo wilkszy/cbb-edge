@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 11, 2026 7:24 PM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Wichita St.",
+   "line": null,
+   "price": -280,
+   "book": "median",
+   "prob": 0.75,
+   "be": 0.737,
+   "why": "Model 75% vs. market 71%",
+   "game": "e93e8a035074c342ac4a658dfdc4688e",
+   "matchup": "Wichita St. @ Kansas St.",
+   "tip": "8:30 PM",
+   "neutral": true,
+   "same_game": true
+  },
+  {
+   "type": "Spread",
+   "side": "Wichita St.",
+   "line": -6.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.567,
+   "be": 0.524,
+   "why": "KenPom -10.6 vs. line -6.5",
+   "game": "e93e8a035074c342ac4a658dfdc4688e",
+   "matchup": "Wichita St. @ Kansas St.",
+   "tip": "8:30 PM",
+   "neutral": true,
+   "same_game": true
+  },
+  {
+   "type": "Spread",
+   "side": "Prairie View A&M",
+   "line": 18.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.549,
+   "be": 0.524,
+   "why": "KenPom +15.5 vs. line +18.5",
+   "game": "b6d59cdd50c7ad2922d41b3678c8af35",
+   "matchup": "Prairie View A&M @ San Diego",
+   "tip": "9:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "North Carolina Central",
+   "line": 17.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.536,
+   "be": 0.535,
+   "why": "KenPom +15.3 vs. line +17.5",
+   "game": "e3e934e2463106124ce7782a613b0c3c",
+   "matchup": "North Carolina Central @ Drake",
+   "tip": "7:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Purdue",
+   "line": 3.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.535,
+   "be": 0.524,
+   "why": "KenPom +1.4 vs. line +3.5",
+   "game": "8eb168de756f44b82d9c27855be6d213",
+   "matchup": "Tennessee @ Purdue",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
