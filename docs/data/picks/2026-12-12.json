@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 12, 2026 1:28 PM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "St. John's",
+   "line": null,
+   "price": -166,
+   "book": "median",
+   "prob": 0.634,
+   "be": 0.624,
+   "why": "Model 63% vs. market 60%",
+   "game": "92bd3e87cec47259df34707e23676d8a",
+   "matchup": "St. John's @ Alabama",
+   "tip": "3:30 PM",
+   "neutral": true,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Florida A&M",
+   "line": 33.5,
+   "price": -106,
+   "book": "DK",
+   "prob": 0.617,
+   "be": 0.515,
+   "why": "KenPom +26.0 vs. line +33.5",
+   "game": "f26fd9b3f1a7d87d68a62eddaf225b9f",
+   "matchup": "Florida A&M @ Tulsa",
+   "tip": "3:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Arkansas Pine Bluff",
+   "line": 14.5,
+   "price": -113,
+   "book": "DK",
+   "prob": 0.609,
+   "be": 0.531,
+   "why": "KenPom +7.6 vs. line +14.5",
+   "game": "0c1a14cb4dd5f052e7967dd25c998080",
+   "matchup": "Arkansas Pine Bluff @ Eastern Illinois",
+   "tip": "3:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Kansas",
+   "line": 4.5,
+   "price": -107,
+   "book": "DK",
+   "prob": 0.607,
+   "be": 0.517,
+   "why": "KenPom -2.3 vs. line +4.5",
+   "game": "d64d91fa755cd70d0be7edd0c70a9376",
+   "matchup": "Kansas @ Connecticut",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Stony Brook",
+   "line": null,
+   "price": -150,
+   "book": "median",
+   "prob": 0.605,
+   "be": 0.6,
+   "why": "Model 60% vs. market 58%",
+   "game": "bbcd915391dd49157afdc247968b7ddf",
+   "matchup": "La Salle @ Stony Brook",
+   "tip": "2:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
