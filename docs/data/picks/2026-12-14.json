@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 14, 2026 11:06 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "UC Davis",
+   "line": null,
+   "price": -155,
+   "book": "median",
+   "prob": 0.612,
+   "be": 0.608,
+   "why": "Model 61% vs. market 58%",
+   "game": "89593ae8eeeffb9c47ef5f8b672514f8",
+   "matchup": "Cal Baptist @ UC Davis",
+   "tip": "9:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Northern Colorado",
+   "line": 21.5,
+   "price": -110,
+   "book": "MGM",
+   "prob": 0.573,
+   "be": 0.524,
+   "why": "KenPom +17.0 vs. line +21.5",
+   "game": "3a614ea3edcbd2d15557dd51c88f13d1",
+   "matchup": "Northern Colorado @ Stanford",
+   "tip": "10:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Stetson",
+   "line": 30.5,
+   "price": -115,
+   "book": "MGM",
+   "prob": 0.568,
+   "be": 0.535,
+   "why": "KenPom +26.3 vs. line +30.5",
+   "game": "d31ae923e22244bddf001a7903c090ea",
+   "matchup": "Stetson @ Cincinnati",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Belmont",
+   "line": 1.5,
+   "price": -120,
+   "book": "MGM",
+   "prob": 0.559,
+   "be": 0.545,
+   "why": "KenPom -2.1 vs. line +1.5",
+   "game": "961eb66f4e44f40fb414036958624ee0",
+   "matchup": "Charleston @ Belmont",
+   "tip": "7:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Oregon St.",
+   "line": null,
+   "price": -114,
+   "book": "median",
+   "prob": 0.539,
+   "be": 0.533,
+   "why": "Model 54% vs. market 51%",
+   "game": "8fc026fa8e872d36f2492b3fd25d326c",
+   "matchup": "Arizona St. @ Oregon St.",
+   "tip": "10:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
