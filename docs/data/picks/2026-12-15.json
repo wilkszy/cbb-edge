@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 15, 2026 4:57 PM ET",
+ "top5": [
+  {
+   "type": "Spread",
+   "side": "Delaware St.",
+   "line": 42.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.66,
+   "be": 0.524,
+   "why": "KenPom +31.5 vs. line +42.5",
+   "game": "a31d737016b0911c2caf5a7b321c0ee1",
+   "matchup": "Delaware St. @ Connecticut",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "South Carolina",
+   "line": null,
+   "price": -165,
+   "book": "median",
+   "prob": 0.642,
+   "be": 0.623,
+   "why": "Model 64% vs. market 60%",
+   "game": "93772b9ef8e11718afa06c8ebe601e92",
+   "matchup": "Clemson @ South Carolina",
+   "tip": "9:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Incarnate Word",
+   "line": 35.5,
+   "price": -114,
+   "book": "DK",
+   "prob": 0.629,
+   "be": 0.533,
+   "why": "KenPom +27.1 vs. line +35.5",
+   "game": "d4c028f09ba99eb6e505403b159bde53",
+   "matchup": "Incarnate Word @ Texas Tech",
+   "tip": "7:30 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Jackson St.",
+   "line": 24.5,
+   "price": -143,
+   "book": "BR",
+   "prob": 0.617,
+   "be": 0.588,
+   "why": "KenPom +17.0 vs. line +24.5",
+   "game": "88ffa621303b2e8c8a5d171179e4cdcd",
+   "matchup": "Jackson St. @ Tulsa",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Florida A&M",
+   "line": 39.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.604,
+   "be": 0.524,
+   "why": "KenPom +32.9 vs. line +39.5",
+   "game": "175ce9f39c167ae3ba3db41699122573",
+   "matchup": "Florida A&M @ Saint Louis",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
