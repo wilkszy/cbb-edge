@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 21, 2026 12:20 PM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "Hofstra",
+   "line": null,
+   "price": -274.0,
+   "book": "median",
+   "prob": 0.733,
+   "be": 0.733,
+   "why": "Model 73% vs. market 71%",
+   "game": "8a2e0d350244f7edb9fe1c082392d5df",
+   "matchup": "Bucknell @ Hofstra",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "Northern Iowa",
+   "line": null,
+   "price": -190,
+   "book": "median",
+   "prob": 0.686,
+   "be": 0.655,
+   "why": "Model 69% vs. market 63%",
+   "game": "f64326ab2b93d5404720166b03d1e117",
+   "matchup": "Bradley @ Northern Iowa",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Moneyline",
+   "side": "North Alabama",
+   "line": null,
+   "price": -159,
+   "book": "median",
+   "prob": 0.638,
+   "be": 0.614,
+   "why": "Model 64% vs. market 59%",
+   "game": "ee1c8f9dd1665d656d39bfee07894393",
+   "matchup": "West Florida @ North Alabama",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Prairie View A&M",
+   "line": 39.5,
+   "price": -117,
+   "book": "BR",
+   "prob": 0.617,
+   "be": 0.539,
+   "why": "KenPom +32.0 vs. line +39.5",
+   "game": "162c82b6c1837774fd4d4924a7affc2b",
+   "matchup": "Prairie View A&M @ Texas",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Florida A&M",
+   "line": 48.5,
+   "price": -115,
+   "book": "FD",
+   "prob": 0.614,
+   "be": 0.535,
+   "why": "KenPom +41.2 vs. line +48.5",
+   "game": "a137f026d39febc9fc608fcc12b9d884",
+   "matchup": "Florida A&M @ Florida",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
