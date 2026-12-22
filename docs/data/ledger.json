@@ -2378,6 +2378,7 @@
  "096070747b78378f1da8da17a9d44d0f": {
   "away": "Southeastern Louisiana",
   "away_conf": "Slnd",
+  "away_score": 55,
   "best_line": {
    "book": "BR",
    "point": -2.5,
@@ -2389,9 +2390,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 0.2,
+  "final": true,
   "green_plays": null,
   "home": "Northwestern St.",
   "home_conf": "Slnd",
+  "home_score": 81,
   "imp_away": 65.0,
   "imp_home": 68.5,
   "kp_home_wp": 0.612,
@@ -4657,6 +4660,7 @@
  "139d27e962f46f1bc909d00e4a4649f1": {
   "away": "Tarleton St.",
   "away_conf": "UAC",
+  "away_score": 83,
   "best_line": {
    "book": "MGM",
    "point": 1.5,
@@ -4668,9 +4672,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.0,
+  "final": true,
   "green_plays": null,
   "home": "Stetson",
   "home_conf": "ASun",
+  "home_score": 76,
   "imp_away": 74.5,
   "imp_home": 73.0,
   "kp_home_wp": 0.514,
@@ -7765,6 +7771,7 @@
  "20dbaf424b47ec93aa4ec5bcaac01132": {
   "away": "Eastern Kentucky",
   "away_conf": "UAC",
+  "away_score": 95,
   "best_line": {
    "book": "ESPN",
    "point": 6.5,
@@ -7776,9 +7783,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -2.7,
+  "final": true,
   "green_plays": null,
   "home": "Air Force",
   "home_conf": "MWC",
+  "home_score": 111,
   "imp_away": 81.0,
   "imp_home": 87.5,
   "kp_home_wp": 0.616,
@@ -9606,6 +9615,7 @@
  "28488d16b1674ab19c39bfce6065db83": {
   "away": "Cornell",
   "away_conf": "Ivy",
+  "away_score": 66,
   "best_line": {
    "book": "DK",
    "point": 1.5,
@@ -9617,9 +9627,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -4.0,
+  "final": true,
   "green_plays": null,
   "home": "Monmouth",
   "home_conf": "CAA",
+  "home_score": 70,
   "imp_away": 77.5,
   "imp_home": 79.0,
   "kp_home_wp": 0.424,
@@ -14736,6 +14748,7 @@
  "3d7b30b849379a226c2e2d6f4194bd28": {
   "away": "Northern Arizona",
   "away_conf": "BSky",
+  "away_score": 52,
   "best_line": {
    "book": "ESPN",
    "point": 28.5,
@@ -14747,9 +14760,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -5.2,
+  "final": true,
   "green_plays": null,
   "home": "Iowa St.",
   "home_conf": "B12",
+  "home_score": 75,
   "imp_away": 54.5,
   "imp_home": 83.0,
   "kp_home_wp": 0.964,
@@ -14871,6 +14886,7 @@
  "3e48f84f17c0d6adc0a35983b132050d": {
   "away": "SIUE",
   "away_conf": "OVC",
+  "away_score": 60,
   "best_line": {
    "book": "ESPN",
    "point": -3.5,
@@ -14882,9 +14898,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 1.6,
+  "final": true,
   "green_plays": null,
   "home": "Kansas City",
   "home_conf": "Sum",
+  "home_score": 64,
   "imp_away": 68.5,
   "imp_home": 72.0,
   "kp_home_wp": 0.653,
@@ -15212,6 +15230,7 @@
  "409063543765398c8f1909f69503c4fe": {
   "away": "Lafayette",
   "away_conf": "PL",
+  "away_score": 76,
   "best_line": {
    "book": "MGM",
    "point": 13.5,
@@ -15223,9 +15242,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -1.7,
+  "final": true,
   "green_plays": null,
   "home": "Richmond",
   "home_conf": "A10",
+  "home_score": 100,
   "imp_away": 66.5,
   "imp_home": 80.0,
   "kp_home_wp": 0.819,
@@ -15473,6 +15494,7 @@
  "40df4735baf00831af34766c8073631c": {
   "away": "Le Moyne",
   "away_conf": "NEC",
+  "away_score": 66,
   "best_line": {
    "book": "MGM",
    "point": 26.5,
@@ -15484,9 +15506,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -2.6,
+  "final": true,
   "green_plays": null,
   "home": "Notre Dame",
   "home_conf": "ACC",
+  "home_score": 81,
   "imp_away": 61.0,
   "imp_home": 87.5,
   "kp_home_wp": 0.967,
@@ -16103,6 +16127,7 @@
  "42d00afd08ec89349126d5dd99ab4f1c": {
   "away": "Milwaukee",
   "away_conf": "Horz",
+  "away_score": 62,
   "best_line": {
    "book": "ESPN",
    "point": -31.5,
@@ -16114,9 +16139,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 1.2,
+  "final": true,
   "green_plays": null,
   "home": "Vanderbilt",
   "home_conf": "SEC",
+  "home_score": 93,
   "imp_away": 60.5,
   "imp_home": 93.0,
   "kp_home_wp": 0.995,
@@ -20970,6 +20997,7 @@
  "54cb60b92a5804d863119d56d0448c86": {
   "away": "McNeese",
   "away_conf": "Slnd",
+  "away_score": 78,
   "best_line": {
    "book": "DK",
    "point": 10.5,
@@ -20981,9 +21009,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.3,
+  "final": true,
   "green_plays": null,
   "home": "East Texas A&M",
   "home_conf": "Slnd",
+  "home_score": 69,
   "imp_away": 79.5,
   "imp_home": 69.0,
   "kp_home_wp": 0.263,
@@ -23139,6 +23169,7 @@
  "5f1427cee3f77e6b6566a1774b5f2101": {
   "away": "Appalachian St.",
   "away_conf": "SB",
+  "away_score": 62,
   "best_line": {
    "book": "ESPN",
    "point": -3.5,
@@ -23150,9 +23181,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -0.3,
+  "final": true,
   "green_plays": null,
   "home": "Grambling St.",
   "home_conf": "SWAC",
+  "home_score": 68,
   "imp_away": 71.0,
   "imp_home": 66.5,
   "kp_home_wp": 0.355,
@@ -25103,6 +25136,7 @@
  "6797caf6d15f169ea61a5dcc10a1f652": {
   "away": "Loyola MD",
   "away_conf": "PL",
+  "away_score": 66,
   "best_line": {
    "book": "MGM",
    "point": 30.5,
@@ -25114,9 +25148,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -4.0,
+  "final": true,
   "green_plays": null,
   "home": "High Point",
   "home_conf": "BSth",
+  "home_score": 88,
   "imp_away": 59.0,
   "imp_home": 89.5,
   "kp_home_wp": 0.979,
@@ -26415,6 +26451,7 @@
  "6d98a0b108d056f2c16f8dff09a61030": {
   "away": "VMI",
   "away_conf": "SC",
+  "away_score": 54,
   "best_line": {
    "book": "FD",
    "point": 27.5,
@@ -26426,9 +26463,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -4.7,
+  "final": true,
   "green_plays": null,
   "home": "Virginia Tech",
   "home_conf": "ACC",
+  "home_score": 77,
   "imp_away": 60.5,
   "imp_home": 88.0,
   "kp_home_wp": 0.96,
@@ -29159,6 +29198,7 @@
  "77b43da36cd0aebfd7c0596d30e314a9": {
   "away": "George Washington",
   "away_conf": "A10",
+  "away_score": 66,
   "best_line": {
    "book": "FD",
    "point": -8.5,
@@ -29170,9 +29210,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 1.5,
+  "final": true,
   "green_plays": null,
   "home": "Utah St.",
   "home_conf": "P12",
+  "home_score": 78,
   "imp_away": 73.0,
   "imp_home": 82.5,
   "kp_home_wp": 0.801,
@@ -29863,6 +29905,7 @@
  "7a419e42dc7bc06fcfac0a999208779e": {
   "away": "Abilene Christian",
   "away_conf": "UAC",
+  "away_score": 74,
   "best_line": {
    "book": "BR",
    "point": -3.5,
@@ -29874,9 +29917,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 1.4,
+  "final": true,
   "green_plays": null,
   "home": "Florida Gulf Coast",
   "home_conf": "ASun",
+  "home_score": 66,
   "imp_away": 72.5,
   "imp_home": 77.0,
   "kp_home_wp": 0.675,
@@ -32152,6 +32197,7 @@
  "8386cb3e16e16e4eb02d7538f7b4f499": {
   "away": "Jacksonville St.",
   "away_conf": "CUSA",
+  "away_score": 80,
   "best_line": {
    "book": "ESPN",
    "point": -14.5,
@@ -32163,9 +32209,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.7,
+  "final": true,
   "green_plays": null,
   "home": "Wichita St.",
   "home_conf": "Amer",
+  "home_score": 79,
   "imp_away": 64.5,
   "imp_home": 80.0,
   "kp_home_wp": 0.919,
@@ -34091,6 +34139,7 @@
  "8a2e0d350244f7edb9fe1c082392d5df": {
   "away": "Bucknell",
   "away_conf": "PL",
+  "away_score": 72,
   "best_line": {
    "book": "MGM",
    "point": -6.5,
@@ -34102,9 +34151,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.6,
+  "final": true,
   "green_plays": null,
   "home": "Hofstra",
   "home_conf": "CAA",
+  "home_score": 68,
   "imp_away": 62.0,
   "imp_home": 68.5,
   "kp_home_wp": 0.759,
@@ -37077,6 +37128,7 @@
  "95cd14895fb91be87f374291c358dd6d": {
   "away": "Duke",
   "away_conf": "ACC",
+  "away_score": 48,
   "best_line": {
    "book": "DK",
    "point": -3.5,
@@ -37088,9 +37140,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -0.1,
+  "final": true,
   "green_plays": null,
   "home": "Texas Tech",
   "home_conf": "B12",
+  "home_score": 68,
   "imp_away": 72.0,
   "imp_home": 68.5,
   "kp_home_wp": 0.39,
@@ -38510,6 +38564,7 @@
  "9b6a78cbebc92d324066817f437a120d": {
   "away": "Queens",
   "away_conf": "ASun",
+  "away_score": 92,
   "best_line": {
    "book": "ESPN",
    "point": -5.5,
@@ -38521,9 +38576,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -2.2,
+  "final": true,
   "green_plays": null,
   "home": "West Georgia",
   "home_conf": "UAC",
+  "home_score": 98,
   "imp_away": 85.0,
   "imp_home": 78.5,
   "kp_home_wp": 0.253,
@@ -38599,6 +38656,7 @@
  "9b885e3935cc0c95c3bef4e948526e90": {
   "away": "Alabama",
   "away_conf": "SEC",
+  "away_score": 69,
   "best_line": {
    "book": "DK",
    "point": -1.5,
@@ -38610,9 +38668,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -1.0,
+  "final": true,
   "green_plays": null,
   "home": "Iowa",
   "home_conf": "B10",
+  "home_score": 76,
   "imp_away": 78.0,
   "imp_home": 76.5,
   "kp_home_wp": 0.423,
@@ -38774,6 +38834,7 @@
  "9be3f0375e82b40c252b9d02fe3b275f": {
   "away": "South Carolina St.",
   "away_conf": "MEAC",
+  "away_score": 64,
   "best_line": {
    "book": "MGM",
    "point": 36.5,
@@ -38785,9 +38846,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -4.9,
+  "final": true,
   "green_plays": null,
   "home": "West Virginia",
   "home_conf": "B12",
+  "home_score": 89,
   "imp_away": 50.5,
   "imp_home": 87.0,
   "kp_home_wp": 0.992,
@@ -40497,6 +40560,7 @@
  "a137f026d39febc9fc608fcc12b9d884": {
   "away": "Florida A&M",
   "away_conf": "SWAC",
+  "away_score": 48,
   "best_line": {
    "book": "FD",
    "point": 48.5,
@@ -40508,9 +40572,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -6.3,
+  "final": true,
   "green_plays": null,
   "home": "Florida",
   "home_conf": "SEC",
+  "home_score": 109,
   "imp_away": 50.0,
   "imp_home": 97.5,
   "kp_home_wp": 0.999,
@@ -42601,6 +42667,7 @@
  "a8f23ce19902d7ca683dcf884c9dc224": {
   "away": "Illinois Chicago",
   "away_conf": "MVC",
+  "away_score": 71,
   "best_line": {
    "book": "FD",
    "point": 9.5,
@@ -42612,9 +42679,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.7,
+  "final": true,
   "green_plays": null,
   "home": "Missouri St.",
   "home_conf": "CUSA",
+  "home_score": 49,
   "imp_away": 72.0,
   "imp_home": 63.5,
   "kp_home_wp": 0.329,
@@ -42688,6 +42757,7 @@
  "a916181cac8ca1d981a86903d0852918": {
   "away": "Cal Baptist",
   "away_conf": "BW",
+  "away_score": 70,
   "best_line": {
    "book": "ESPN",
    "point": 22.5,
@@ -42699,9 +42769,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -2.0,
+  "final": true,
   "green_plays": null,
   "home": "Purdue",
   "home_conf": "B10",
+  "home_score": 108,
   "imp_away": 58.0,
   "imp_home": 80.5,
   "kp_home_wp": 0.942,
@@ -42925,6 +42997,7 @@
  "aa4accbf52abff860086010c8354c8c1": {
   "away": "North Florida",
   "away_conf": "ASun",
+  "away_score": 73,
   "best_line": {
    "book": "BR",
    "point": 32.5,
@@ -42936,9 +43009,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -4.0,
+  "final": true,
   "green_plays": null,
   "home": "Texas A&M",
   "home_conf": "SEC",
+  "home_score": 95,
   "imp_away": 74.5,
   "imp_home": 106.0,
   "kp_home_wp": 0.983,
@@ -44361,6 +44436,7 @@
  "b061824a6248d7b8fd42d605ad0a625c": {
   "away": "Santa Clara",
   "away_conf": "WCC",
+  "away_score": 83,
   "best_line": {
    "book": "ESPN",
    "point": 4.5,
@@ -44372,9 +44448,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -1.1,
+  "final": true,
   "green_plays": null,
   "home": "Boise St.",
   "home_conf": "P12",
+  "home_score": 75,
   "imp_away": 81.5,
   "imp_home": 86.0,
   "kp_home_wp": 0.604,
@@ -47046,6 +47124,7 @@
  "ba8a20670cede68084092385823a849d": {
   "away": "UNC Asheville",
   "away_conf": "BSth",
+  "away_score": 55,
   "best_line": {
    "book": "BR",
    "point": 11.5,
@@ -47057,9 +47136,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -0.6,
+  "final": true,
   "green_plays": null,
   "home": "UAB",
   "home_conf": "Amer",
+  "home_score": 65,
   "imp_away": 69.5,
   "imp_home": 80.0,
   "kp_home_wp": 0.776,
@@ -51948,6 +52029,7 @@
  "cc75f89143bb8556b49c4a69659182ab": {
   "away": "USC Upstate",
   "away_conf": "BSth",
+  "away_score": 69,
   "best_line": {
    "book": "DK",
    "point": 40.5,
@@ -51959,9 +52041,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -4.8,
+  "final": true,
   "green_plays": null,
   "home": "Miami FL",
   "home_conf": "ACC",
+  "home_score": 97,
   "imp_away": 55.5,
   "imp_home": 96.0,
   "kp_home_wp": 0.997,
@@ -52333,6 +52417,7 @@
  "cd54bed56ce36ac611f64ce8f19fa11e": {
   "away": "Nebraska Omaha",
   "away_conf": "Sum",
+  "away_score": 63,
   "best_line": {
    "book": "FD",
    "point": 3.5,
@@ -52344,9 +52429,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -1.3,
+  "final": true,
   "green_plays": null,
   "home": "Howard",
   "home_conf": "MEAC",
+  "home_score": 68,
   "imp_away": 69.5,
   "imp_home": 73.0,
   "kp_home_wp": 0.568,
@@ -53701,6 +53788,7 @@
  "d0b5a707047e2ef7bcce00dced8fc3cc": {
   "away": "Tulsa",
   "away_conf": "Amer",
+  "away_score": 77,
   "best_line": {
    "book": "ESPN",
    "point": 3.5,
@@ -53712,9 +53800,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 0.2,
+  "final": true,
   "green_plays": null,
   "home": "San Francisco",
   "home_conf": "WCC",
+  "home_score": 48,
   "imp_away": 71.0,
   "imp_home": 67.5,
   "kp_home_wp": 0.401,
@@ -53790,6 +53880,7 @@
  "d12d4fa0476ba95ba7eb18ab2df931fa": {
   "away": "Merrimack",
   "away_conf": "MC",
+  "away_score": 72,
   "best_line": {
    "book": "MGM",
    "point": 6.5,
@@ -53801,9 +53892,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.3,
+  "final": true,
   "green_plays": null,
   "home": "Maine",
   "home_conf": "AE",
+  "home_score": 56,
   "imp_away": 67.5,
   "imp_home": 61.0,
   "kp_home_wp": 0.374,
@@ -58009,6 +58102,7 @@
  "df94ab97c6a78e8605b0e588804acb56": {
   "away": "Detroit Mercy",
   "away_conf": "Horz",
+  "away_score": 74,
   "best_line": {
    "book": "ESPN",
    "point": 36.5,
@@ -58020,9 +58114,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": -6.4,
+  "final": true,
   "green_plays": null,
   "home": "Michigan",
   "home_conf": "B10",
+  "home_score": 106,
   "imp_away": 63.5,
   "imp_home": 100.0,
   "kp_home_wp": 0.99,
@@ -61752,6 +61848,7 @@
  "ee1c8f9dd1665d656d39bfee07894393": {
   "away": "West Florida",
   "away_conf": "ASun",
+  "away_score": 77,
   "best_line": {
    "book": "DK",
    "point": -2.5,
@@ -61763,9 +61860,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": 2.9,
+  "final": true,
   "green_plays": null,
   "home": "North Alabama",
   "home_conf": "UAC",
+  "home_score": 87,
   "imp_away": 71.0,
   "imp_home": 74.5,
   "kp_home_wp": 0.688,
@@ -62199,6 +62298,7 @@
  "f05fe87da9ad31c24d662a696c147236": {
   "away": "Quinnipiac",
   "away_conf": "MC",
+  "away_score": 63,
   "best_line": {
    "book": "DK",
    "point": 14.5,
@@ -62210,9 +62310,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -2.5,
+  "final": true,
   "green_plays": null,
   "home": "Pepperdine",
   "home_conf": "WCC",
+  "home_score": 88,
   "imp_away": 65.5,
   "imp_home": 80.0,
   "kp_home_wp": 0.823,
@@ -62608,6 +62710,7 @@
  "f19ec0de03432a43792dce9340cf33cf": {
   "away": "Cleveland St.",
   "away_conf": "Horz",
+  "away_score": 49,
   "best_line": {
    "book": "ESPN",
    "point": 25.5,
@@ -62619,9 +62722,11 @@
   "confidence": "Low",
   "date": "2026-12-21",
   "diff": -0.8,
+  "final": true,
   "green_plays": null,
   "home": "Pittsburgh",
   "home_conf": "ACC",
+  "home_score": 92,
   "imp_away": 61.5,
   "imp_home": 87.0,
   "kp_home_wp": 0.972,
@@ -63880,6 +63985,7 @@
  "f64326ab2b93d5404720166b03d1e117": {
   "away": "Bradley",
   "away_conf": "MVC",
+  "away_score": 66,
   "best_line": {
    "book": "ESPN",
    "point": -4.5,
@@ -63891,9 +63997,11 @@
   "confidence": "High",
   "date": "2026-12-21",
   "diff": 4.1,
+  "final": true,
   "green_plays": null,
   "home": "Northern Iowa",
   "home_conf": "MVC",
+  "home_score": 69,
   "imp_away": 67.0,
   "imp_home": 71.5,
   "kp_home_wp": 0.745,
