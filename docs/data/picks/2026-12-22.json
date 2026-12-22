@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 22, 2026 11:25 AM ET",
+ "top5": [
+  {
+   "type": "Moneyline",
+   "side": "UC Santa Barbara",
+   "line": null,
+   "price": -225,
+   "book": "median",
+   "prob": 0.708,
+   "be": 0.692,
+   "why": "Model 71% vs. market 67%",
+   "game": "461d43721f356331d88f41379277f80d",
+   "matchup": "UC Santa Barbara @ Fresno St.",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Alabama St.",
+   "line": 22.5,
+   "price": -110,
+   "book": "MGM",
+   "prob": 0.638,
+   "be": 0.524,
+   "why": "KenPom +13.4 vs. line +22.5",
+   "game": "40da404cb0d842f4dd29a81537571748",
+   "matchup": "Alabama St. @ Hawaii",
+   "tip": "11:59 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Chicago St.",
+   "line": 29.5,
+   "price": -110,
+   "book": "MGM",
+   "prob": 0.614,
+   "be": 0.524,
+   "why": "KenPom +22.2 vs. line +29.5",
+   "game": "75f919980b3e4bae831ce020d0688ab5",
+   "matchup": "Chicago St. @ Missouri",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Fairleigh Dickinson",
+   "line": 35.5,
+   "price": -110,
+   "book": "MGM",
+   "prob": 0.61,
+   "be": 0.524,
+   "why": "KenPom +28.5 vs. line +35.5",
+   "game": "3fddd03e40aeade174935ee13fda76ca",
+   "matchup": "Fairleigh Dickinson @ Indiana",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Alabama A&M",
+   "line": 29.5,
+   "price": -115,
+   "book": "DK",
+   "prob": 0.61,
+   "be": 0.535,
+   "why": "KenPom +22.5 vs. line +29.5",
+   "game": "a8e2ed100ef6209344689cca2ab6f463",
+   "matchup": "Alabama A&M @ N.C. State",
+   "tip": "1:00 PM",
+   "neutral": false,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
