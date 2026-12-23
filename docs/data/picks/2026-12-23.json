@@ -1,0 +1,82 @@
+{
+ "frozen_at": "Dec 23, 2026 11:49 AM ET",
+ "top5": [
+  {
+   "type": "Spread",
+   "side": "Idaho",
+   "line": 21.5,
+   "price": -115,
+   "book": "ESPN",
+   "prob": 0.579,
+   "be": 0.535,
+   "why": "KenPom +16.6 vs. line +21.5",
+   "game": "3eb19fa8502a3b23ef67e3c16973e0d2",
+   "matchup": "Idaho @ Arizona St.",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Seton Hall",
+   "line": 7.5,
+   "price": -115,
+   "book": "FD",
+   "prob": 0.573,
+   "be": 0.535,
+   "why": "KenPom +3.0 vs. line +7.5",
+   "game": "4d1d26810af86a4006a39dbc32458ed2",
+   "matchup": "St. John's @ Seton Hall",
+   "tip": "8:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Boise St.",
+   "line": 3.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.567,
+   "be": 0.524,
+   "why": "KenPom -0.6 vs. line +3.5",
+   "game": "f90ab791968432700ab792d579fad387",
+   "matchup": "Boise St. @ New Mexico",
+   "tip": "3:30 PM",
+   "neutral": true,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Southeastern Louisiana",
+   "line": 16.5,
+   "price": -110,
+   "book": "FD",
+   "prob": 0.564,
+   "be": 0.524,
+   "why": "KenPom +12.6 vs. line +16.5",
+   "game": "eb0ecf30584c1b24bc08a8b7cbbfbeb0",
+   "matchup": "Southeastern Louisiana @ Dayton",
+   "tip": "7:00 PM",
+   "neutral": false,
+   "same_game": false
+  },
+  {
+   "type": "Spread",
+   "side": "Santa Clara",
+   "line": 2.5,
+   "price": -105,
+   "book": "FD",
+   "prob": 0.52,
+   "be": 0.512,
+   "why": "KenPom +1.3 vs. line +2.5",
+   "game": "d04896219d57dc57b3b2e237fcec9223",
+   "matchup": "Santa Clara @ Oregon St.",
+   "tip": "6:00 PM",
+   "neutral": true,
+   "same_game": false
+  }
+ ],
+ "top5_dropped": [],
+ "green_plays": []
+}
