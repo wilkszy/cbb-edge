@@ -1,23 +1,13 @@
 {
  "matched": {
   "Arizona St Sun Devils": "Arizona St.",
-  "Boise State Broncos": "Boise St.",
-  "Butler Bulldogs": "Butler",
   "Dayton Flyers": "Dayton",
-  "Georgetown Hoyas": "Georgetown",
+  "Florida Gators": "Florida",
   "Idaho Vandals": "Idaho",
-  "Marquette Golden Eagles": "Marquette",
-  "NJIT Highlanders": "NJIT",
-  "New Mexico Lobos": "New Mexico",
-  "Ohio Bobcats": "Ohio",
-  "Oregon St Beavers": "Oregon St.",
-  "Robert Morris Colonials": "Robert Morris",
   "SE Louisiana Lions": "Southeastern Louisiana",
-  "Santa Clara Broncos": "Santa Clara",
   "Seton Hall Pirates": "Seton Hall",
   "St. John's Red Storm": "St. John's",
-  "UConn Huskies": "Connecticut",
-  "Wagner Seahawks": "Wagner"
+  "Texas Longhorns": "Texas"
  },
  "unmatched": [],
  "collisions": {},

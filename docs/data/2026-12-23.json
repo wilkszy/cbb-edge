@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-23",
-  "generated": "Dec 23, 2026 11:49 AM ET",
+  "generated": "Dec 23, 2026 8:32 PM ET",
   "kenpom_through": "Tuesday, December 22",
   "hca": 3.2,
   "margin_sd": 13.0,
@@ -8,92 +8,6 @@
   "wp_blend": 0.5,
   "ml_min_edge": 0.03,
   "games": [
-    {
-      "id": "3eb19fa8502a3b23ef67e3c16973e0d2",
-      "tip": "8:00 PM",
-      "tip_iso": "2026-12-24T01:00:00+00:00",
-      "home": "Arizona St.",
-      "away": "Idaho",
-      "home_raw": "Arizona St Sun Devils",
-      "away_raw": "Idaho Vandals",
-      "home_rank": 62,
-      "away_rank": 219,
-      "home_conf": "B12",
-      "away_conf": "BSky",
-      "neutral": false,
-      "book_spread": -21.5,
-      "books": {
-        "FD": -20.5,
-        "ESPN": -21.5,
-        "DK": -21.5,
-        "BR": -21.5,
-        "MGM": -21.5
-      },
-      "proj_spread": -16.6,
-      "proj_score": "Idaho 63, Arizona St. 80",
-      "poss": 64.3,
-      "diff": -4.9,
-      "pick": "Idaho",
-      "best_line": {
-        "point": 21.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.899,
-      "mkt_home_wp": 0.95,
-      "model_home_wp": 0.924,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.091,
-      "away_luck": -0.168,
-      "proj_total": 143.1,
-      "proj_home_pts": 79.8,
-      "proj_away_pts": 63.3,
-      "imp_home": 83.5,
-      "imp_away": 62.0,
-      "book_total": 145.5,
-      "totals_books": {
-        "FD": 145.5,
-        "ESPN": 144.5,
-        "DK": 145.5,
-        "BR": 145.5,
-        "MGM": 145.5
-      },
-      "tot_diff": -2.4,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 145.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": -4750.0,
-      "ml_away": 1800.0,
-      "ml_edge": 0.026,
-      "conf_prob": 0.579,
-      "conf_greens": [],
-      "conf_reds": [
-        "mid_gap"
-      ],
-      "confidence": "Medium",
-      "top_plays": [
-        {
-          "type": "Spread",
-          "side": "Idaho",
-          "line": 21.5,
-          "price": -115,
-          "book": "ESPN",
-          "prob": 0.579,
-          "be": 0.535,
-          "why": "KenPom +16.6 vs. line +21.5",
-          "game": "3eb19fa8502a3b23ef67e3c16973e0d2",
-          "matchup": "Idaho @ Arizona St.",
-          "tip": "8:00 PM",
-          "neutral": false,
-          "same_game": false
-        }
-      ],
-      "opened_spread": -21.5
-    },
     {
       "id": "4d1d26810af86a4006a39dbc32458ed2",
       "tip": "8:00 PM",
@@ -107,26 +21,26 @@
       "home_conf": "BE",
       "away_conf": "BE",
       "neutral": false,
-      "book_spread": 7.5,
+      "book_spread": 13.0,
       "books": {
-        "FD": 7.5,
-        "ESPN": 7.5,
-        "DK": 7.5,
-        "BR": 7.5
+        "FD": 12.5,
+        "ESPN": 14.5,
+        "DK": 13.5,
+        "BR": 12.5
       },
       "proj_spread": 3.0,
       "proj_score": "St. John's 72, Seton Hall 69",
       "poss": 69.2,
-      "diff": 4.5,
+      "diff": 10.0,
       "pick": "Seton Hall",
       "best_line": {
-        "point": 7.5,
-        "price": -115,
-        "book": "FD"
+        "point": 14.5,
+        "price": -120,
+        "book": "ESPN"
       },
       "kp_home_wp": 0.408,
-      "mkt_home_wp": 0.268,
-      "model_home_wp": 0.338,
+      "mkt_home_wp": 0.121,
+      "model_home_wp": 0.264,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": 0.114,
@@ -134,32 +48,31 @@
       "proj_total": 140.4,
       "proj_home_pts": 68.7,
       "proj_away_pts": 71.7,
-      "imp_home": 67.0,
-      "imp_away": 74.5,
-      "book_total": 141.5,
+      "imp_home": 66.2,
+      "imp_away": 79.2,
+      "book_total": 145.5,
       "totals_books": {
-        "FD": 141.5,
-        "ESPN": 141.5,
-        "DK": 141.5,
-        "BR": 141.5,
-        "MGM": 141.5
+        "FD": 144.5,
+        "ESPN": 146.5,
+        "DK": 145.5,
+        "BR": 146.5,
+        "MGM": 142.5
       },
-      "tot_diff": -1.1,
+      "tot_diff": -5.1,
       "ou_pick": "Under",
       "ou_best": {
-        "point": 141.5,
+        "point": 146.5,
         "price": -110,
-        "book": "FD"
+        "book": "ESPN"
       },
-      "ml_home": 260,
-      "ml_away": -325,
-      "ml_edge": 0.07,
-      "conf_prob": 0.573,
+      "ml_home": 700,
+      "ml_away": -1400,
+      "ml_edge": 0.143,
+      "conf_prob": 0.649,
       "conf_greens": [
-        "power_dog"
+        "mid_spread"
       ],
       "conf_reds": [
-        "mid_gap",
         "comp_pick",
         "home"
       ],
@@ -184,96 +97,100 @@
       "opened_spread": 7.5
     },
     {
-      "id": "f90ab791968432700ab792d579fad387",
-      "tip": "3:30 PM",
-      "tip_iso": "2026-12-23T20:30:00+00:00",
-      "home": "New Mexico",
-      "away": "Boise St.",
-      "home_raw": "New Mexico Lobos",
-      "away_raw": "Boise State Broncos",
-      "home_rank": 83,
-      "away_rank": 80,
-      "home_conf": "MWC",
-      "away_conf": "P12",
-      "neutral": true,
-      "book_spread": -3.5,
+      "id": "3eb19fa8502a3b23ef67e3c16973e0d2",
+      "tip": "8:02 PM",
+      "tip_iso": "2026-12-24T01:02:07+00:00",
+      "home": "Arizona St.",
+      "away": "Idaho",
+      "home_raw": "Arizona St Sun Devils",
+      "away_raw": "Idaho Vandals",
+      "home_rank": 62,
+      "away_rank": 219,
+      "home_conf": "B12",
+      "away_conf": "BSky",
+      "neutral": false,
+      "book_spread": -13.5,
       "books": {
-        "FD": -3.5,
-        "DK": -3.5,
-        "ESPN": -3.5,
-        "BR": -3.5,
-        "MGM": -3.5
+        "FD": -12.5,
+        "ESPN": -13.5,
+        "DK": -12.5,
+        "BR": -13.5,
+        "MGM": -13.5
       },
-      "proj_spread": 0.6,
-      "proj_score": "Boise St. 83, New Mexico 83",
-      "poss": 75.1,
-      "diff": -4.1,
-      "pick": "Boise St.",
+      "proj_spread": -16.6,
+      "proj_score": "Idaho 63, Arizona St. 80",
+      "poss": 64.3,
+      "diff": 3.1,
+      "pick": "Arizona St.",
       "best_line": {
-        "point": 3.5,
-        "price": -110,
+        "point": -12.5,
+        "price": -114,
         "book": "FD"
       },
-      "kp_home_wp": 0.48,
-      "mkt_home_wp": 0.597,
-      "model_home_wp": 0.538,
+      "kp_home_wp": 0.899,
+      "mkt_home_wp": 0.891,
+      "model_home_wp": 0.895,
       "ml_min_edge": 0.03,
-      "neutral_src": "espn",
-      "home_luck": 0.052,
-      "away_luck": -0.023,
-      "proj_total": 165.9,
-      "proj_home_pts": 82.6,
-      "proj_away_pts": 83.3,
-      "imp_home": 83.5,
-      "imp_away": 80.0,
-      "book_total": 163.5,
+      "neutral_src": null,
+      "home_luck": -0.091,
+      "away_luck": -0.168,
+      "proj_total": 143.1,
+      "proj_home_pts": 79.8,
+      "proj_away_pts": 63.3,
+      "imp_home": 77.5,
+      "imp_away": 64.0,
+      "book_total": 141.5,
       "totals_books": {
-        "FD": 163.5,
-        "DK": 163.5,
-        "ESPN": 163.5,
-        "BR": 163.5,
-        "MGM": 163.5
+        "FD": 142.5,
+        "ESPN": 141.5,
+        "DK": 140.5,
+        "BR": 141.5,
+        "MGM": 142.5
       },
-      "tot_diff": 2.4,
+      "tot_diff": 1.6,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 163.5,
-        "price": -110,
-        "book": "FD"
+        "point": 140.5,
+        "price": -115,
+        "book": "DK"
       },
-      "ml_home": -166,
-      "ml_away": 136,
-      "ml_edge": 0.058,
-      "conf_prob": 0.567,
-      "conf_greens": [],
+      "ml_home": -1800,
+      "ml_away": 800,
+      "ml_edge": 0.004,
+      "conf_prob": 0.551,
+      "conf_greens": [
+        "mid_spread"
+      ],
       "conf_reds": [
         "mid_gap",
-        "comp_pick"
+        "comp_pick",
+        "home",
+        "fav"
       ],
-      "confidence": "Medium",
+      "confidence": "No chance",
       "top_plays": [
         {
           "type": "Spread",
-          "side": "Boise St.",
-          "line": 3.5,
-          "price": -110,
-          "book": "FD",
-          "prob": 0.567,
-          "be": 0.524,
-          "why": "KenPom -0.6 vs. line +3.5",
-          "game": "f90ab791968432700ab792d579fad387",
-          "matchup": "Boise St. @ New Mexico",
-          "tip": "3:30 PM",
-          "neutral": true,
+          "side": "Idaho",
+          "line": 21.5,
+          "price": -115,
+          "book": "ESPN",
+          "prob": 0.579,
+          "be": 0.535,
+          "why": "KenPom +16.6 vs. line +21.5",
+          "game": "3eb19fa8502a3b23ef67e3c16973e0d2",
+          "matchup": "Idaho @ Arizona St.",
+          "tip": "8:00 PM",
+          "neutral": false,
           "same_game": false
         }
       ],
-      "opened_spread": -3.5
+      "opened_spread": -21.5
     },
     {
       "id": "eb0ecf30584c1b24bc08a8b7cbbfbeb0",
-      "tip": "7:00 PM",
-      "tip_iso": "2026-12-24T00:00:00+00:00",
+      "tip": "7:02 PM",
+      "tip_iso": "2026-12-24T00:02:35+00:00",
       "home": "Dayton",
       "away": "Southeastern Louisiana",
       "home_raw": "Dayton Flyers",
@@ -283,27 +200,26 @@
       "home_conf": "A10",
       "away_conf": "Slnd",
       "neutral": false,
-      "book_spread": -16.5,
+      "book_spread": -15.5,
       "books": {
-        "FD": -16.5,
-        "ESPN": -16.5,
-        "DK": -16.5,
-        "BR": -16.5,
-        "MGM": -16.5
+        "FD": -15.5,
+        "DK": -15.5,
+        "BR": -15.5,
+        "MGM": -17.5
       },
       "proj_spread": -12.6,
       "proj_score": "Southeastern Louisiana 66, Dayton 78",
       "poss": 65.6,
-      "diff": -3.9,
+      "diff": -2.9,
       "pick": "Southeastern Louisiana",
       "best_line": {
-        "point": 16.5,
-        "price": -110,
-        "book": "FD"
+        "point": 17.5,
+        "price": -115,
+        "book": "MGM"
       },
       "kp_home_wp": 0.834,
-      "mkt_home_wp": 0.924,
-      "model_home_wp": 0.879,
+      "mkt_home_wp": 0.972,
+      "model_home_wp": 0.903,
       "ml_min_edge": 0.03,
       "neutral_src": null,
       "home_luck": -0.115,
@@ -311,33 +227,34 @@
       "proj_total": 144.4,
       "proj_home_pts": 78.5,
       "proj_away_pts": 65.9,
-      "imp_home": 79.5,
-      "imp_away": 63.0,
-      "book_total": 142.5,
+      "imp_home": 75.5,
+      "imp_away": 60.0,
+      "book_total": 135.5,
       "totals_books": {
-        "FD": 142.5,
-        "ESPN": 142.5,
-        "DK": 142.5,
-        "BR": 141.5,
-        "MGM": 142.5
+        "FD": 136.5,
+        "ESPN": 135.5,
+        "DK": 135.5,
+        "BR": 135.5,
+        "MGM": 134.5
       },
-      "tot_diff": 1.9,
+      "tot_diff": 8.9,
       "ou_pick": "Over",
       "ou_best": {
-        "point": 141.5,
-        "price": -115,
-        "book": "BR"
+        "point": 134.5,
+        "price": -110,
+        "book": "MGM"
       },
-      "ml_home": -2500,
-      "ml_away": 1150,
-      "ml_edge": 0.045,
-      "conf_prob": 0.564,
-      "conf_greens": [],
-      "conf_reds": [
-        "mid_gap",
-        "comp_pick"
+      "ml_home": -30000.0,
+      "ml_away": 3400.0,
+      "ml_edge": 0.069,
+      "conf_prob": 0.548,
+      "conf_greens": [
+        "mid_spread"
       ],
-      "confidence": "Medium",
+      "conf_reds": [
+        "mid_gap"
+      ],
+      "confidence": "No chance",
       "top_plays": [
         {
           "type": "Spread",
@@ -356,372 +273,6 @@
         }
       ],
       "opened_spread": -16.5
-    },
-    {
-      "id": "d04896219d57dc57b3b2e237fcec9223",
-      "tip": "6:00 PM",
-      "tip_iso": "2026-12-23T23:00:00+00:00",
-      "home": "Oregon St.",
-      "away": "Santa Clara",
-      "home_raw": "Oregon St Beavers",
-      "away_raw": "Santa Clara Broncos",
-      "home_rank": 79,
-      "away_rank": 88,
-      "home_conf": "P12",
-      "away_conf": "WCC",
-      "neutral": true,
-      "book_spread": -2.5,
-      "books": {
-        "FD": -2.5,
-        "DK": -2.5,
-        "ESPN": -2.5,
-        "BR": -2.5,
-        "MGM": -2.5
-      },
-      "proj_spread": -1.3,
-      "proj_score": "Santa Clara 86, Oregon St. 88",
-      "poss": 74.9,
-      "diff": -1.2,
-      "pick": "Santa Clara",
-      "best_line": {
-        "point": 2.5,
-        "price": -105,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.541,
-      "mkt_home_wp": 0.573,
-      "model_home_wp": 0.557,
-      "ml_min_edge": 0.03,
-      "neutral_src": "espn",
-      "home_luck": 0.031,
-      "away_luck": 0.013,
-      "proj_total": 173.6,
-      "proj_home_pts": 87.5,
-      "proj_away_pts": 86.1,
-      "imp_home": 85.0,
-      "imp_away": 82.5,
-      "book_total": 167.5,
-      "totals_books": {
-        "FD": 167.5,
-        "DK": 167.5,
-        "ESPN": 167.5,
-        "BR": 167.5,
-        "MGM": 167.5
-      },
-      "tot_diff": 6.1,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 167.5,
-        "price": -115,
-        "book": "FD"
-      },
-      "ml_home": -150,
-      "ml_away": 125,
-      "ml_edge": 0.016,
-      "conf_prob": 0.52,
-      "conf_greens": [],
-      "conf_reds": [],
-      "confidence": "Low",
-      "top_plays": [
-        {
-          "type": "Spread",
-          "side": "Santa Clara",
-          "line": 2.5,
-          "price": -105,
-          "book": "FD",
-          "prob": 0.52,
-          "be": 0.512,
-          "why": "KenPom +1.3 vs. line +2.5",
-          "game": "d04896219d57dc57b3b2e237fcec9223",
-          "matchup": "Santa Clara @ Oregon St.",
-          "tip": "6:00 PM",
-          "neutral": true,
-          "same_game": false
-        }
-      ],
-      "opened_spread": -2.5
-    },
-    {
-      "id": "c5b1174bdca532ceb0d71703e9d99fcb",
-      "tip": "1:00 PM",
-      "tip_iso": "2026-12-23T18:00:00+00:00",
-      "home": "Wagner",
-      "away": "NJIT",
-      "home_raw": "Wagner Seahawks",
-      "away_raw": "NJIT Highlanders",
-      "home_rank": 330,
-      "away_rank": 353,
-      "home_conf": "NEC",
-      "away_conf": "AE",
-      "neutral": false,
-      "book_spread": -4.5,
-      "books": {
-        "FD": -5.5,
-        "ESPN": -4.5,
-        "DK": -4.5,
-        "BR": -4.5,
-        "MGM": -5.5
-      },
-      "proj_spread": -5.6,
-      "proj_score": "NJIT 61, Wagner 67",
-      "poss": 66.3,
-      "diff": 1.1,
-      "pick": "Wagner",
-      "best_line": {
-        "point": -4.5,
-        "price": -115,
-        "book": "ESPN"
-      },
-      "kp_home_wp": 0.667,
-      "mkt_home_wp": 0.651,
-      "model_home_wp": 0.659,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": 0.031,
-      "away_luck": 0.025,
-      "proj_total": 127.8,
-      "proj_home_pts": 66.7,
-      "proj_away_pts": 61.1,
-      "imp_home": 67.5,
-      "imp_away": 63.0,
-      "book_total": 130.5,
-      "totals_books": {
-        "FD": 130.5,
-        "ESPN": 130.5,
-        "DK": 130.5,
-        "BR": 130.5,
-        "MGM": 130.5
-      },
-      "tot_diff": -2.7,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 130.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": -210,
-      "ml_away": 172,
-      "ml_edge": 0.008,
-      "conf_prob": 0.518,
-      "conf_greens": [],
-      "conf_reds": [
-        "home",
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "opened_spread": -4.5
-    },
-    {
-      "id": "421553b70393fe0baa93a7183df6d592",
-      "tip": "3:00 PM",
-      "tip_iso": "2026-12-23T20:00:00+00:00",
-      "home": "Connecticut",
-      "away": "Georgetown",
-      "home_raw": "UConn Huskies",
-      "away_raw": "Georgetown Hoyas",
-      "home_rank": 20,
-      "away_rank": 93,
-      "home_conf": "BE",
-      "away_conf": "BE",
-      "neutral": false,
-      "book_spread": -13.5,
-      "books": {
-        "FD": -12.5,
-        "DK": -13.5,
-        "ESPN": -13.5,
-        "BR": -13.5,
-        "MGM": -13.5
-      },
-      "proj_spread": -14.4,
-      "proj_score": "Georgetown 70, Connecticut 84",
-      "poss": 66.9,
-      "diff": 0.9,
-      "pick": "Connecticut",
-      "best_line": {
-        "point": -12.5,
-        "price": -120,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.866,
-      "mkt_home_wp": 0.88,
-      "model_home_wp": 0.873,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.061,
-      "away_luck": -0.055,
-      "proj_total": 153.8,
-      "proj_home_pts": 84.1,
-      "proj_away_pts": 69.7,
-      "imp_home": 79.5,
-      "imp_away": 66.0,
-      "book_total": 145.5,
-      "totals_books": {
-        "FD": 145.5,
-        "DK": 145.5,
-        "ESPN": 145.5,
-        "BR": 145.5,
-        "MGM": 145.5
-      },
-      "tot_diff": 8.3,
-      "ou_pick": "Over",
-      "ou_best": {
-        "point": 145.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": -1100,
-      "ml_away": 700,
-      "ml_edge": -0.007,
-      "conf_prob": 0.515,
-      "conf_greens": [],
-      "conf_reds": [
-        "home",
-        "fav"
-      ],
-      "confidence": "No chance",
-      "opened_spread": -13.5
-    },
-    {
-      "id": "cd2bcb6ae9f9859c55a181aef0ea047d",
-      "tip": "2:00 PM",
-      "tip_iso": "2026-12-23T19:00:00+00:00",
-      "home": "Robert Morris",
-      "away": "Ohio",
-      "home_raw": "Robert Morris Colonials",
-      "away_raw": "Ohio Bobcats",
-      "home_rank": 327,
-      "away_rank": 157,
-      "home_conf": "Horz",
-      "away_conf": "MAC",
-      "neutral": false,
-      "book_spread": 6.5,
-      "books": {
-        "FD": 6.5,
-        "ESPN": 6.5,
-        "DK": 6.5,
-        "BR": 7.5,
-        "MGM": 6.5
-      },
-      "proj_spread": 7.3,
-      "proj_score": "Ohio 77, Robert Morris 70",
-      "poss": 70.1,
-      "diff": -0.8,
-      "pick": "Ohio",
-      "best_line": {
-        "point": -6.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "kp_home_wp": 0.288,
-      "mkt_home_wp": 0.296,
-      "model_home_wp": 0.292,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.021,
-      "away_luck": 0.1,
-      "proj_total": 147.3,
-      "proj_home_pts": 70.0,
-      "proj_away_pts": 77.3,
-      "imp_home": 71.5,
-      "imp_away": 78.0,
-      "book_total": 149.5,
-      "totals_books": {
-        "FD": 149.5,
-        "ESPN": 149.5,
-        "DK": 149.5,
-        "BR": 148.5,
-        "MGM": 149.5
-      },
-      "tot_diff": -2.2,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 149.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": 220,
-      "ml_away": -270,
-      "ml_edge": 0.004,
-      "conf_prob": 0.513,
-      "conf_greens": [],
-      "conf_reds": [
-        "fav",
-        "short_fav"
-      ],
-      "confidence": "No chance",
-      "opened_spread": 6.5
-    },
-    {
-      "id": "29f48346f66ef6cd9d2bb37e496a54ce",
-      "tip": "6:00 PM",
-      "tip_iso": "2026-12-23T23:00:00+00:00",
-      "home": "Butler",
-      "away": "Marquette",
-      "home_raw": "Butler Bulldogs",
-      "away_raw": "Marquette Golden Eagles",
-      "home_rank": 91,
-      "away_rank": 23,
-      "home_conf": "BE",
-      "away_conf": "BE",
-      "neutral": false,
-      "book_spread": 7.5,
-      "books": {
-        "FD": 7.5,
-        "DK": 7.5,
-        "ESPN": 7.5,
-        "BR": 8.5,
-        "MGM": 7.5
-      },
-      "proj_spread": 6.8,
-      "proj_score": "Marquette 74, Butler 67",
-      "poss": 68.1,
-      "diff": 0.7,
-      "pick": "Butler",
-      "best_line": {
-        "point": 8.5,
-        "price": -117,
-        "book": "BR"
-      },
-      "kp_home_wp": 0.3,
-      "mkt_home_wp": 0.26,
-      "model_home_wp": 0.28,
-      "ml_min_edge": 0.03,
-      "neutral_src": null,
-      "home_luck": -0.057,
-      "away_luck": -0.129,
-      "proj_total": 140.6,
-      "proj_home_pts": 66.9,
-      "proj_away_pts": 73.7,
-      "imp_home": 69.5,
-      "imp_away": 77.0,
-      "book_total": 146.5,
-      "totals_books": {
-        "FD": 146.5,
-        "DK": 146.5,
-        "ESPN": 146.5,
-        "BR": 146.5,
-        "MGM": 146.5
-      },
-      "tot_diff": -5.9,
-      "ou_pick": "Under",
-      "ou_best": {
-        "point": 146.5,
-        "price": -110,
-        "book": "FD"
-      },
-      "ml_home": 270,
-      "ml_away": -335,
-      "ml_edge": 0.02,
-      "conf_prob": 0.512,
-      "conf_greens": [
-        "power_dog"
-      ],
-      "conf_reds": [
-        "home"
-      ],
-      "confidence": "No chance",
-      "opened_spread": 7.5
     }
   ],
   "top5": [
@@ -808,26 +359,26 @@
   "avg_t": 68.3,
   "track": {
     "started": "2026-11-13",
-    "pending": 9,
+    "pending": 3,
     "no_result": 3,
     "overall": {
-      "n": 1519,
+      "n": 1525,
       "proj_mae": 9.55,
       "book_mae": 9.3,
-      "proj_closer": 0.463,
+      "proj_closer": 0.464,
       "proj_win": 0.735,
-      "book_win": 0.742,
+      "book_win": 0.743,
       "ats": {
-        "w": 777,
-        "l": 741,
+        "w": 781,
+        "l": 743,
         "p": 1,
         "pct": 0.512
       },
       "ats_value": {
         "w": 109,
-        "l": 106,
+        "l": 107,
         "p": 0,
-        "pct": 0.507
+        "pct": 0.505
       },
       "ats_big": {
         "w": 157,
@@ -843,60 +394,60 @@
       },
       "big_book_bias": -0.3,
       "tot": {
-        "n": 1519,
-        "proj_mae": 13.53,
+        "n": 1525,
+        "proj_mae": 13.54,
         "book_mae": 13.29,
         "rec": {
-          "w": 768,
-          "l": 751,
+          "w": 770,
+          "l": 755,
           "p": 0,
-          "pct": 0.506
+          "pct": 0.505
         },
         "rec4": {
-          "w": 161,
-          "l": 143,
+          "w": 163,
+          "l": 144,
           "p": 0,
-          "pct": 0.53
+          "pct": 0.531
         }
       },
       "tt": {
-        "n": 3038,
-        "proj_mae": 8.34,
+        "n": 3050,
+        "proj_mae": 8.35,
         "book_mae": 8.14,
         "rec": {
-          "w": 1445,
-          "l": 1530,
-          "p": 63,
-          "pct": 0.486
+          "w": 1448,
+          "l": 1538,
+          "p": 64,
+          "pct": 0.485
         },
         "rec3": {
-          "w": 259,
-          "l": 264,
+          "w": 261,
+          "l": 267,
           "p": 11,
-          "pct": 0.495
+          "pct": 0.494
         },
         "over": {
-          "w": 738,
-          "l": 763,
-          "p": 27,
+          "w": 740,
+          "l": 765,
+          "p": 28,
           "pct": 0.492
         },
         "under": {
-          "w": 707,
-          "l": 767,
+          "w": 708,
+          "l": 773,
           "p": 36,
-          "pct": 0.48
+          "pct": 0.478
         }
       },
       "plays": {
         "rec": {
-          "w": 67,
-          "l": 68,
+          "w": 68,
+          "l": 69,
           "p": 0,
           "pct": 0.496
         },
-        "exp": 0.625,
-        "units": -16.53,
+        "exp": 0.623,
+        "units": -16.58,
         "by_type": {
           "Moneyline": {
             "w": 25,
@@ -905,8 +456,8 @@
             "pct": 0.49
           },
           "Spread": {
-            "w": 36,
-            "l": 32,
+            "w": 37,
+            "l": 33,
             "p": 0,
             "pct": 0.529
           },
@@ -979,32 +530,32 @@
         }
       },
       "ml": {
-        "n": 400,
+        "n": 401,
         "w": 155,
-        "units": -29.28,
+        "units": -30.28,
         "exp": 0.408
       }
     },
     "months": [
       {
         "month": "2026-12",
-        "n": 796,
-        "proj_mae": 9.11,
+        "n": 802,
+        "proj_mae": 9.12,
         "book_mae": 8.78,
-        "proj_closer": 0.452,
+        "proj_closer": 0.454,
         "proj_win": 0.752,
         "book_win": 0.76,
         "ats": {
-          "w": 397,
-          "l": 399,
+          "w": 401,
+          "l": 401,
           "p": 0,
-          "pct": 0.499
+          "pct": 0.5
         },
         "ats_value": {
           "w": 64,
-          "l": 58,
+          "l": 59,
           "p": 0,
-          "pct": 0.525
+          "pct": 0.52
         },
         "ats_big": {
           "w": 80,
@@ -1020,60 +571,60 @@
         },
         "big_book_bias": 1.0,
         "tot": {
-          "n": 796,
-          "proj_mae": 13.5,
-          "book_mae": 13.25,
+          "n": 802,
+          "proj_mae": 13.52,
+          "book_mae": 13.26,
           "rec": {
-            "w": 389,
-            "l": 407,
+            "w": 391,
+            "l": 411,
             "p": 0,
-            "pct": 0.489
+            "pct": 0.488
           },
           "rec4": {
-            "w": 71,
-            "l": 73,
+            "w": 73,
+            "l": 74,
             "p": 0,
-            "pct": 0.493
+            "pct": 0.497
           }
         },
         "tt": {
-          "n": 1592,
+          "n": 1604,
           "proj_mae": 8.22,
-          "book_mae": 8.0,
+          "book_mae": 7.99,
           "rec": {
-            "w": 739,
-            "l": 811,
-            "p": 42,
-            "pct": 0.477
+            "w": 742,
+            "l": 819,
+            "p": 43,
+            "pct": 0.475
           },
           "rec3": {
-            "w": 128,
-            "l": 128,
+            "w": 130,
+            "l": 131,
             "p": 7,
-            "pct": 0.5
+            "pct": 0.498
           },
           "over": {
-            "w": 351,
-            "l": 389,
-            "p": 16,
+            "w": 353,
+            "l": 391,
+            "p": 17,
             "pct": 0.474
           },
           "under": {
-            "w": 388,
-            "l": 422,
+            "w": 389,
+            "l": 428,
             "p": 26,
-            "pct": 0.479
+            "pct": 0.476
           }
         },
         "plays": {
           "rec": {
-            "w": 32,
-            "l": 33,
+            "w": 33,
+            "l": 34,
             "p": 0,
-            "pct": 0.492
+            "pct": 0.493
           },
-          "exp": 0.627,
-          "units": -9.21,
+          "exp": 0.624,
+          "units": -9.26,
           "by_type": {
             "Moneyline": {
               "w": 14,
@@ -1082,20 +633,20 @@
               "pct": 0.5
             },
             "Spread": {
-              "w": 18,
-              "l": 19,
+              "w": 19,
+              "l": 20,
               "p": 0,
-              "pct": 0.486
+              "pct": 0.487
             }
           }
         },
         "dropped_plays": null,
         "green": null,
         "ml": {
-          "n": 180,
+          "n": 181,
           "w": 63,
-          "units": -22.99,
-          "exp": 0.384
+          "units": -23.99,
+          "exp": 0.385
         }
       },
       {
@@ -1279,16 +830,16 @@
       {
         "label": "Under 2",
         "all": {
-          "w": 415,
-          "l": 376,
+          "w": 419,
+          "l": 377,
           "p": 1,
-          "pct": 0.525
+          "pct": 0.526
         },
         "comp": {
-          "w": 393,
-          "l": 350,
+          "w": 397,
+          "l": 351,
           "p": 1,
-          "pct": 0.529
+          "pct": 0.531
         },
         "big": {
           "w": 22,
@@ -1322,15 +873,15 @@
         "label": "3 to 5",
         "all": {
           "w": 138,
-          "l": 134,
+          "l": 135,
           "p": 0,
-          "pct": 0.507
+          "pct": 0.505
         },
         "comp": {
           "w": 90,
-          "l": 92,
+          "l": 93,
           "p": 0,
-          "pct": 0.495
+          "pct": 0.492
         },
         "big": {
           "w": 48,
@@ -2841,120 +2392,6 @@
         "imp_n": 9
       },
       {
-        "team": "Marquette",
-        "g": 8,
-        "w": 6,
-        "l": 2,
-        "kp_w": 7,
-        "kp_l": 1,
-        "upsets": 0,
-        "upset_losses": 1,
-        "beat": 5,
-        "short": 3,
-        "margin_vs": 7.4,
-        "pts_over": 4,
-        "pts_under": 4,
-        "pts_vs": 2.1,
-        "pts_n": 8,
-        "tot_over": 2,
-        "tot_under": 5,
-        "ats_w": 4,
-        "ats_l": 4,
-        "last": "2026-12-12",
-        "games": [
-          {
-            "date": "2026-12-12",
-            "opp": "Mississippi St.",
-            "at": "vs.",
-            "score": "73-59",
-            "won": true,
-            "proj": 9.4,
-            "margin": 14,
-            "line": -8.5
-          },
-          {
-            "date": "2026-12-09",
-            "opp": "New Hampshire",
-            "at": "vs.",
-            "score": "96-45",
-            "won": true,
-            "proj": 23.9,
-            "margin": 51,
-            "line": -32.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "Wisconsin",
-            "at": "vs.",
-            "score": "85-52",
-            "won": true,
-            "proj": 6.6,
-            "margin": 33,
-            "line": -6.5
-          },
-          {
-            "date": "2026-12-01",
-            "opp": "Wagner",
-            "at": "vs.",
-            "score": "73-47",
-            "won": true,
-            "proj": 25.2,
-            "margin": 26,
-            "line": -34.5
-          },
-          {
-            "date": "2026-11-25",
-            "opp": "Virginia",
-            "at": "vs.",
-            "score": "54-60",
-            "won": false,
-            "proj": -4.9,
-            "margin": -6,
-            "line": 5.5
-          },
-          {
-            "date": "2026-11-22",
-            "opp": "Chicago St.",
-            "at": "vs.",
-            "score": "106-62",
-            "won": true,
-            "proj": 26.3,
-            "margin": 44,
-            "line": -35.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Northern Illinois",
-            "at": "vs.",
-            "score": "79-65",
-            "won": true,
-            "proj": 22.4,
-            "margin": 14,
-            "line": -28.0
-          },
-          {
-            "date": "2026-11-15",
-            "opp": "Missouri",
-            "at": "vs.",
-            "score": "64-69",
-            "won": false,
-            "proj": 2.5,
-            "margin": -5,
-            "line": -1.5
-          }
-        ],
-        "tot_vs": -3.2,
-        "tot_n": 8,
-        "tb_over": 2,
-        "tb_under": 6,
-        "tb_vs": -7.5,
-        "tb_n": 8,
-        "imp_over": 3,
-        "imp_under": 5,
-        "imp_vs": -1.9,
-        "imp_n": 8
-      },
-      {
         "team": "Northern Arizona",
         "g": 7,
         "w": 2,
@@ -3533,6 +2970,130 @@
         "imp_under": 2,
         "imp_vs": 3.9,
         "imp_n": 8
+      },
+      {
+        "team": "Marquette",
+        "g": 9,
+        "w": 7,
+        "l": 2,
+        "kp_w": 8,
+        "kp_l": 1,
+        "upsets": 0,
+        "upset_losses": 1,
+        "beat": 5,
+        "short": 4,
+        "margin_vs": 6.2,
+        "pts_over": 5,
+        "pts_under": 4,
+        "pts_vs": 2.6,
+        "pts_n": 9,
+        "tot_over": 3,
+        "tot_under": 5,
+        "ats_w": 4,
+        "ats_l": 5,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Butler",
+            "at": "@",
+            "score": "80-77",
+            "won": true,
+            "proj": 6.8,
+            "margin": 3,
+            "line": -7.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "Mississippi St.",
+            "at": "vs.",
+            "score": "73-59",
+            "won": true,
+            "proj": 9.4,
+            "margin": 14,
+            "line": -8.5
+          },
+          {
+            "date": "2026-12-09",
+            "opp": "New Hampshire",
+            "at": "vs.",
+            "score": "96-45",
+            "won": true,
+            "proj": 23.9,
+            "margin": 51,
+            "line": -32.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "Wisconsin",
+            "at": "vs.",
+            "score": "85-52",
+            "won": true,
+            "proj": 6.6,
+            "margin": 33,
+            "line": -6.5
+          },
+          {
+            "date": "2026-12-01",
+            "opp": "Wagner",
+            "at": "vs.",
+            "score": "73-47",
+            "won": true,
+            "proj": 25.2,
+            "margin": 26,
+            "line": -34.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Virginia",
+            "at": "vs.",
+            "score": "54-60",
+            "won": false,
+            "proj": -4.9,
+            "margin": -6,
+            "line": 5.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "Chicago St.",
+            "at": "vs.",
+            "score": "106-62",
+            "won": true,
+            "proj": 26.3,
+            "margin": 44,
+            "line": -35.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Northern Illinois",
+            "at": "vs.",
+            "score": "79-65",
+            "won": true,
+            "proj": 22.4,
+            "margin": 14,
+            "line": -28.0
+          },
+          {
+            "date": "2026-11-15",
+            "opp": "Missouri",
+            "at": "vs.",
+            "score": "64-69",
+            "won": false,
+            "proj": 2.5,
+            "margin": -5,
+            "line": -1.5
+          }
+        ],
+        "tot_vs": -1.1,
+        "tot_n": 9,
+        "tb_over": 3,
+        "tb_under": 6,
+        "tb_vs": -5.5,
+        "tb_n": 9,
+        "imp_over": 4,
+        "imp_under": 5,
+        "imp_vs": -1.4,
+        "imp_n": 9
       },
       {
         "team": "BYU",
@@ -6599,6 +6160,150 @@
         "imp_n": 7
       },
       {
+        "team": "Santa Clara",
+        "g": 11,
+        "w": 7,
+        "l": 4,
+        "kp_w": 6,
+        "kp_l": 5,
+        "upsets": 3,
+        "upset_losses": 2,
+        "beat": 7,
+        "short": 4,
+        "margin_vs": 4.4,
+        "pts_over": 6,
+        "pts_under": 5,
+        "pts_vs": 2.1,
+        "pts_n": 11,
+        "tot_over": 5,
+        "tot_under": 6,
+        "ats_w": 7,
+        "ats_l": 4,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Oregon St.",
+            "at": "@",
+            "score": "100-85",
+            "won": true,
+            "proj": -1.3,
+            "margin": 15,
+            "line": 2.5
+          },
+          {
+            "date": "2026-12-21",
+            "opp": "Boise St.",
+            "at": "@",
+            "score": "83-75",
+            "won": true,
+            "proj": -3.4,
+            "margin": 8,
+            "line": 4.5
+          },
+          {
+            "date": "2026-12-14",
+            "opp": "McNeese",
+            "at": "vs.",
+            "score": "84-86",
+            "won": false,
+            "proj": 2.8,
+            "margin": -2,
+            "line": -3.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "Murray St.",
+            "at": "vs.",
+            "score": "65-83",
+            "won": false,
+            "proj": -2.4,
+            "margin": -18,
+            "line": 4.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "Grand Canyon",
+            "at": "@",
+            "score": "78-83",
+            "won": false,
+            "proj": -7.3,
+            "margin": -5,
+            "line": 7.5
+          },
+          {
+            "date": "2026-12-02",
+            "opp": "Fresno St.",
+            "at": "vs.",
+            "score": "101-76",
+            "won": true,
+            "proj": 11.4,
+            "margin": 25,
+            "line": -12.5
+          },
+          {
+            "date": "2026-11-28",
+            "opp": "Utah Tech",
+            "at": "vs.",
+            "score": "79-52",
+            "won": true,
+            "proj": 15.7,
+            "margin": 27,
+            "line": -16.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Nevada",
+            "at": "vs.",
+            "score": "85-66",
+            "won": true,
+            "proj": -0.2,
+            "margin": 19,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-23",
+            "opp": "Illinois St.",
+            "at": "vs.",
+            "score": "102-99",
+            "won": true,
+            "proj": 4.6,
+            "margin": 3,
+            "line": -3.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "VCU",
+            "at": "vs.",
+            "score": "77-83",
+            "won": false,
+            "proj": 1.0,
+            "margin": -6,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "New Mexico",
+            "at": "vs.",
+            "score": "90-85",
+            "won": true,
+            "proj": 1.6,
+            "margin": 5,
+            "line": 1.5
+          }
+        ],
+        "tot_vs": -0.1,
+        "tot_n": 11,
+        "tb_over": 5,
+        "tb_under": 6,
+        "tb_vs": 2.9,
+        "tb_n": 11,
+        "imp_over": 7,
+        "imp_under": 4,
+        "imp_vs": 4.0,
+        "imp_n": 11
+      },
+      {
         "team": "St. Thomas",
         "g": 11,
         "w": 7,
@@ -6969,140 +6674,6 @@
         "imp_under": 5,
         "imp_vs": 0.2,
         "imp_n": 8
-      },
-      {
-        "team": "Oregon St.",
-        "g": 10,
-        "w": 9,
-        "l": 1,
-        "kp_w": 9,
-        "kp_l": 1,
-        "upsets": 1,
-        "upset_losses": 1,
-        "beat": 5,
-        "short": 5,
-        "margin_vs": 4.4,
-        "pts_over": 7,
-        "pts_under": 3,
-        "pts_vs": 6.5,
-        "pts_n": 10,
-        "tot_over": 6,
-        "tot_under": 4,
-        "ats_w": 6,
-        "ats_l": 4,
-        "last": "2026-12-21",
-        "games": [
-          {
-            "date": "2026-12-21",
-            "opp": "New Mexico",
-            "at": "vs.",
-            "score": "79-83",
-            "won": false,
-            "proj": 0.9,
-            "margin": -4,
-            "line": 1.5
-          },
-          {
-            "date": "2026-12-17",
-            "opp": "Cleveland St.",
-            "at": "vs.",
-            "score": "107-76",
-            "won": true,
-            "proj": 21.0,
-            "margin": 31,
-            "line": -22.5
-          },
-          {
-            "date": "2026-12-14",
-            "opp": "Arizona St.",
-            "at": "vs.",
-            "score": "83-81",
-            "won": true,
-            "proj": 2.3,
-            "margin": 2,
-            "line": -1.5
-          },
-          {
-            "date": "2026-12-11",
-            "opp": "Lamar",
-            "at": "vs.",
-            "score": "117-90",
-            "won": true,
-            "proj": 13.4,
-            "margin": 27,
-            "line": -15.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "Southern Miss",
-            "at": "vs.",
-            "score": "99-85",
-            "won": true,
-            "proj": 18.4,
-            "margin": 14,
-            "line": -17.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "San Francisco",
-            "at": "@",
-            "score": "87-73",
-            "won": true,
-            "proj": 9.6,
-            "margin": 14,
-            "line": -8.5
-          },
-          {
-            "date": "2026-11-23",
-            "opp": "Tulsa",
-            "at": "vs.",
-            "score": "69-66",
-            "won": true,
-            "proj": 4.5,
-            "margin": 3,
-            "line": -6.5
-          },
-          {
-            "date": "2026-11-19",
-            "opp": "Oregon",
-            "at": "@",
-            "score": "82-71",
-            "won": true,
-            "proj": -3.6,
-            "margin": 11,
-            "line": 1.5
-          },
-          {
-            "date": "2026-11-16",
-            "opp": "East Texas A&M",
-            "at": "vs.",
-            "score": "109-71",
-            "won": true,
-            "proj": 13.5,
-            "margin": 38,
-            "line": -15.5
-          },
-          {
-            "date": "2026-11-13",
-            "opp": "Mississippi Valley St.",
-            "at": "vs.",
-            "score": "81-65",
-            "won": true,
-            "proj": 28.0,
-            "margin": 16,
-            "line": -34.5
-          }
-        ],
-        "tot_vs": 8.6,
-        "tot_n": 10,
-        "tb_over": 6,
-        "tb_under": 4,
-        "tb_vs": 9.3,
-        "tb_n": 10,
-        "imp_over": 7,
-        "imp_under": 3,
-        "imp_vs": 6.3,
-        "imp_n": 10
       },
       {
         "team": "Rice",
@@ -10219,140 +9790,6 @@
         "imp_n": 9
       },
       {
-        "team": "Santa Clara",
-        "g": 10,
-        "w": 6,
-        "l": 4,
-        "kp_w": 6,
-        "kp_l": 4,
-        "upsets": 2,
-        "upset_losses": 2,
-        "beat": 6,
-        "short": 4,
-        "margin_vs": 3.2,
-        "pts_over": 5,
-        "pts_under": 5,
-        "pts_vs": 1.0,
-        "pts_n": 10,
-        "tot_over": 4,
-        "tot_under": 6,
-        "ats_w": 6,
-        "ats_l": 4,
-        "last": "2026-12-21",
-        "games": [
-          {
-            "date": "2026-12-21",
-            "opp": "Boise St.",
-            "at": "@",
-            "score": "83-75",
-            "won": true,
-            "proj": -3.4,
-            "margin": 8,
-            "line": 4.5
-          },
-          {
-            "date": "2026-12-14",
-            "opp": "McNeese",
-            "at": "vs.",
-            "score": "84-86",
-            "won": false,
-            "proj": 2.8,
-            "margin": -2,
-            "line": -3.5
-          },
-          {
-            "date": "2026-12-12",
-            "opp": "Murray St.",
-            "at": "vs.",
-            "score": "65-83",
-            "won": false,
-            "proj": -2.4,
-            "margin": -18,
-            "line": 4.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "Grand Canyon",
-            "at": "@",
-            "score": "78-83",
-            "won": false,
-            "proj": -7.3,
-            "margin": -5,
-            "line": 7.5
-          },
-          {
-            "date": "2026-12-02",
-            "opp": "Fresno St.",
-            "at": "vs.",
-            "score": "101-76",
-            "won": true,
-            "proj": 11.4,
-            "margin": 25,
-            "line": -12.5
-          },
-          {
-            "date": "2026-11-28",
-            "opp": "Utah Tech",
-            "at": "vs.",
-            "score": "79-52",
-            "won": true,
-            "proj": 15.7,
-            "margin": 27,
-            "line": -16.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "Nevada",
-            "at": "vs.",
-            "score": "85-66",
-            "won": true,
-            "proj": -0.2,
-            "margin": 19,
-            "line": 1.5
-          },
-          {
-            "date": "2026-11-23",
-            "opp": "Illinois St.",
-            "at": "vs.",
-            "score": "102-99",
-            "won": true,
-            "proj": 4.6,
-            "margin": 3,
-            "line": -3.5
-          },
-          {
-            "date": "2026-11-19",
-            "opp": "VCU",
-            "at": "vs.",
-            "score": "77-83",
-            "won": false,
-            "proj": 1.0,
-            "margin": -6,
-            "line": -1.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "New Mexico",
-            "at": "vs.",
-            "score": "90-85",
-            "won": true,
-            "proj": 1.6,
-            "margin": 5,
-            "line": 1.5
-          }
-        ],
-        "tot_vs": -1.3,
-        "tot_n": 10,
-        "tb_over": 4,
-        "tb_under": 6,
-        "tb_vs": 1.4,
-        "tb_n": 10,
-        "imp_over": 6,
-        "imp_under": 4,
-        "imp_vs": 2.6,
-        "imp_n": 10
-      },
-      {
         "team": "Murray St.",
         "g": 8,
         "w": 7,
@@ -10911,6 +10348,130 @@
         "imp_under": 5,
         "imp_vs": -1.5,
         "imp_n": 10
+      },
+      {
+        "team": "Connecticut",
+        "g": 9,
+        "w": 6,
+        "l": 3,
+        "kp_w": 6,
+        "kp_l": 3,
+        "upsets": 1,
+        "upset_losses": 1,
+        "beat": 6,
+        "short": 3,
+        "margin_vs": 2.9,
+        "pts_over": 6,
+        "pts_under": 3,
+        "pts_vs": 3.6,
+        "pts_n": 9,
+        "tot_over": 5,
+        "tot_under": 4,
+        "ats_w": 5,
+        "ats_l": 4,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Georgetown",
+            "at": "vs.",
+            "score": "87-63",
+            "won": true,
+            "proj": 14.4,
+            "margin": 24,
+            "line": -13.5
+          },
+          {
+            "date": "2026-12-15",
+            "opp": "Delaware St.",
+            "at": "vs.",
+            "score": "97-54",
+            "won": true,
+            "proj": 31.5,
+            "margin": 43,
+            "line": -42.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "Kansas",
+            "at": "vs.",
+            "score": "84-77",
+            "won": true,
+            "proj": -2.3,
+            "margin": 7,
+            "line": -4.5
+          },
+          {
+            "date": "2026-12-08",
+            "opp": "Mississippi Valley St.",
+            "at": "vs.",
+            "score": "86-50",
+            "won": true,
+            "proj": 33.0,
+            "margin": 36,
+            "line": -43.5
+          },
+          {
+            "date": "2026-12-04",
+            "opp": "Illinois",
+            "at": "@",
+            "score": "68-90",
+            "won": false,
+            "proj": -5.1,
+            "margin": -22,
+            "line": 4.5
+          },
+          {
+            "date": "2026-11-30",
+            "opp": "Rider",
+            "at": "vs.",
+            "score": "103-49",
+            "won": true,
+            "proj": 33.6,
+            "margin": 54,
+            "line": -44.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Duke",
+            "at": "vs.",
+            "score": "63-77",
+            "won": false,
+            "proj": 0.3,
+            "margin": -14,
+            "line": -2.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Arizona",
+            "at": "@",
+            "score": "79-85",
+            "won": false,
+            "proj": -2.3,
+            "margin": -6,
+            "line": 3.5
+          },
+          {
+            "date": "2026-11-13",
+            "opp": "Ohio St.",
+            "at": "vs.",
+            "score": "84-68",
+            "won": true,
+            "proj": 8.9,
+            "margin": 16,
+            "line": -11.5
+          }
+        ],
+        "tot_vs": 4.3,
+        "tot_n": 9,
+        "tb_over": 6,
+        "tb_under": 3,
+        "tb_vs": 5.3,
+        "tb_n": 9,
+        "imp_over": 6,
+        "imp_under": 3,
+        "imp_vs": 1.7,
+        "imp_n": 9
       },
       {
         "team": "Tulsa",
@@ -11843,6 +11404,150 @@
         "imp_under": 3,
         "imp_vs": 4.0,
         "imp_n": 8
+      },
+      {
+        "team": "Oregon St.",
+        "g": 11,
+        "w": 9,
+        "l": 2,
+        "kp_w": 10,
+        "kp_l": 1,
+        "upsets": 1,
+        "upset_losses": 2,
+        "beat": 5,
+        "short": 6,
+        "margin_vs": 2.5,
+        "pts_over": 7,
+        "pts_under": 4,
+        "pts_vs": 5.7,
+        "pts_n": 11,
+        "tot_over": 7,
+        "tot_under": 4,
+        "ats_w": 6,
+        "ats_l": 5,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Santa Clara",
+            "at": "vs.",
+            "score": "85-100",
+            "won": false,
+            "proj": 1.3,
+            "margin": -15,
+            "line": -2.5
+          },
+          {
+            "date": "2026-12-21",
+            "opp": "New Mexico",
+            "at": "vs.",
+            "score": "79-83",
+            "won": false,
+            "proj": 0.9,
+            "margin": -4,
+            "line": 1.5
+          },
+          {
+            "date": "2026-12-17",
+            "opp": "Cleveland St.",
+            "at": "vs.",
+            "score": "107-76",
+            "won": true,
+            "proj": 21.0,
+            "margin": 31,
+            "line": -22.5
+          },
+          {
+            "date": "2026-12-14",
+            "opp": "Arizona St.",
+            "at": "vs.",
+            "score": "83-81",
+            "won": true,
+            "proj": 2.3,
+            "margin": 2,
+            "line": -1.5
+          },
+          {
+            "date": "2026-12-11",
+            "opp": "Lamar",
+            "at": "vs.",
+            "score": "117-90",
+            "won": true,
+            "proj": 13.4,
+            "margin": 27,
+            "line": -15.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "Southern Miss",
+            "at": "vs.",
+            "score": "99-85",
+            "won": true,
+            "proj": 18.4,
+            "margin": 14,
+            "line": -17.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "San Francisco",
+            "at": "@",
+            "score": "87-73",
+            "won": true,
+            "proj": 9.6,
+            "margin": 14,
+            "line": -8.5
+          },
+          {
+            "date": "2026-11-23",
+            "opp": "Tulsa",
+            "at": "vs.",
+            "score": "69-66",
+            "won": true,
+            "proj": 4.5,
+            "margin": 3,
+            "line": -6.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "Oregon",
+            "at": "@",
+            "score": "82-71",
+            "won": true,
+            "proj": -3.6,
+            "margin": 11,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-16",
+            "opp": "East Texas A&M",
+            "at": "vs.",
+            "score": "109-71",
+            "won": true,
+            "proj": 13.5,
+            "margin": 38,
+            "line": -15.5
+          },
+          {
+            "date": "2026-11-13",
+            "opp": "Mississippi Valley St.",
+            "at": "vs.",
+            "score": "81-65",
+            "won": true,
+            "proj": 28.0,
+            "margin": 16,
+            "line": -34.5
+          }
+        ],
+        "tot_vs": 8.8,
+        "tot_n": 11,
+        "tb_over": 7,
+        "tb_under": 4,
+        "tb_vs": 10.0,
+        "tb_n": 11,
+        "imp_over": 7,
+        "imp_under": 3,
+        "imp_vs": 5.7,
+        "imp_n": 11
       },
       {
         "team": "Buffalo",
@@ -13923,120 +13628,6 @@
         "imp_n": 9
       },
       {
-        "team": "Georgetown",
-        "g": 8,
-        "w": 6,
-        "l": 2,
-        "kp_w": 5,
-        "kp_l": 3,
-        "upsets": 1,
-        "upset_losses": 0,
-        "beat": 4,
-        "short": 4,
-        "margin_vs": 2.1,
-        "pts_over": 7,
-        "pts_under": 1,
-        "pts_vs": 8.0,
-        "pts_n": 8,
-        "tot_over": 6,
-        "tot_under": 2,
-        "ats_w": 3,
-        "ats_l": 5,
-        "last": "2026-12-16",
-        "games": [
-          {
-            "date": "2026-12-16",
-            "opp": "Sacred Heart",
-            "at": "vs.",
-            "score": "97-79",
-            "won": true,
-            "proj": 21.9,
-            "margin": 18,
-            "line": -21.5
-          },
-          {
-            "date": "2026-12-12",
-            "opp": "North Carolina",
-            "at": "vs.",
-            "score": "71-79",
-            "won": false,
-            "proj": -0.4,
-            "margin": -8,
-            "line": -1.5
-          },
-          {
-            "date": "2026-12-09",
-            "opp": "Rider",
-            "at": "vs.",
-            "score": "119-87",
-            "won": true,
-            "proj": 25.4,
-            "margin": 32,
-            "line": -28.5
-          },
-          {
-            "date": "2026-12-02",
-            "opp": "UMass Lowell",
-            "at": "vs.",
-            "score": "93-82",
-            "won": true,
-            "proj": 14.5,
-            "margin": 11,
-            "line": -19.5
-          },
-          {
-            "date": "2026-11-26",
-            "opp": "Texas",
-            "at": "@",
-            "score": "83-92",
-            "won": false,
-            "proj": -10.5,
-            "margin": -9,
-            "line": 7.5
-          },
-          {
-            "date": "2026-11-21",
-            "opp": "Coppin St.",
-            "at": "vs.",
-            "score": "84-60",
-            "won": true,
-            "proj": 24.8,
-            "margin": 24,
-            "line": -31.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Navy",
-            "at": "vs.",
-            "score": "84-53",
-            "won": true,
-            "proj": 18.2,
-            "margin": 31,
-            "line": -21.5
-          },
-          {
-            "date": "2026-11-13",
-            "opp": "Clemson",
-            "at": "@",
-            "score": "85-78",
-            "won": true,
-            "proj": -4.8,
-            "margin": 7,
-            "line": 4.5
-          }
-        ],
-        "tot_vs": 13.8,
-        "tot_n": 8,
-        "tb_over": 6,
-        "tb_under": 2,
-        "tb_vs": 15.6,
-        "tb_n": 8,
-        "imp_over": 6,
-        "imp_under": 2,
-        "imp_vs": 7.4,
-        "imp_n": 8
-      },
-      {
         "team": "Eastern Michigan",
         "g": 8,
         "w": 5,
@@ -14148,120 +13739,6 @@
         "imp_over": 2,
         "imp_under": 6,
         "imp_vs": 0.6,
-        "imp_n": 8
-      },
-      {
-        "team": "Connecticut",
-        "g": 8,
-        "w": 5,
-        "l": 3,
-        "kp_w": 5,
-        "kp_l": 3,
-        "upsets": 1,
-        "upset_losses": 1,
-        "beat": 5,
-        "short": 3,
-        "margin_vs": 2.0,
-        "pts_over": 5,
-        "pts_under": 3,
-        "pts_vs": 3.7,
-        "pts_n": 8,
-        "tot_over": 5,
-        "tot_under": 3,
-        "ats_w": 4,
-        "ats_l": 4,
-        "last": "2026-12-15",
-        "games": [
-          {
-            "date": "2026-12-15",
-            "opp": "Delaware St.",
-            "at": "vs.",
-            "score": "97-54",
-            "won": true,
-            "proj": 31.5,
-            "margin": 43,
-            "line": -42.5
-          },
-          {
-            "date": "2026-12-12",
-            "opp": "Kansas",
-            "at": "vs.",
-            "score": "84-77",
-            "won": true,
-            "proj": -2.3,
-            "margin": 7,
-            "line": -4.5
-          },
-          {
-            "date": "2026-12-08",
-            "opp": "Mississippi Valley St.",
-            "at": "vs.",
-            "score": "86-50",
-            "won": true,
-            "proj": 33.0,
-            "margin": 36,
-            "line": -43.5
-          },
-          {
-            "date": "2026-12-04",
-            "opp": "Illinois",
-            "at": "@",
-            "score": "68-90",
-            "won": false,
-            "proj": -5.1,
-            "margin": -22,
-            "line": 4.5
-          },
-          {
-            "date": "2026-11-30",
-            "opp": "Rider",
-            "at": "vs.",
-            "score": "103-49",
-            "won": true,
-            "proj": 33.6,
-            "margin": 54,
-            "line": -44.5
-          },
-          {
-            "date": "2026-11-25",
-            "opp": "Duke",
-            "at": "vs.",
-            "score": "63-77",
-            "won": false,
-            "proj": 0.3,
-            "margin": -14,
-            "line": -2.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Arizona",
-            "at": "@",
-            "score": "79-85",
-            "won": false,
-            "proj": -2.3,
-            "margin": -6,
-            "line": 3.5
-          },
-          {
-            "date": "2026-11-13",
-            "opp": "Ohio St.",
-            "at": "vs.",
-            "score": "84-68",
-            "won": true,
-            "proj": 8.9,
-            "margin": 16,
-            "line": -11.5
-          }
-        ],
-        "tot_vs": 5.4,
-        "tot_n": 8,
-        "tb_over": 5,
-        "tb_under": 3,
-        "tb_vs": 5.4,
-        "tb_n": 8,
-        "imp_over": 5,
-        "imp_under": 3,
-        "imp_vs": 1.0,
         "imp_n": 8
       },
       {
@@ -15738,120 +15215,6 @@
         "imp_over": 3,
         "imp_under": 5,
         "imp_vs": -0.4,
-        "imp_n": 8
-      },
-      {
-        "team": "Robert Morris",
-        "g": 8,
-        "w": 2,
-        "l": 6,
-        "kp_w": 1,
-        "kp_l": 7,
-        "upsets": 2,
-        "upset_losses": 1,
-        "beat": 3,
-        "short": 5,
-        "margin_vs": 1.7,
-        "pts_over": 4,
-        "pts_under": 4,
-        "pts_vs": -1.2,
-        "pts_n": 8,
-        "tot_over": 3,
-        "tot_under": 5,
-        "ats_w": 2,
-        "ats_l": 6,
-        "last": "2026-12-13",
-        "games": [
-          {
-            "date": "2026-12-13",
-            "opp": "Monmouth",
-            "at": "vs.",
-            "score": "76-57",
-            "won": true,
-            "proj": -0.9,
-            "margin": 19,
-            "line": 1.5
-          },
-          {
-            "date": "2026-12-09",
-            "opp": "Duquesne",
-            "at": "@",
-            "score": "43-66",
-            "won": false,
-            "proj": -7.7,
-            "margin": -23,
-            "line": 9.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "Youngstown St.",
-            "at": "vs.",
-            "score": "59-69",
-            "won": false,
-            "proj": 1.2,
-            "margin": -10,
-            "line": -1.5
-          },
-          {
-            "date": "2026-12-02",
-            "opp": "IU Indy",
-            "at": "@",
-            "score": "67-70",
-            "won": false,
-            "proj": -2.6,
-            "margin": -3,
-            "line": 2.5
-          },
-          {
-            "date": "2026-11-28",
-            "opp": "Northern Iowa",
-            "at": "@",
-            "score": "60-71",
-            "won": false,
-            "proj": -5.9,
-            "margin": -11,
-            "line": 6.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "Lamar",
-            "at": "vs.",
-            "score": "87-62",
-            "won": true,
-            "proj": -0.9,
-            "margin": 25,
-            "line": 3.5
-          },
-          {
-            "date": "2026-11-22",
-            "opp": "New Mexico St.",
-            "at": "@",
-            "score": "79-84",
-            "won": false,
-            "proj": -3.1,
-            "margin": -5,
-            "line": 1.5
-          },
-          {
-            "date": "2026-11-19",
-            "opp": "Toledo",
-            "at": "@",
-            "score": "76-83",
-            "won": false,
-            "proj": -8.8,
-            "margin": -7,
-            "line": 6.5
-          }
-        ],
-        "tot_vs": -4.1,
-        "tot_n": 8,
-        "tb_over": 2,
-        "tb_under": 6,
-        "tb_vs": -3.9,
-        "tb_n": 8,
-        "imp_over": 4,
-        "imp_under": 4,
-        "imp_vs": -1.0,
         "imp_n": 8
       },
       {
@@ -18265,100 +17628,6 @@
         "imp_n": 8
       },
       {
-        "team": "Wagner",
-        "g": 6,
-        "w": 1,
-        "l": 5,
-        "kp_w": 1,
-        "kp_l": 5,
-        "upsets": 0,
-        "upset_losses": 0,
-        "beat": 3,
-        "short": 3,
-        "margin_vs": 1.1,
-        "pts_over": 2,
-        "pts_under": 4,
-        "pts_vs": -5.7,
-        "pts_n": 6,
-        "tot_over": 1,
-        "tot_under": 5,
-        "ats_w": 4,
-        "ats_l": 2,
-        "last": "2026-12-12",
-        "games": [
-          {
-            "date": "2026-12-12",
-            "opp": "UMBC",
-            "at": "vs.",
-            "score": "62-51",
-            "won": true,
-            "proj": 1.9,
-            "margin": 11,
-            "line": 1.5
-          },
-          {
-            "date": "2026-12-08",
-            "opp": "St. John's",
-            "at": "@",
-            "score": "55-85",
-            "won": false,
-            "proj": -32.2,
-            "margin": -30,
-            "line": 40.5
-          },
-          {
-            "date": "2026-12-04",
-            "opp": "High Point",
-            "at": "@",
-            "score": "46-79",
-            "won": false,
-            "proj": -23.8,
-            "margin": -33,
-            "line": 25.5
-          },
-          {
-            "date": "2026-12-01",
-            "opp": "Marquette",
-            "at": "@",
-            "score": "47-73",
-            "won": false,
-            "proj": -25.2,
-            "margin": -26,
-            "line": 34.5
-          },
-          {
-            "date": "2026-11-20",
-            "opp": "Maryland",
-            "at": "@",
-            "score": "45-62",
-            "won": false,
-            "proj": -24.9,
-            "margin": -17,
-            "line": 35.5
-          },
-          {
-            "date": "2026-11-17",
-            "opp": "Saint Joseph's",
-            "at": "@",
-            "score": "65-84",
-            "won": false,
-            "proj": -16.1,
-            "margin": -19,
-            "line": 16.5
-          }
-        ],
-        "tot_vs": -12.4,
-        "tot_n": 6,
-        "tb_over": 1,
-        "tb_under": 5,
-        "tb_vs": -13.5,
-        "tb_n": 6,
-        "imp_over": 2,
-        "imp_under": 4,
-        "imp_vs": -3.4,
-        "imp_n": 6
-      },
-      {
         "team": "CSUN",
         "g": 8,
         "w": 5,
@@ -18986,6 +18255,130 @@
         "imp_over": 4,
         "imp_under": 5,
         "imp_vs": -1.4,
+        "imp_n": 9
+      },
+      {
+        "team": "Georgetown",
+        "g": 9,
+        "w": 6,
+        "l": 3,
+        "kp_w": 5,
+        "kp_l": 4,
+        "upsets": 1,
+        "upset_losses": 0,
+        "beat": 4,
+        "short": 5,
+        "margin_vs": 0.8,
+        "pts_over": 7,
+        "pts_under": 2,
+        "pts_vs": 6.3,
+        "pts_n": 9,
+        "tot_over": 6,
+        "tot_under": 3,
+        "ats_w": 3,
+        "ats_l": 6,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Connecticut",
+            "at": "@",
+            "score": "63-87",
+            "won": false,
+            "proj": -14.4,
+            "margin": -24,
+            "line": 13.5
+          },
+          {
+            "date": "2026-12-16",
+            "opp": "Sacred Heart",
+            "at": "vs.",
+            "score": "97-79",
+            "won": true,
+            "proj": 21.9,
+            "margin": 18,
+            "line": -21.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "North Carolina",
+            "at": "vs.",
+            "score": "71-79",
+            "won": false,
+            "proj": -0.4,
+            "margin": -8,
+            "line": -1.5
+          },
+          {
+            "date": "2026-12-09",
+            "opp": "Rider",
+            "at": "vs.",
+            "score": "119-87",
+            "won": true,
+            "proj": 25.4,
+            "margin": 32,
+            "line": -28.5
+          },
+          {
+            "date": "2026-12-02",
+            "opp": "UMass Lowell",
+            "at": "vs.",
+            "score": "93-82",
+            "won": true,
+            "proj": 14.5,
+            "margin": 11,
+            "line": -19.5
+          },
+          {
+            "date": "2026-11-26",
+            "opp": "Texas",
+            "at": "@",
+            "score": "83-92",
+            "won": false,
+            "proj": -10.5,
+            "margin": -9,
+            "line": 7.5
+          },
+          {
+            "date": "2026-11-21",
+            "opp": "Coppin St.",
+            "at": "vs.",
+            "score": "84-60",
+            "won": true,
+            "proj": 24.8,
+            "margin": 24,
+            "line": -31.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Navy",
+            "at": "vs.",
+            "score": "84-53",
+            "won": true,
+            "proj": 18.2,
+            "margin": 31,
+            "line": -21.5
+          },
+          {
+            "date": "2026-11-13",
+            "opp": "Clemson",
+            "at": "@",
+            "score": "85-78",
+            "won": true,
+            "proj": -4.8,
+            "margin": 7,
+            "line": 4.5
+          }
+        ],
+        "tot_vs": 11.8,
+        "tot_n": 9,
+        "tb_over": 7,
+        "tb_under": 2,
+        "tb_vs": 14.4,
+        "tb_n": 9,
+        "imp_over": 6,
+        "imp_under": 3,
+        "imp_vs": 6.3,
         "imp_n": 9
       },
       {
@@ -21101,6 +20494,110 @@
         "imp_n": 7
       },
       {
+        "team": "Wagner",
+        "g": 7,
+        "w": 2,
+        "l": 5,
+        "kp_w": 2,
+        "kp_l": 5,
+        "upsets": 0,
+        "upset_losses": 0,
+        "beat": 3,
+        "short": 4,
+        "margin_vs": 0.4,
+        "pts_over": 3,
+        "pts_under": 4,
+        "pts_vs": -4.3,
+        "pts_n": 7,
+        "tot_over": 2,
+        "tot_under": 5,
+        "ats_w": 4,
+        "ats_l": 3,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "NJIT",
+            "at": "vs.",
+            "score": "71-69",
+            "won": true,
+            "proj": 5.6,
+            "margin": 2,
+            "line": -4.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "UMBC",
+            "at": "vs.",
+            "score": "62-51",
+            "won": true,
+            "proj": 1.9,
+            "margin": 11,
+            "line": 1.5
+          },
+          {
+            "date": "2026-12-08",
+            "opp": "St. John's",
+            "at": "@",
+            "score": "55-85",
+            "won": false,
+            "proj": -32.2,
+            "margin": -30,
+            "line": 40.5
+          },
+          {
+            "date": "2026-12-04",
+            "opp": "High Point",
+            "at": "@",
+            "score": "46-79",
+            "won": false,
+            "proj": -23.8,
+            "margin": -33,
+            "line": 25.5
+          },
+          {
+            "date": "2026-12-01",
+            "opp": "Marquette",
+            "at": "@",
+            "score": "47-73",
+            "won": false,
+            "proj": -25.2,
+            "margin": -26,
+            "line": 34.5
+          },
+          {
+            "date": "2026-11-20",
+            "opp": "Maryland",
+            "at": "@",
+            "score": "45-62",
+            "won": false,
+            "proj": -24.9,
+            "margin": -17,
+            "line": 35.5
+          },
+          {
+            "date": "2026-11-17",
+            "opp": "Saint Joseph's",
+            "at": "@",
+            "score": "65-84",
+            "won": false,
+            "proj": -16.1,
+            "margin": -19,
+            "line": 16.5
+          }
+        ],
+        "tot_vs": -8.9,
+        "tot_n": 7,
+        "tb_over": 2,
+        "tb_under": 5,
+        "tb_vs": -10.2,
+        "tb_n": 7,
+        "imp_over": 3,
+        "imp_under": 4,
+        "imp_vs": -2.4,
+        "imp_n": 7
+      },
+      {
         "team": "North Dakota St.",
         "g": 10,
         "w": 4,
@@ -21463,6 +20960,254 @@
         "imp_n": 7
       },
       {
+        "team": "Robert Morris",
+        "g": 9,
+        "w": 2,
+        "l": 7,
+        "kp_w": 1,
+        "kp_l": 8,
+        "upsets": 2,
+        "upset_losses": 1,
+        "beat": 3,
+        "short": 6,
+        "margin_vs": 0.3,
+        "pts_over": 5,
+        "pts_under": 4,
+        "pts_vs": -0.6,
+        "pts_n": 9,
+        "tot_over": 4,
+        "tot_under": 5,
+        "ats_w": 2,
+        "ats_l": 7,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Ohio",
+            "at": "vs.",
+            "score": "74-92",
+            "won": false,
+            "proj": -7.3,
+            "margin": -18,
+            "line": 6.5
+          },
+          {
+            "date": "2026-12-13",
+            "opp": "Monmouth",
+            "at": "vs.",
+            "score": "76-57",
+            "won": true,
+            "proj": -0.9,
+            "margin": 19,
+            "line": 1.5
+          },
+          {
+            "date": "2026-12-09",
+            "opp": "Duquesne",
+            "at": "@",
+            "score": "43-66",
+            "won": false,
+            "proj": -7.7,
+            "margin": -23,
+            "line": 9.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "Youngstown St.",
+            "at": "vs.",
+            "score": "59-69",
+            "won": false,
+            "proj": 1.2,
+            "margin": -10,
+            "line": -1.5
+          },
+          {
+            "date": "2026-12-02",
+            "opp": "IU Indy",
+            "at": "@",
+            "score": "67-70",
+            "won": false,
+            "proj": -2.6,
+            "margin": -3,
+            "line": 2.5
+          },
+          {
+            "date": "2026-11-28",
+            "opp": "Northern Iowa",
+            "at": "@",
+            "score": "60-71",
+            "won": false,
+            "proj": -5.9,
+            "margin": -11,
+            "line": 6.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Lamar",
+            "at": "vs.",
+            "score": "87-62",
+            "won": true,
+            "proj": -0.9,
+            "margin": 25,
+            "line": 3.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "New Mexico St.",
+            "at": "@",
+            "score": "79-84",
+            "won": false,
+            "proj": -3.1,
+            "margin": -5,
+            "line": 1.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "Toledo",
+            "at": "@",
+            "score": "76-83",
+            "won": false,
+            "proj": -8.8,
+            "margin": -7,
+            "line": 6.5
+          }
+        ],
+        "tot_vs": -1.6,
+        "tot_n": 9,
+        "tb_over": 3,
+        "tb_under": 6,
+        "tb_vs": -1.6,
+        "tb_n": 9,
+        "imp_over": 5,
+        "imp_under": 4,
+        "imp_vs": -0.6,
+        "imp_n": 9
+      },
+      {
+        "team": "NJIT",
+        "g": 9,
+        "w": 2,
+        "l": 7,
+        "kp_w": 1,
+        "kp_l": 8,
+        "upsets": 2,
+        "upset_losses": 1,
+        "beat": 5,
+        "short": 4,
+        "margin_vs": 0.3,
+        "pts_over": 6,
+        "pts_under": 3,
+        "pts_vs": -2.2,
+        "pts_n": 9,
+        "tot_over": 4,
+        "tot_under": 5,
+        "ats_w": 5,
+        "ats_l": 4,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Wagner",
+            "at": "@",
+            "score": "69-71",
+            "won": false,
+            "proj": -5.6,
+            "margin": -2,
+            "line": 4.5
+          },
+          {
+            "date": "2026-12-13",
+            "opp": "Drexel",
+            "at": "vs.",
+            "score": "50-62",
+            "won": false,
+            "proj": -4.9,
+            "margin": -12,
+            "line": 4.5
+          },
+          {
+            "date": "2026-12-09",
+            "opp": "New Haven",
+            "at": "@",
+            "score": "63-60",
+            "won": true,
+            "proj": -4.5,
+            "margin": 3,
+            "line": 1.5
+          },
+          {
+            "date": "2026-12-07",
+            "opp": "Seton Hall",
+            "at": "@",
+            "score": "33-70",
+            "won": false,
+            "proj": -25.2,
+            "margin": -37,
+            "line": 25.5
+          },
+          {
+            "date": "2026-12-02",
+            "opp": "Navy",
+            "at": "vs.",
+            "score": "74-58",
+            "won": true,
+            "proj": -0.8,
+            "margin": 16,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Manhattan",
+            "at": "vs.",
+            "score": "70-81",
+            "won": false,
+            "proj": 0.6,
+            "margin": -11,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-22",
+            "opp": "Boston College",
+            "at": "@",
+            "score": "59-79",
+            "won": false,
+            "proj": -22.0,
+            "margin": -20,
+            "line": 23.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Fairleigh Dickinson",
+            "at": "@",
+            "score": "66-78",
+            "won": false,
+            "proj": -7.1,
+            "margin": -12,
+            "line": 3.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "Fairfield",
+            "at": "@",
+            "score": "60-63",
+            "won": false,
+            "proj": -11.1,
+            "margin": -3,
+            "line": 11.5
+          }
+        ],
+        "tot_vs": -4.6,
+        "tot_n": 9,
+        "tb_over": 4,
+        "tb_under": 5,
+        "tb_vs": -5.9,
+        "tb_n": 9,
+        "imp_over": 3,
+        "imp_under": 6,
+        "imp_vs": -3.3,
+        "imp_n": 9
+      },
+      {
         "team": "The Citadel",
         "g": 9,
         "w": 3,
@@ -21709,6 +21454,120 @@
         "imp_under": 4,
         "imp_vs": 1.3,
         "imp_n": 9
+      },
+      {
+        "team": "Ohio",
+        "g": 8,
+        "w": 4,
+        "l": 4,
+        "kp_w": 7,
+        "kp_l": 1,
+        "upsets": 0,
+        "upset_losses": 3,
+        "beat": 3,
+        "short": 5,
+        "margin_vs": 0.2,
+        "pts_over": 5,
+        "pts_under": 3,
+        "pts_vs": 2.3,
+        "pts_n": 8,
+        "tot_over": 5,
+        "tot_under": 3,
+        "ats_w": 4,
+        "ats_l": 4,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Robert Morris",
+            "at": "@",
+            "score": "92-74",
+            "won": true,
+            "proj": 7.3,
+            "margin": 18,
+            "line": -6.5
+          },
+          {
+            "date": "2026-12-16",
+            "opp": "Ball St.",
+            "at": "@",
+            "score": "83-78",
+            "won": true,
+            "proj": 3.4,
+            "margin": 5,
+            "line": -4.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "Central Michigan",
+            "at": "@",
+            "score": "91-77",
+            "won": true,
+            "proj": 0.1,
+            "margin": 14,
+            "line": -3.5
+          },
+          {
+            "date": "2026-12-02",
+            "opp": "Toledo",
+            "at": "vs.",
+            "score": "82-85",
+            "won": false,
+            "proj": 2.8,
+            "margin": -3,
+            "line": -2.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Rice",
+            "at": "vs.",
+            "score": "74-82",
+            "won": false,
+            "proj": 3.1,
+            "margin": -8,
+            "line": -3.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "New Mexico St.",
+            "at": "vs.",
+            "score": "68-69",
+            "won": false,
+            "proj": 3.2,
+            "margin": -1,
+            "line": -4.5
+          },
+          {
+            "date": "2026-11-18",
+            "opp": "Morehead St.",
+            "at": "vs.",
+            "score": "91-77",
+            "won": true,
+            "proj": 15.0,
+            "margin": 14,
+            "line": -16.5
+          },
+          {
+            "date": "2026-11-13",
+            "opp": "Purdue",
+            "at": "@",
+            "score": "62-80",
+            "won": false,
+            "proj": -15.8,
+            "margin": -18,
+            "line": 18.5
+          }
+        ],
+        "tot_vs": 4.4,
+        "tot_n": 8,
+        "tb_over": 6,
+        "tb_under": 2,
+        "tb_vs": 4.9,
+        "tb_n": 8,
+        "imp_over": 5,
+        "imp_under": 3,
+        "imp_vs": 2.3,
+        "imp_n": 8
       },
       {
         "team": "Presbyterian",
@@ -23707,120 +23566,6 @@
         "imp_under": 4,
         "imp_vs": -1.1,
         "imp_n": 10
-      },
-      {
-        "team": "NJIT",
-        "g": 8,
-        "w": 2,
-        "l": 6,
-        "kp_w": 1,
-        "kp_l": 7,
-        "upsets": 2,
-        "upset_losses": 1,
-        "beat": 4,
-        "short": 4,
-        "margin_vs": -0.1,
-        "pts_over": 5,
-        "pts_under": 3,
-        "pts_vs": -3.4,
-        "pts_n": 8,
-        "tot_over": 3,
-        "tot_under": 5,
-        "ats_w": 4,
-        "ats_l": 4,
-        "last": "2026-12-13",
-        "games": [
-          {
-            "date": "2026-12-13",
-            "opp": "Drexel",
-            "at": "vs.",
-            "score": "50-62",
-            "won": false,
-            "proj": -4.9,
-            "margin": -12,
-            "line": 4.5
-          },
-          {
-            "date": "2026-12-09",
-            "opp": "New Haven",
-            "at": "@",
-            "score": "63-60",
-            "won": true,
-            "proj": -4.5,
-            "margin": 3,
-            "line": 1.5
-          },
-          {
-            "date": "2026-12-07",
-            "opp": "Seton Hall",
-            "at": "@",
-            "score": "33-70",
-            "won": false,
-            "proj": -25.2,
-            "margin": -37,
-            "line": 25.5
-          },
-          {
-            "date": "2026-12-02",
-            "opp": "Navy",
-            "at": "vs.",
-            "score": "74-58",
-            "won": true,
-            "proj": -0.8,
-            "margin": 16,
-            "line": -1.5
-          },
-          {
-            "date": "2026-11-25",
-            "opp": "Manhattan",
-            "at": "vs.",
-            "score": "70-81",
-            "won": false,
-            "proj": 0.6,
-            "margin": -11,
-            "line": -1.5
-          },
-          {
-            "date": "2026-11-22",
-            "opp": "Boston College",
-            "at": "@",
-            "score": "59-79",
-            "won": false,
-            "proj": -22.0,
-            "margin": -20,
-            "line": 23.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Fairleigh Dickinson",
-            "at": "@",
-            "score": "66-78",
-            "won": false,
-            "proj": -7.1,
-            "margin": -12,
-            "line": 3.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "Fairfield",
-            "at": "@",
-            "score": "60-63",
-            "won": false,
-            "proj": -11.1,
-            "margin": -3,
-            "line": 11.5
-          }
-        ],
-        "tot_vs": -6.7,
-        "tot_n": 8,
-        "tb_over": 3,
-        "tb_under": 5,
-        "tb_vs": -7.9,
-        "tb_n": 8,
-        "imp_over": 2,
-        "imp_under": 6,
-        "imp_vs": -4.5,
-        "imp_n": 8
       },
       {
         "team": "Furman",
@@ -28845,110 +28590,6 @@
         "imp_n": 9
       },
       {
-        "team": "Ohio",
-        "g": 7,
-        "w": 3,
-        "l": 4,
-        "kp_w": 6,
-        "kp_l": 1,
-        "upsets": 0,
-        "upset_losses": 3,
-        "beat": 2,
-        "short": 5,
-        "margin_vs": -1.3,
-        "pts_over": 4,
-        "pts_under": 3,
-        "pts_vs": 0.6,
-        "pts_n": 7,
-        "tot_over": 4,
-        "tot_under": 3,
-        "ats_w": 3,
-        "ats_l": 4,
-        "last": "2026-12-16",
-        "games": [
-          {
-            "date": "2026-12-16",
-            "opp": "Ball St.",
-            "at": "@",
-            "score": "83-78",
-            "won": true,
-            "proj": 3.4,
-            "margin": 5,
-            "line": -4.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "Central Michigan",
-            "at": "@",
-            "score": "91-77",
-            "won": true,
-            "proj": 0.1,
-            "margin": 14,
-            "line": -3.5
-          },
-          {
-            "date": "2026-12-02",
-            "opp": "Toledo",
-            "at": "vs.",
-            "score": "82-85",
-            "won": false,
-            "proj": 2.8,
-            "margin": -3,
-            "line": -2.5
-          },
-          {
-            "date": "2026-11-25",
-            "opp": "Rice",
-            "at": "vs.",
-            "score": "74-82",
-            "won": false,
-            "proj": 3.1,
-            "margin": -8,
-            "line": -3.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "New Mexico St.",
-            "at": "vs.",
-            "score": "68-69",
-            "won": false,
-            "proj": 3.2,
-            "margin": -1,
-            "line": -4.5
-          },
-          {
-            "date": "2026-11-18",
-            "opp": "Morehead St.",
-            "at": "vs.",
-            "score": "91-77",
-            "won": true,
-            "proj": 15.0,
-            "margin": 14,
-            "line": -16.5
-          },
-          {
-            "date": "2026-11-13",
-            "opp": "Purdue",
-            "at": "@",
-            "score": "62-80",
-            "won": false,
-            "proj": -15.8,
-            "margin": -18,
-            "line": 18.5
-          }
-        ],
-        "tot_vs": 2.4,
-        "tot_n": 7,
-        "tb_over": 5,
-        "tb_under": 2,
-        "tb_vs": 3.2,
-        "tb_n": 7,
-        "imp_over": 4,
-        "imp_under": 3,
-        "imp_vs": 0.6,
-        "imp_n": 7
-      },
-      {
         "team": "La Salle",
         "g": 8,
         "w": 4,
@@ -33553,6 +33194,120 @@
         "imp_n": 7
       },
       {
+        "team": "Butler",
+        "g": 8,
+        "w": 4,
+        "l": 4,
+        "kp_w": 4,
+        "kp_l": 4,
+        "upsets": 0,
+        "upset_losses": 0,
+        "beat": 4,
+        "short": 4,
+        "margin_vs": -2.7,
+        "pts_over": 3,
+        "pts_under": 4,
+        "pts_vs": -1.7,
+        "pts_n": 8,
+        "tot_over": 3,
+        "tot_under": 5,
+        "ats_w": 4,
+        "ats_l": 4,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Marquette",
+            "at": "vs.",
+            "score": "77-80",
+            "won": false,
+            "proj": -6.8,
+            "margin": -3,
+            "line": 7.5
+          },
+          {
+            "date": "2026-12-16",
+            "opp": "USC Upstate",
+            "at": "vs.",
+            "score": "88-48",
+            "won": true,
+            "proj": 23.3,
+            "margin": 40,
+            "line": -22.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "Providence",
+            "at": "@",
+            "score": "67-97",
+            "won": false,
+            "proj": -5.9,
+            "margin": -30,
+            "line": 8.5
+          },
+          {
+            "date": "2026-12-06",
+            "opp": "North Carolina",
+            "at": "@",
+            "score": "80-84",
+            "won": false,
+            "proj": -6.4,
+            "margin": -4,
+            "line": 6.5
+          },
+          {
+            "date": "2026-12-02",
+            "opp": "Presbyterian",
+            "at": "vs.",
+            "score": "74-70",
+            "won": true,
+            "proj": 18.2,
+            "margin": 4,
+            "line": -18.5
+          },
+          {
+            "date": "2026-11-19",
+            "opp": "Northeastern",
+            "at": "vs.",
+            "score": "84-77",
+            "won": true,
+            "proj": 14.8,
+            "margin": 7,
+            "line": -16.5
+          },
+          {
+            "date": "2026-11-17",
+            "opp": "Western Carolina",
+            "at": "vs.",
+            "score": "89-64",
+            "won": true,
+            "proj": 11.7,
+            "margin": 25,
+            "line": -11.5
+          },
+          {
+            "date": "2026-11-13",
+            "opp": "Pittsburgh",
+            "at": "vs.",
+            "score": "64-76",
+            "won": false,
+            "proj": -0.2,
+            "margin": -12,
+            "line": -3.5
+          }
+        ],
+        "tot_vs": -0.8,
+        "tot_n": 8,
+        "tb_over": 3,
+        "tb_under": 5,
+        "tb_vs": -3.6,
+        "tb_n": 8,
+        "imp_over": 3,
+        "imp_under": 5,
+        "imp_vs": -3.2,
+        "imp_n": 8
+      },
+      {
         "team": "Princeton",
         "g": 8,
         "w": 2,
@@ -34133,120 +33888,6 @@
         "imp_n": 8
       },
       {
-        "team": "Boise St.",
-        "g": 8,
-        "w": 4,
-        "l": 4,
-        "kp_w": 6,
-        "kp_l": 2,
-        "upsets": 0,
-        "upset_losses": 2,
-        "beat": 3,
-        "short": 5,
-        "margin_vs": -3.1,
-        "pts_over": 3,
-        "pts_under": 5,
-        "pts_vs": -2.6,
-        "pts_n": 8,
-        "tot_over": 3,
-        "tot_under": 5,
-        "ats_w": 3,
-        "ats_l": 5,
-        "last": "2026-12-21",
-        "games": [
-          {
-            "date": "2026-12-21",
-            "opp": "Santa Clara",
-            "at": "vs.",
-            "score": "75-83",
-            "won": false,
-            "proj": 3.4,
-            "margin": -8,
-            "line": -4.5
-          },
-          {
-            "date": "2026-12-16",
-            "opp": "Utah Valley",
-            "at": "vs.",
-            "score": "87-53",
-            "won": true,
-            "proj": 13.0,
-            "margin": 34,
-            "line": -16.5
-          },
-          {
-            "date": "2026-12-12",
-            "opp": "Texas A&M Corpus Chris",
-            "at": "vs.",
-            "score": "94-62",
-            "won": true,
-            "proj": 13.4,
-            "margin": 32,
-            "line": -19.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "Wichita St.",
-            "at": "@",
-            "score": "75-93",
-            "won": false,
-            "proj": -5.8,
-            "margin": -18,
-            "line": 4.5
-          },
-          {
-            "date": "2026-11-28",
-            "opp": "North Texas",
-            "at": "vs.",
-            "score": "84-71",
-            "won": true,
-            "proj": 5.8,
-            "margin": 13,
-            "line": -4.5
-          },
-          {
-            "date": "2026-11-24",
-            "opp": "Idaho St.",
-            "at": "vs.",
-            "score": "88-71",
-            "won": true,
-            "proj": 19.7,
-            "margin": 17,
-            "line": -18.5
-          },
-          {
-            "date": "2026-11-20",
-            "opp": "Sam Houston St.",
-            "at": "vs.",
-            "score": "69-83",
-            "won": false,
-            "proj": 14.2,
-            "margin": -14,
-            "line": -11.5
-          },
-          {
-            "date": "2026-11-15",
-            "opp": "Nebraska",
-            "at": "@",
-            "score": "75-102",
-            "won": false,
-            "proj": -10.0,
-            "margin": -27,
-            "line": 9.5
-          }
-        ],
-        "tot_vs": -2.1,
-        "tot_n": 8,
-        "tb_over": 3,
-        "tb_under": 5,
-        "tb_vs": -3.8,
-        "tb_n": 8,
-        "imp_over": 2,
-        "imp_under": 5,
-        "imp_vs": -3.9,
-        "imp_n": 8
-      },
-      {
         "team": "Nevada",
         "g": 8,
         "w": 6,
@@ -34691,6 +34332,130 @@
         "imp_under": 5,
         "imp_vs": -5.9,
         "imp_n": 7
+      },
+      {
+        "team": "New Mexico",
+        "g": 9,
+        "w": 6,
+        "l": 3,
+        "kp_w": 5,
+        "kp_l": 4,
+        "upsets": 2,
+        "upset_losses": 1,
+        "beat": 3,
+        "short": 6,
+        "margin_vs": -3.4,
+        "pts_over": 5,
+        "pts_under": 4,
+        "pts_vs": -0.3,
+        "pts_n": 9,
+        "tot_over": 5,
+        "tot_under": 4,
+        "ats_w": 2,
+        "ats_l": 7,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "Boise St.",
+            "at": "vs.",
+            "score": "73-61",
+            "won": true,
+            "proj": -0.6,
+            "margin": 12,
+            "line": -3.5
+          },
+          {
+            "date": "2026-12-21",
+            "opp": "Oregon St.",
+            "at": "@",
+            "score": "83-79",
+            "won": true,
+            "proj": -0.9,
+            "margin": 4,
+            "line": -1.5
+          },
+          {
+            "date": "2026-12-18",
+            "opp": "UC Irvine",
+            "at": "@",
+            "score": "79-88",
+            "won": false,
+            "proj": 0.8,
+            "margin": -9,
+            "line": -4.5
+          },
+          {
+            "date": "2026-12-15",
+            "opp": "Mercer",
+            "at": "vs.",
+            "score": "92-77",
+            "won": true,
+            "proj": 16.5,
+            "margin": 15,
+            "line": -21.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "Saint Mary's",
+            "at": "vs.",
+            "score": "92-91",
+            "won": true,
+            "proj": 0.1,
+            "margin": 1,
+            "line": -5.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "New Mexico St.",
+            "at": "vs.",
+            "score": "72-64",
+            "won": true,
+            "proj": 13.7,
+            "margin": 8,
+            "line": -20.5
+          },
+          {
+            "date": "2026-11-25",
+            "opp": "Mississippi Valley St.",
+            "at": "vs.",
+            "score": "100-77",
+            "won": true,
+            "proj": 27.9,
+            "margin": 23,
+            "line": -36.5
+          },
+          {
+            "date": "2026-11-21",
+            "opp": "Wichita St.",
+            "at": "@",
+            "score": "60-85",
+            "won": false,
+            "proj": -1.6,
+            "margin": -25,
+            "line": -1.5
+          },
+          {
+            "date": "2026-11-14",
+            "opp": "Santa Clara",
+            "at": "@",
+            "score": "85-90",
+            "won": false,
+            "proj": -1.6,
+            "margin": -5,
+            "line": -1.5
+          }
+        ],
+        "tot_vs": 2.7,
+        "tot_n": 9,
+        "tb_over": 5,
+        "tb_under": 4,
+        "tb_vs": 3.1,
+        "tb_n": 9,
+        "imp_over": 4,
+        "imp_under": 5,
+        "imp_vs": -2.5,
+        "imp_n": 9
       },
       {
         "team": "Long Beach St.",
@@ -35385,110 +35150,6 @@
         "imp_under": 2,
         "imp_vs": 0.9,
         "imp_n": 8
-      },
-      {
-        "team": "Butler",
-        "g": 7,
-        "w": 4,
-        "l": 3,
-        "kp_w": 4,
-        "kp_l": 3,
-        "upsets": 0,
-        "upset_losses": 0,
-        "beat": 3,
-        "short": 4,
-        "margin_vs": -3.6,
-        "pts_over": 2,
-        "pts_under": 4,
-        "pts_vs": -3.4,
-        "pts_n": 7,
-        "tot_over": 2,
-        "tot_under": 5,
-        "ats_w": 3,
-        "ats_l": 4,
-        "last": "2026-12-16",
-        "games": [
-          {
-            "date": "2026-12-16",
-            "opp": "USC Upstate",
-            "at": "vs.",
-            "score": "88-48",
-            "won": true,
-            "proj": 23.3,
-            "margin": 40,
-            "line": -22.5
-          },
-          {
-            "date": "2026-12-12",
-            "opp": "Providence",
-            "at": "@",
-            "score": "67-97",
-            "won": false,
-            "proj": -5.9,
-            "margin": -30,
-            "line": 8.5
-          },
-          {
-            "date": "2026-12-06",
-            "opp": "North Carolina",
-            "at": "@",
-            "score": "80-84",
-            "won": false,
-            "proj": -6.4,
-            "margin": -4,
-            "line": 6.5
-          },
-          {
-            "date": "2026-12-02",
-            "opp": "Presbyterian",
-            "at": "vs.",
-            "score": "74-70",
-            "won": true,
-            "proj": 18.2,
-            "margin": 4,
-            "line": -18.5
-          },
-          {
-            "date": "2026-11-19",
-            "opp": "Northeastern",
-            "at": "vs.",
-            "score": "84-77",
-            "won": true,
-            "proj": 14.8,
-            "margin": 7,
-            "line": -16.5
-          },
-          {
-            "date": "2026-11-17",
-            "opp": "Western Carolina",
-            "at": "vs.",
-            "score": "89-64",
-            "won": true,
-            "proj": 11.7,
-            "margin": 25,
-            "line": -11.5
-          },
-          {
-            "date": "2026-11-13",
-            "opp": "Pittsburgh",
-            "at": "vs.",
-            "score": "64-76",
-            "won": false,
-            "proj": -0.2,
-            "margin": -12,
-            "line": -3.5
-          }
-        ],
-        "tot_vs": -3.2,
-        "tot_n": 7,
-        "tb_over": 2,
-        "tb_under": 5,
-        "tb_vs": -5.6,
-        "tb_n": 7,
-        "imp_over": 2,
-        "imp_under": 5,
-        "imp_vs": -4.8,
-        "imp_n": 7
       },
       {
         "team": "Colorado St.",
@@ -37275,6 +36936,130 @@
         "imp_under": 7,
         "imp_vs": -1.1,
         "imp_n": 10
+      },
+      {
+        "team": "Boise St.",
+        "g": 9,
+        "w": 4,
+        "l": 5,
+        "kp_w": 7,
+        "kp_l": 2,
+        "upsets": 0,
+        "upset_losses": 3,
+        "beat": 3,
+        "short": 6,
+        "margin_vs": -4.1,
+        "pts_over": 3,
+        "pts_under": 6,
+        "pts_vs": -4.8,
+        "pts_n": 9,
+        "tot_over": 3,
+        "tot_under": 6,
+        "ats_w": 3,
+        "ats_l": 6,
+        "last": "2026-12-23",
+        "games": [
+          {
+            "date": "2026-12-23",
+            "opp": "New Mexico",
+            "at": "@",
+            "score": "61-73",
+            "won": false,
+            "proj": 0.6,
+            "margin": -12,
+            "line": 3.5
+          },
+          {
+            "date": "2026-12-21",
+            "opp": "Santa Clara",
+            "at": "vs.",
+            "score": "75-83",
+            "won": false,
+            "proj": 3.4,
+            "margin": -8,
+            "line": -4.5
+          },
+          {
+            "date": "2026-12-16",
+            "opp": "Utah Valley",
+            "at": "vs.",
+            "score": "87-53",
+            "won": true,
+            "proj": 13.0,
+            "margin": 34,
+            "line": -16.5
+          },
+          {
+            "date": "2026-12-12",
+            "opp": "Texas A&M Corpus Chris",
+            "at": "vs.",
+            "score": "94-62",
+            "won": true,
+            "proj": 13.4,
+            "margin": 32,
+            "line": -19.5
+          },
+          {
+            "date": "2026-12-05",
+            "opp": "Wichita St.",
+            "at": "@",
+            "score": "75-93",
+            "won": false,
+            "proj": -5.8,
+            "margin": -18,
+            "line": 4.5
+          },
+          {
+            "date": "2026-11-28",
+            "opp": "North Texas",
+            "at": "vs.",
+            "score": "84-71",
+            "won": true,
+            "proj": 5.8,
+            "margin": 13,
+            "line": -4.5
+          },
+          {
+            "date": "2026-11-24",
+            "opp": "Idaho St.",
+            "at": "vs.",
+            "score": "88-71",
+            "won": true,
+            "proj": 19.7,
+            "margin": 17,
+            "line": -18.5
+          },
+          {
+            "date": "2026-11-20",
+            "opp": "Sam Houston St.",
+            "at": "vs.",
+            "score": "69-83",
+            "won": false,
+            "proj": 14.2,
+            "margin": -14,
+            "line": -11.5
+          },
+          {
+            "date": "2026-11-15",
+            "opp": "Nebraska",
+            "at": "@",
+            "score": "75-102",
+            "won": false,
+            "proj": -10.0,
+            "margin": -27,
+            "line": 9.5
+          }
+        ],
+        "tot_vs": -5.5,
+        "tot_n": 9,
+        "tb_over": 3,
+        "tb_under": 6,
+        "tb_vs": -6.6,
+        "tb_n": 9,
+        "imp_over": 2,
+        "imp_under": 6,
+        "imp_vs": -5.6,
+        "imp_n": 9
       },
       {
         "team": "Penn St.",
@@ -41159,120 +40944,6 @@
         "imp_n": 9
       },
       {
-        "team": "New Mexico",
-        "g": 8,
-        "w": 5,
-        "l": 3,
-        "kp_w": 5,
-        "kp_l": 3,
-        "upsets": 1,
-        "upset_losses": 1,
-        "beat": 2,
-        "short": 6,
-        "margin_vs": -5.4,
-        "pts_over": 5,
-        "pts_under": 3,
-        "pts_vs": 0.8,
-        "pts_n": 8,
-        "tot_over": 5,
-        "tot_under": 3,
-        "ats_w": 1,
-        "ats_l": 7,
-        "last": "2026-12-21",
-        "games": [
-          {
-            "date": "2026-12-21",
-            "opp": "Oregon St.",
-            "at": "@",
-            "score": "83-79",
-            "won": true,
-            "proj": -0.9,
-            "margin": 4,
-            "line": -1.5
-          },
-          {
-            "date": "2026-12-18",
-            "opp": "UC Irvine",
-            "at": "@",
-            "score": "79-88",
-            "won": false,
-            "proj": 0.8,
-            "margin": -9,
-            "line": -4.5
-          },
-          {
-            "date": "2026-12-15",
-            "opp": "Mercer",
-            "at": "vs.",
-            "score": "92-77",
-            "won": true,
-            "proj": 16.5,
-            "margin": 15,
-            "line": -21.5
-          },
-          {
-            "date": "2026-12-12",
-            "opp": "Saint Mary's",
-            "at": "vs.",
-            "score": "92-91",
-            "won": true,
-            "proj": 0.1,
-            "margin": 1,
-            "line": -5.5
-          },
-          {
-            "date": "2026-12-05",
-            "opp": "New Mexico St.",
-            "at": "vs.",
-            "score": "72-64",
-            "won": true,
-            "proj": 13.7,
-            "margin": 8,
-            "line": -20.5
-          },
-          {
-            "date": "2026-11-25",
-            "opp": "Mississippi Valley St.",
-            "at": "vs.",
-            "score": "100-77",
-            "won": true,
-            "proj": 27.9,
-            "margin": 23,
-            "line": -36.5
-          },
-          {
-            "date": "2026-11-21",
-            "opp": "Wichita St.",
-            "at": "@",
-            "score": "60-85",
-            "won": false,
-            "proj": -1.6,
-            "margin": -25,
-            "line": -1.5
-          },
-          {
-            "date": "2026-11-14",
-            "opp": "Santa Clara",
-            "at": "@",
-            "score": "85-90",
-            "won": false,
-            "proj": -1.6,
-            "margin": -5,
-            "line": -1.5
-          }
-        ],
-        "tot_vs": 7.1,
-        "tot_n": 8,
-        "tb_over": 5,
-        "tb_under": 3,
-        "tb_vs": 7.1,
-        "tb_n": 8,
-        "imp_over": 4,
-        "imp_under": 4,
-        "imp_vs": -1.5,
-        "imp_n": 8
-      },
-      {
         "team": "Houston",
         "g": 8,
         "w": 5,
@@ -44159,14 +43830,14 @@
         "label": "Gap under 2 pts",
         "kind": "spread",
         "all": {
-          "w": 415,
-          "l": 376,
-          "pct": 0.525
+          "w": 419,
+          "l": 377,
+          "pct": 0.526
         },
         "recent": {
-          "w": 28,
+          "w": 31,
           "l": 30,
-          "pct": 0.483
+          "pct": 0.508
         },
         "status": "yellow"
       },
@@ -44176,13 +43847,13 @@
         "kind": "spread",
         "all": {
           "w": 271,
-          "l": 289,
-          "pct": 0.484
+          "l": 290,
+          "pct": 0.483
         },
         "recent": {
-          "w": 24,
-          "l": 31,
-          "pct": 0.436
+          "w": 22,
+          "l": 32,
+          "pct": 0.407
         },
         "status": "red"
       },
@@ -44192,13 +43863,13 @@
         "kind": "spread",
         "all": {
           "w": 109,
-          "l": 106,
-          "pct": 0.507
+          "l": 107,
+          "pct": 0.505
         },
         "recent": {
-          "w": 6,
-          "l": 8,
-          "pct": 0.429
+          "w": 5,
+          "l": 9,
+          "pct": 0.357
         },
         "status": "red"
       },
@@ -44223,14 +43894,14 @@
         "label": "Road team",
         "kind": "spread",
         "all": {
-          "w": 490,
-          "l": 440,
+          "w": 492,
+          "l": 441,
           "pct": 0.527
         },
         "recent": {
-          "w": 38,
+          "w": 39,
           "l": 43,
-          "pct": 0.469
+          "pct": 0.476
         },
         "status": "yellow"
       },
@@ -44239,14 +43910,14 @@
         "label": "Home team",
         "kind": "spread",
         "all": {
-          "w": 287,
-          "l": 301,
-          "pct": 0.488
+          "w": 289,
+          "l": 302,
+          "pct": 0.489
         },
         "recent": {
           "w": 21,
-          "l": 24,
-          "pct": 0.467
+          "l": 25,
+          "pct": 0.457
         },
         "status": "red"
       },
@@ -44255,14 +43926,14 @@
         "label": "Underdog",
         "kind": "spread",
         "all": {
-          "w": 557,
-          "l": 491,
-          "pct": 0.531
+          "w": 559,
+          "l": 492,
+          "pct": 0.532
         },
         "recent": {
           "w": 43,
-          "l": 45,
-          "pct": 0.489
+          "l": 46,
+          "pct": 0.483
         },
         "status": "yellow"
       },
@@ -44271,14 +43942,14 @@
         "label": "Favorite",
         "kind": "spread",
         "all": {
-          "w": 220,
-          "l": 250,
-          "pct": 0.468
+          "w": 222,
+          "l": 251,
+          "pct": 0.469
         },
         "recent": {
-          "w": 16,
+          "w": 17,
           "l": 22,
-          "pct": 0.421
+          "pct": 0.436
         },
         "status": "red"
       },
@@ -44287,9 +43958,9 @@
         "label": "Spread 10 to 20",
         "kind": "spread",
         "all": {
-          "w": 169,
+          "w": 170,
           "l": 139,
-          "pct": 0.549
+          "pct": 0.55
         },
         "recent": {
           "w": 14,
@@ -44319,14 +43990,14 @@
         "label": "Power dog vs power",
         "kind": "spread",
         "all": {
-          "w": 64,
+          "w": 65,
           "l": 43,
-          "pct": 0.598
+          "pct": 0.602
         },
         "recent": {
-          "w": 2,
+          "w": 3,
           "l": 3,
-          "pct": 0.4
+          "pct": 0.5
         },
         "status": "yellow"
       },
@@ -44335,14 +44006,14 @@
         "label": "Neutral-site underdog",
         "kind": "spread",
         "all": {
-          "w": 91,
-          "l": 67,
-          "pct": 0.576
+          "w": 92,
+          "l": 68,
+          "pct": 0.575
         },
         "recent": {
           "w": 4,
-          "l": 5,
-          "pct": 0.444
+          "l": 6,
+          "pct": 0.4
         },
         "status": "yellow"
       },
@@ -44351,8 +44022,8 @@
         "label": "Short favorite (<10)",
         "kind": "spread",
         "all": {
-          "w": 181,
-          "l": 210,
+          "w": 182,
+          "l": 211,
           "pct": 0.463
         },
         "recent": {
@@ -44368,8 +44039,8 @@
         "kind": "total",
         "all": {
           "w": 384,
-          "l": 366,
-          "pct": 0.512
+          "l": 369,
+          "pct": 0.51
         },
         "recent": {
           "w": 34,
@@ -44383,13 +44054,13 @@
         "label": "Over lean",
         "kind": "total",
         "all": {
-          "w": 384,
-          "l": 385,
-          "pct": 0.499
+          "w": 386,
+          "l": 386,
+          "pct": 0.5
         },
         "recent": {
-          "w": 30,
-          "l": 32,
+          "w": 31,
+          "l": 33,
           "pct": 0.484
         },
         "status": "red"
@@ -44400,29 +44071,29 @@
         "kind": "total",
         "all": {
           "w": 607,
-          "l": 608,
-          "pct": 0.5
+          "l": 611,
+          "pct": 0.498
         },
         "recent": {
-          "w": 54,
+          "w": 53,
           "l": 49,
-          "pct": 0.524
+          "pct": 0.52
         },
-        "status": "yellow"
+        "status": "red"
       },
       {
         "key": "tot_big",
         "label": "Total gap 4+",
         "kind": "total",
         "all": {
-          "w": 161,
-          "l": 143,
-          "pct": 0.53
+          "w": 163,
+          "l": 144,
+          "pct": 0.531
         },
         "recent": {
-          "w": 10,
-          "l": 13,
-          "pct": 0.435
+          "w": 12,
+          "l": 14,
+          "pct": 0.462
         },
         "status": "yellow"
       },
@@ -44448,17 +44119,17 @@
         "kind": "ml",
         "all": {
           "w": 155,
-          "l": 245,
-          "pct": 0.388
+          "l": 246,
+          "pct": 0.387
         },
         "recent": {
-          "w": 4,
-          "l": 12,
-          "pct": 0.25
+          "w": 3,
+          "l": 13,
+          "pct": 0.188
         },
         "status": "red",
-        "units_all": -29.28,
-        "units_recent": -8.98
+        "units_all": -30.28,
+        "units_recent": -11.03
       }
     ],
     "team_situations": {
@@ -44473,9 +44144,9 @@
         "pct": 0.568
       },
       "fade_green": {
-        "w": 82,
+        "w": 83,
         "l": 73,
-        "pct": 0.529
+        "pct": 0.532
       },
       "fade_red": {
         "w": 69,
@@ -44491,18 +44162,18 @@
       },
       "Medium": {
         "w": 167,
-        "l": 142,
-        "pct": 0.54
+        "l": 143,
+        "pct": 0.539
       },
       "Low": {
-        "w": 119,
+        "w": 120,
         "l": 131,
-        "pct": 0.476
+        "pct": 0.478
       },
       "No chance": {
-        "w": 322,
-        "l": 328,
-        "pct": 0.495
+        "w": 325,
+        "l": 329,
+        "pct": 0.497
       }
     },
     "line_moves": {
@@ -44525,21 +44196,143 @@
       },
       "Medium": {
         "w": 83,
-        "l": 63,
-        "pct": 0.568
+        "l": 64,
+        "pct": 0.565
       },
       "Low": {
-        "w": 85,
+        "w": 86,
         "l": 97,
-        "pct": 0.467
+        "pct": 0.47
       },
       "No chance": {
-        "w": 186,
-        "l": 196,
-        "pct": 0.487
+        "w": 189,
+        "l": 197,
+        "pct": 0.49
       }
     },
     "recent": [
+      {
+        "date": "2026-12-23",
+        "tip": "6:00 PM",
+        "away": "Marquette",
+        "home": "Butler",
+        "away_score": 80,
+        "home_score": 77,
+        "book_spread": 7.5,
+        "proj_spread": 6.8,
+        "pick": "Butler",
+        "ats": "W",
+        "proj_err": 3.8,
+        "book_err": 4.5,
+        "gap": 0.7,
+        "big": false,
+        "book_total": 146.5,
+        "ou_pick": "Under",
+        "tot_res": "L",
+        "tot_actual": 157
+      },
+      {
+        "date": "2026-12-23",
+        "tip": "6:00 PM",
+        "away": "Santa Clara",
+        "home": "Oregon St.",
+        "away_score": 100,
+        "home_score": 85,
+        "book_spread": -2.5,
+        "proj_spread": -1.3,
+        "pick": "Santa Clara",
+        "ats": "W",
+        "proj_err": 16.3,
+        "book_err": 17.5,
+        "gap": 1.2,
+        "big": false,
+        "book_total": 167.5,
+        "ou_pick": "Over",
+        "tot_res": "W",
+        "tot_actual": 185
+      },
+      {
+        "date": "2026-12-23",
+        "tip": "3:30 PM",
+        "away": "Boise St.",
+        "home": "New Mexico",
+        "away_score": 61,
+        "home_score": 73,
+        "book_spread": -3.5,
+        "proj_spread": 0.6,
+        "pick": "Boise St.",
+        "ats": "L",
+        "proj_err": 12.6,
+        "book_err": 8.5,
+        "gap": 4.1,
+        "big": false,
+        "book_total": 163.5,
+        "ou_pick": "Over",
+        "tot_res": "L",
+        "tot_actual": 134,
+        "ml_won": false,
+        "ml_price": 136
+      },
+      {
+        "date": "2026-12-23",
+        "tip": "3:00 PM",
+        "away": "Georgetown",
+        "home": "Connecticut",
+        "away_score": 63,
+        "home_score": 87,
+        "book_spread": -13.5,
+        "proj_spread": -14.4,
+        "pick": "Connecticut",
+        "ats": "W",
+        "proj_err": 9.6,
+        "book_err": 10.5,
+        "gap": 0.9,
+        "big": false,
+        "book_total": 145.5,
+        "ou_pick": "Over",
+        "tot_res": "W",
+        "tot_actual": 150
+      },
+      {
+        "date": "2026-12-23",
+        "tip": "2:00 PM",
+        "away": "Ohio",
+        "home": "Robert Morris",
+        "away_score": 92,
+        "home_score": 74,
+        "book_spread": 6.5,
+        "proj_spread": 7.3,
+        "pick": "Ohio",
+        "ats": "W",
+        "proj_err": 10.7,
+        "book_err": 11.5,
+        "gap": 0.8,
+        "big": false,
+        "book_total": 149.5,
+        "ou_pick": "Under",
+        "tot_res": "L",
+        "tot_actual": 166
+      },
+      {
+        "date": "2026-12-23",
+        "tip": "1:00 PM",
+        "away": "NJIT",
+        "home": "Wagner",
+        "away_score": 69,
+        "home_score": 71,
+        "book_spread": -4.5,
+        "proj_spread": -5.6,
+        "pick": "Wagner",
+        "ats": "L",
+        "proj_err": 3.5999999999999996,
+        "book_err": 2.5,
+        "gap": 1.1,
+        "big": false,
+        "book_total": 130.5,
+        "ou_pick": "Under",
+        "tot_res": "L",
+        "tot_actual": 140
+      },
       {
         "date": "2026-12-22",
         "tip": "11:59 PM",
@@ -45633,126 +45426,6 @@
         "ou_pick": "Over",
         "tot_res": "L",
         "tot_actual": 136
-      },
-      {
-        "date": "2026-12-22",
-        "tip": "4:00 PM",
-        "away": "North Carolina Central",
-        "home": "South Carolina",
-        "away_score": 62,
-        "home_score": 98,
-        "book_spread": -27.5,
-        "proj_spread": -23.9,
-        "pick": "North Carolina Central",
-        "ats": "L",
-        "proj_err": 12.100000000000001,
-        "book_err": 8.5,
-        "gap": 3.6,
-        "big": true,
-        "book_total": 136.5,
-        "ou_pick": "Under",
-        "tot_res": "L",
-        "tot_actual": 160
-      },
-      {
-        "date": "2026-12-22",
-        "tip": "4:00 PM",
-        "away": "Stony Brook",
-        "home": "Brown",
-        "away_score": 71,
-        "home_score": 78,
-        "book_spread": 5.5,
-        "proj_spread": 4.7,
-        "pick": "Brown",
-        "ats": "W",
-        "proj_err": 11.7,
-        "book_err": 12.5,
-        "gap": 0.8,
-        "big": false,
-        "book_total": 136.5,
-        "ou_pick": "Under",
-        "tot_res": "L",
-        "tot_actual": 149
-      },
-      {
-        "date": "2026-12-22",
-        "tip": "4:00 PM",
-        "away": "Maryland Eastern Shore",
-        "home": "Liberty",
-        "away_score": 50,
-        "home_score": 97,
-        "book_spread": -25.5,
-        "proj_spread": -22.5,
-        "pick": "Maryland Eastern Shore",
-        "ats": "L",
-        "proj_err": 24.5,
-        "book_err": 21.5,
-        "gap": 3.0,
-        "big": true,
-        "book_total": 130.5,
-        "ou_pick": "Under",
-        "tot_res": "L",
-        "tot_actual": 147
-      },
-      {
-        "date": "2026-12-22",
-        "tip": "4:00 PM",
-        "away": "Presbyterian",
-        "home": "Wake Forest",
-        "away_score": 76,
-        "home_score": 94,
-        "book_spread": -18.5,
-        "proj_spread": -17.1,
-        "pick": "Presbyterian",
-        "ats": "W",
-        "proj_err": 0.8999999999999986,
-        "book_err": 0.5,
-        "gap": 1.4,
-        "big": false,
-        "book_total": 147.5,
-        "ou_pick": "Over",
-        "tot_res": "W",
-        "tot_actual": 170
-      },
-      {
-        "date": "2026-12-22",
-        "tip": "4:00 PM",
-        "away": "Cal St. Bakersfield",
-        "home": "San Diego",
-        "away_score": 72,
-        "home_score": 76,
-        "book_spread": -8.5,
-        "proj_spread": -8.6,
-        "pick": "San Diego",
-        "ats": "L",
-        "proj_err": 4.6,
-        "book_err": 4.5,
-        "gap": 0.1,
-        "big": false,
-        "book_total": 143.5,
-        "ou_pick": "Over",
-        "tot_res": "W",
-        "tot_actual": 148
-      },
-      {
-        "date": "2026-12-22",
-        "tip": "4:00 PM",
-        "away": "Southern Miss",
-        "home": "Mississippi",
-        "away_score": 56,
-        "home_score": 85,
-        "book_spread": -27.5,
-        "proj_spread": -27.3,
-        "pick": "Southern Miss",
-        "ats": "L",
-        "proj_err": 1.6999999999999993,
-        "book_err": 1.5,
-        "gap": 0.2,
-        "big": true,
-        "book_total": 148.5,
-        "ou_pick": "Over",
-        "tot_res": "L",
-        "tot_actual": 141
       }
     ]
   },

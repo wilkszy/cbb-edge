@@ -10838,6 +10838,7 @@
  "29f48346f66ef6cd9d2bb37e496a54ce": {
   "away": "Marquette",
   "away_conf": "BE",
+  "away_score": 80,
   "best_line": {
    "book": "BR",
    "point": 8.5,
@@ -10849,9 +10850,11 @@
   "confidence": "No chance",
   "date": "2026-12-23",
   "diff": 0.7,
+  "final": true,
   "green_plays": null,
   "home": "Butler",
   "home_conf": "BE",
+  "home_score": 77,
   "imp_away": 77.0,
   "imp_home": 69.5,
   "kp_home_wp": 0.3,
@@ -16925,6 +16928,7 @@
  "421553b70393fe0baa93a7183df6d592": {
   "away": "Georgetown",
   "away_conf": "BE",
+  "away_score": 63,
   "best_line": {
    "book": "FD",
    "point": -12.5,
@@ -16936,9 +16940,11 @@
   "confidence": "No chance",
   "date": "2026-12-23",
   "diff": 0.9,
+  "final": true,
   "green_plays": null,
   "home": "Connecticut",
   "home_conf": "BE",
+  "home_score": 87,
   "imp_away": 66.0,
   "imp_home": 79.5,
   "kp_home_wp": 0.866,
@@ -53864,6 +53870,7 @@
  "c5b1174bdca532ceb0d71703e9d99fcb": {
   "away": "NJIT",
   "away_conf": "AE",
+  "away_score": 69,
   "best_line": {
    "book": "ESPN",
    "point": -4.5,
@@ -53875,9 +53882,11 @@
   "confidence": "No chance",
   "date": "2026-12-23",
   "diff": 1.1,
+  "final": true,
   "green_plays": null,
   "home": "Wagner",
   "home_conf": "NEC",
+  "home_score": 71,
   "imp_away": 63.0,
   "imp_home": 67.5,
   "kp_home_wp": 0.667,
@@ -55761,6 +55770,7 @@
  "cd2bcb6ae9f9859c55a181aef0ea047d": {
   "away": "Ohio",
   "away_conf": "MAC",
+  "away_score": 92,
   "best_line": {
    "book": "FD",
    "point": -6.5,
@@ -55772,9 +55782,11 @@
   "confidence": "No chance",
   "date": "2026-12-23",
   "diff": -0.8,
+  "final": true,
   "green_plays": null,
   "home": "Robert Morris",
   "home_conf": "Horz",
+  "home_score": 74,
   "imp_away": 78.0,
   "imp_home": 71.5,
   "kp_home_wp": 0.288,
@@ -57181,6 +57193,7 @@
  "d04896219d57dc57b3b2e237fcec9223": {
   "away": "Santa Clara",
   "away_conf": "WCC",
+  "away_score": 100,
   "best_line": {
    "book": "FD",
    "point": 2.5,
@@ -57192,9 +57205,11 @@
   "confidence": "Low",
   "date": "2026-12-23",
   "diff": -1.2,
+  "final": true,
   "green_plays": null,
   "home": "Oregon St.",
   "home_conf": "P12",
+  "home_score": 85,
   "imp_away": 82.5,
   "imp_home": 85.0,
   "kp_home_wp": 0.541,
@@ -68754,6 +68769,7 @@
  "f90ab791968432700ab792d579fad387": {
   "away": "Boise St.",
   "away_conf": "P12",
+  "away_score": 61,
   "best_line": {
    "book": "FD",
    "point": 3.5,
@@ -68765,9 +68781,11 @@
   "confidence": "Medium",
   "date": "2026-12-23",
   "diff": -4.1,
+  "final": true,
   "green_plays": null,
   "home": "New Mexico",
   "home_conf": "MWC",
+  "home_score": 73,
   "imp_away": 80.0,
   "imp_home": 83.5,
   "kp_home_wp": 0.48,
