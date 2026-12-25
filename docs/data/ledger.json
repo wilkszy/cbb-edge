@@ -15901,6 +15901,7 @@
  "3eb19fa8502a3b23ef67e3c16973e0d2": {
   "away": "Idaho",
   "away_conf": "BSky",
+  "away_score": 60,
   "best_line": {
    "book": "ESPN",
    "point": 21.5,
@@ -15912,9 +15913,11 @@
   "confidence": "Medium",
   "date": "2026-12-23",
   "diff": -4.9,
+  "final": true,
   "green_plays": null,
   "home": "Arizona St.",
   "home_conf": "B12",
+  "home_score": 72,
   "imp_away": 62.0,
   "imp_home": 83.5,
   "kp_home_wp": 0.899,
@@ -20748,6 +20751,7 @@
  "4d1d26810af86a4006a39dbc32458ed2": {
   "away": "St. John's",
   "away_conf": "BE",
+  "away_score": 75,
   "best_line": {
    "book": "FD",
    "point": 7.5,
@@ -20759,9 +20763,11 @@
   "confidence": "Medium",
   "date": "2026-12-23",
   "diff": 4.5,
+  "final": true,
   "green_plays": null,
   "home": "Seton Hall",
   "home_conf": "BE",
+  "home_score": 68,
   "imp_away": 74.5,
   "imp_home": 67.0,
   "kp_home_wp": 0.408,
@@ -64709,6 +64715,7 @@
  "eb0ecf30584c1b24bc08a8b7cbbfbeb0": {
   "away": "Southeastern Louisiana",
   "away_conf": "Slnd",
+  "away_score": 54,
   "best_line": {
    "book": "FD",
    "point": 16.5,
@@ -64720,9 +64727,11 @@
   "confidence": "Medium",
   "date": "2026-12-23",
   "diff": -3.9,
+  "final": true,
   "green_plays": null,
   "home": "Dayton",
   "home_conf": "A10",
+  "home_score": 71,
   "imp_away": 63.0,
   "imp_home": 79.5,
   "kp_home_wp": 0.834,

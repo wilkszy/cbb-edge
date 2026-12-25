@@ -1,17 +1,17 @@
 {
  "matched": {
-  "Arizona St Sun Devils": "Arizona St.",
-  "Dayton Flyers": "Dayton",
+  "Clemson Tigers": "Clemson",
   "Florida Gators": "Florida",
-  "Idaho Vandals": "Idaho",
-  "SE Louisiana Lions": "Southeastern Louisiana",
-  "Seton Hall Pirates": "Seton Hall",
-  "St. John's Red Storm": "St. John's",
-  "Texas Longhorns": "Texas"
+  "Florida St Seminoles": "Florida St.",
+  "Miami Hurricanes": "Miami FL",
+  "NC State Wolfpack": "N.C. State",
+  "San Diego St Aztecs": "San Diego St.",
+  "Syracuse Orange": "Syracuse",
+  "Texas Longhorns": "Texas",
+  "UCLA Bruins": "UCLA",
+  "Virginia Cavaliers": "Virginia"
  },
  "unmatched": [],
  "collisions": {},
- "espn_unmatched": [
-  "WVU Tech Golden Bears"
- ]
+ "espn_unmatched": []
 }
