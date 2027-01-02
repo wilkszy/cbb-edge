@@ -27484,6 +27484,7 @@
  "68ef9e294ed7c94b4fcaddc125f9327c": {
   "away": "UC Santa Barbara",
   "away_conf": "BW",
+  "away_score": 64,
   "best_line": {
    "book": "FD",
    "point": -9.5,
@@ -27495,9 +27496,11 @@
   "confidence": "No chance",
   "date": "2026-12-31",
   "diff": -1.4,
+  "final": true,
   "green_plays": null,
   "home": "Cal Baptist",
   "home_conf": "BW",
+  "home_score": 57,
   "imp_away": 75.0,
   "imp_home": 65.5,
   "kp_home_wp": 0.2,
@@ -29427,6 +29430,7 @@
  "7113db38254fa87ca75fab4587d0f8f7": {
   "away": "Utah Tech",
   "away_conf": "BSky",
+  "away_score": 76,
   "best_line": {
    "book": "ESPN",
    "point": 5.5,
@@ -29438,9 +29442,11 @@
   "confidence": "Low",
   "date": "2026-12-31",
   "diff": -1.3,
+  "final": true,
   "green_plays": null,
   "home": "Idaho",
   "home_conf": "BSky",
+  "home_score": 94,
   "imp_away": 75.0,
   "imp_home": 80.5,
   "kp_home_wp": 0.628,
